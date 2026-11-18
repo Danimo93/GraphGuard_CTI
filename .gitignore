@@ -167,3 +167,9 @@ backend/data/experiments/Archive.zip
 # Rebuild with: cat nodes.csv.xz.part-* > nodes.csv.xz
 backend/data/unified/nodes.csv.xz
 backend/data/unified/node_kv.csv.xz
+
+# SQLite databases over 100 MB: pushed as split parts (<name>.part-aa, -ab, ...) instead.
+# Rebuild with: cat unified.sqlite.xz.part-* > unified.sqlite.xz
+backend/data/processed/urlhaus/urlHaus.sqlite.xz
+backend/data/processed/malwarebazaar/malwareBazaar.sqlite.xz
+backend/data/unified/unified.sqlite.xz
