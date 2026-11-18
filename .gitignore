@@ -158,3 +158,7 @@ backend/data/experiments/Archive.zip
 
 # Website-mode graph (required to run the dashboard without Neo4j)
 !backend/data/site/site_graph.sqlite
+
+# Small result tables read by the notebooks
+!backend/data/eda/**/*.csv
+!backend/data/figures/**/*.csv
