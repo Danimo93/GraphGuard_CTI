@@ -4,6 +4,24 @@ End-to-end pipeline for collecting CTI data, building a knowledge graph, trainin
 
 Neo4j is optional. The dashboard can run entirely from local files (website mode), and none of the pipeline or training steps need it.
 
+## Dataset
+
+The data files are stored compressed with xz. Files over GitHub's 100 MB limit
+are split into parts (`.part-aa`, `.part-ab`, ...). You need `xz`
+(macOS: `brew install xz`; Linux: preinstalled) and about 15 GB of free disk space.
+
+From the repository root:
+
+```bash
+# 1. Rebuild the split files
+for p in $(find backend/data -name '*.xz.part-aa'); do
+  b=${p%.part-aa}; cat "$b".part-* > "$b"
+done
+
+# 2. Unpack everything (keeps the .xz files)
+find backend/data -name '*.xz' -exec xz -dk {} \;
+```
+
 ## 1. Setup
 
 ```bash
