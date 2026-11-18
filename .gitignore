@@ -155,3 +155,6 @@ backend/data/experiments/Archive.zip
 
 # Vite dev cache
 .vite/
+
+# Website-mode graph (required to run the dashboard without Neo4j)
+!backend/data/site/site_graph.sqlite
