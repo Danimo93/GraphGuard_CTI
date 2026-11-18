@@ -1,0 +1,76 @@
+{
+  "method_note": "GNN edge features are ranked by ANOVA eta-squared effect size. Degenerate features are marked because they may be direct functions of the target label.",
+  "n_samples": 501938,
+  "n_pos": 250969,
+  "n_neg": 250969,
+  "n_features_total": 7,
+  "n_features_kept": 7,
+  "n_features_zero_var": 0,
+  "zero_var_features": [],
+  "targets": {
+    "type_pair": {
+      "n_classes": 33,
+      "n_significant_bonferroni_005": 6,
+      "n_degenerate_or_possible_leakage": 1,
+      "top5_by_eta_squared": [
+        {
+          "feature": "log_degree_product",
+          "eta_squared": 0.6901450307340726,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "value_substring",
+          "eta_squared": 0.46773197900594,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "shared_sources",
+          "eta_squared": 0.26644971185656097,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "adamic_adar",
+          "eta_squared": 0.14943972995627167,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "common_neighbours",
+          "eta_squared": 0.1484679975651742,
+          "p_bonferroni": 0.0
+        }
+      ]
+    },
+    "relation_type": {
+      "n_classes": 11,
+      "n_significant_bonferroni_005": 7,
+      "n_degenerate_or_possible_leakage": 0,
+      "top5_by_eta_squared": [
+        {
+          "feature": "value_substring",
+          "eta_squared": 0.9480778945025398,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "type_pair_density",
+          "eta_squared": 0.85616442872104,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "log_degree_product",
+          "eta_squared": 0.7428569479981133,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "shared_sources",
+          "eta_squared": 0.35492577919681445,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "common_neighbours",
+          "eta_squared": 0.07661938771895378,
+          "p_bonferroni": 0.0
+        }
+      ]
+    }
+  }
+}

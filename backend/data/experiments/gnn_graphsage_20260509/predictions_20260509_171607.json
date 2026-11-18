@@ -1,0 +1,14 @@
+{
+  "model": "graphsage",
+  "num_predictions": 1,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "filehash:2edbc5f9563690725e7ef6aceccb78b39d183021",
+      "dst_id": "filehash:05d468ab518ad76c8d2609f21e957927504d3b6f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8260061144828796
+    }
+  ]
+}

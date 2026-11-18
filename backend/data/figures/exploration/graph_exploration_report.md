@@ -1,0 +1,174 @@
+# Unified CTI Graph — Exploration Report
+
+## 1. Overview
+
+| Metric | Value |
+|--------|-------|
+| Total canonical nodes | 556,997 |
+| Total canonical edges | 2,058,088 |
+| Total KV attributes | 1,850,889 |
+| Unique node types | 16 |
+| Unique relation types | 13 |
+| Data sources | 4 |
+| Nodes in multiple sources | 47,497 (8.5%) |
+
+## 2. Node Type Distribution
+
+| Node Type | Count | % |
+|-----------|------:|--:|
+| filehash | 274,962 | 49.4% |
+| url | 150,958 | 27.1% |
+| ipv4 | 62,074 | 11.1% |
+| domain | 61,689 | 11.1% |
+| tag | 4,241 | 0.8% |
+| reporter | 1,555 | 0.3% |
+| malware | 1,085 | 0.2% |
+| file_type | 386 | 0.1% |
+| hostname | 13 | 0.0% |
+| ioc_type | 13 | 0.0% |
+| threat_actor | 5 | 0.0% |
+| threat_type | 5 | 0.0% |
+| asn | 4 | 0.0% |
+| cve | 4 | 0.0% |
+| country | 2 | 0.0% |
+| ipv6 | 1 | 0.0% |
+
+## 3. Relation Type Distribution
+
+| Relation | Count | % |
+|----------|------:|--:|
+| HAS_TAG | 504,893 | 24.5% |
+| REPORTS | 421,957 | 20.5% |
+| HAS_FILE_TYPE | 261,663 | 12.7% |
+| HAS_THREAT | 218,838 | 10.6% |
+| DELIVERS | 200,069 | 9.7% |
+| CLASSIFIED_AS | 186,167 | 9.0% |
+| HOSTED_ON | 138,551 | 6.7% |
+| HAS_IOC_TYPE | 125,904 | 6.1% |
+| MENTIONS | 22 | 0.0% |
+| ASSOCIATED_WITH_URL | 11 | 0.0% |
+| ATTRIBUTED_TO | 5 | 0.0% |
+| IN_ASN | 4 | 0.0% |
+| LOCATED_IN | 4 | 0.0% |
+
+## 4. Degree Statistics
+
+| Metric | In-Degree | Out-Degree | Total |
+|--------|----------:|-----------:|------:|
+| Min | 1 | 1 | 1 |
+| Max | 85,692 | 144,336 | 144,336 |
+| Mean | 4.1 | 4.0 | 7.4 |
+| Median | 1 | 2 | 3 |
+| P95 | 3 | 7 | 8 |
+| P99 | 7 | 8 | 12 |
+
+## 5. Cross-Source Overlap
+
+### Nodes per Source
+
+| Source | Nodes | Edges |
+|--------|------:|------:|
+| urlhaus | 272,722 | 805,044 |
+| malwarebazaar | 202,819 | 564,198 |
+| threatfox | 129,774 | 686,396 |
+| alienvault | 405 | 2,450 |
+
+### Multi-Source Node Distribution
+
+| # Sources | Nodes |
+|----------:|------:|
+| 1 | 509,500 |
+| 2 | 46,275 |
+| 3 | 1,218 |
+| 4 | 4 |
+
+### Pairwise Overlap Matrix
+
+| | urlhaus | malwarebazaar | threatfox | alienvault |
+|---:|---:|---:|---:|---:|
+| **urlhaus** | 272,722 | 29,387 | 13,843 | 19 |
+| **malwarebazaar** | 29,387 | 202,819 | 6,673 | 12 |
+| **threatfox** | 13,843 | 6,673 | 129,774 | 19 |
+| **alienvault** | 19 | 12 | 19 | 405 |
+
+## 6. Connected Components
+
+| Metric | Value |
+|--------|-------|
+| Total components | 2 |
+| Largest component | 556,994 nodes (100.0%) |
+| Singletons | 0 |
+| Components > 10 nodes | 1 |
+| Components > 100 nodes | 1 |
+| Graph density | 0.00001327 |
+
+Top 10 component sizes: 556,994, 3
+
+## 7. Top Relation Patterns (src_type → relation → dst_type)
+
+| Source Type | Relation | Dest Type | Count |
+|------------|----------|-----------|------:|
+| filehash | HAS_FILE_TYPE | file_type | 261,663 |
+| url | HAS_TAG | tag | 255,638 |
+| reporter | REPORTS | filehash | 220,655 |
+| url | DELIVERS | filehash | 200,069 |
+| filehash | CLASSIFIED_AS | malware | 186,167 |
+| ipv4 | HAS_TAG | tag | 126,939 |
+| url | HOSTED_ON | ipv4 | 102,117 |
+| domain | HAS_TAG | tag | 99,375 |
+| url | HAS_THREAT | threat_type | 97,680 |
+| reporter | REPORTS | url | 97,527 |
+| domain | HAS_THREAT | threat_type | 67,075 |
+| reporter | REPORTS | domain | 67,072 |
+| domain | HAS_IOC_TYPE | ioc_type | 58,219 |
+| reporter | REPORTS | ipv4 | 36,672 |
+| url | HOSTED_ON | domain | 36,434 |
+
+## 8. Top Connected Nodes (Hub Entities)
+
+| Node Type | Value | In | Out | Total |
+|-----------|-------|---:|----:|------:|
+| reporter | `abuse_ch` | 0 | 144,336 | 144,336 |
+| threat_type | `botnet_cc` | 85,692 | 0 | 85,692 |
+| file_type | `elf` | 85,114 | 0 | 85,114 |
+| threat_type | `malware_download` | 84,198 | 0 | 84,198 |
+| file_type | `exe` | 72,007 | 0 | 72,007 |
+| malware | `mirai` | 68,465 | 0 | 68,465 |
+| ioc_type | `domain` | 58,219 | 0 | 58,219 |
+| tag | `elf` | 47,311 | 0 | 47,311 |
+| file_type | `html` | 43,577 | 0 | 43,577 |
+| tag | `c2` | 38,080 | 0 | 38,080 |
+
+## 9. KV Attribute Keys (Top 15)
+
+| Key | Count |
+|-----|------:|
+| md5 | 260,920 |
+| file_name | 200,165 |
+| mime_type | 200,164 |
+| sha1 | 200,161 |
+| ioc_id | 188,851 |
+| port | 160,465 |
+| confidence_level | 127,464 |
+| is_compromised | 125,647 |
+| reference | 111,876 |
+| urlhaus_link | 84,198 |
+| urlhaus_id | 84,198 |
+| url_status | 84,198 |
+| hash_type | 20,436 |
+| origin_country | 165 |
+| first_seen | 165 |
+
+## 10. GNN Architecture Implications
+
+Based on the graph structure:
+
+- **Heterogeneous graph**: 16 node types and 13 relation types → consider R-GCN or HeteroGNN
+- **Scale**: 556,997 nodes / 2,058,088 edges → mini-batch training with neighbor sampling recommended
+- **Degree distribution**: Power-law shape (median 3, max 144,336) → GraphSAGE-style sampling handles hub nodes well
+- **Cross-source overlap**: 47,497 nodes appear in 2+ sources → validates multi-source fusion approach
+- **Connectivity**: Largest component covers 100.0% of nodes → good global connectivity
+- **Density**: 0.00001327 → sparse graph, typical for CTI knowledge graphs
+
+---
+*Generated by CTI Graph Explorer*

@@ -1,0 +1,56 @@
+{
+  "model": "graphsage",
+  "num_predictions": 7,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "filehash:2152432a635db70db4d09118fc469cdac18668f660e13440cf49a70dba9e2b6e",
+      "dst_id": "url:8f892609ce19c6874575e9847ef60cef0ad6aa94",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.874815821647644
+    },
+    {
+      "src_id": "filehash:855c4ffc208f5db19bf518c0833094b58c9ebc3f88b7cf79d6dc1b6acf8712ca",
+      "dst_id": "url:f5495d9bde018528aff5a3834628f43e8a1bb0d9",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8546171188354492
+    },
+    {
+      "src_id": "filehash:0a8a1fb22f419d16950bb0be79d65f03c06e64f4",
+      "dst_id": "url:b72f27b6118dcabe8fb9d36382a5331fe941fa0b",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8516876697540283
+    },
+    {
+      "src_id": "filehash:4e5485992f13c749625e4703116336dbc2d4b1fb3500d7a8ab0908432532c12e",
+      "dst_id": "url:8060d4734ec9cdb95fa8429ec5db3ab5cdc22257",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.848939061164856
+    },
+    {
+      "src_id": "filehash:87d50c68099260e7113894399e76ac467f50775ead12ee88d4b7ab850fcda7bb",
+      "dst_id": "url:f8445ed92d69fc61bb9e62d562559cfe48fd5f94",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8469772338867188
+    },
+    {
+      "src_id": "filehash:5f833a59045463943f6f39ea597eab1d63ee086d",
+      "dst_id": "url:5d03fe715b9d58be5cc03ac8e9efb8d19fa1cc64",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.821389377117157
+    },
+    {
+      "src_id": "filehash:43e69474bf63ff6c96a78e736ab03e460ae8267a591c083a171a1c28724a7e8d",
+      "dst_id": "url:e7a7d919caceb200c0e3f8dac611ef574a1de33a",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8205893039703369
+    }
+  ]
+}

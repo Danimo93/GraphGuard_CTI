@@ -1,0 +1,3556 @@
+{
+  "model": "gat",
+  "num_predictions": 507,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "reporter:18d07721c9dd64cef6126a47907c108333e947a6",
+      "dst_id": "filehash:aeb25c9a286ee4c25ca55b72a42efa2c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9996813535690308
+    },
+    {
+      "src_id": "reporter:22e788a3c7238aacccd68586b93b4a007a69e90c",
+      "dst_id": "filehash:6d8c015bba7cf9663a45bc5f96596a0ebe908e8f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9996695518493652
+    },
+    {
+      "src_id": "reporter:7965177eb04e4f0b6c4fb124192b635fdf154e76",
+      "dst_id": "filehash:ba60d29da7fd4794b5c5f732916f7d5c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.999491274356842
+    },
+    {
+      "src_id": "reporter:c3535c8dc25a70fd3e8164bd4f7b667e919b2dcb",
+      "dst_id": "filehash:e7293d4a96d3bc3910a7f91aa3cc071c9c05f41e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9993633031845093
+    },
+    {
+      "src_id": "reporter:8f5b3da5433f249601166e252fcd32bca53b25f2",
+      "dst_id": "filehash:a18c745ed3d28e66ad4b6d4bcaeed5f0503f2e50",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9992245435714722
+    },
+    {
+      "src_id": "filehash:48ec6530470b295db455bf2c72dc4fbd18672725f45821304f966d436b428865",
+      "dst_id": "filehash:4d42b371508256000cd5de530ca0131d51939421",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9991246461868286
+    },
+    {
+      "src_id": "reporter:660c04a1c7f05abdeabbd9e452537e00fa0a5fa0",
+      "dst_id": "filehash:2d1891b6d0c158ad7280f0f30f3c9d913960a793c6abcda249f9c76e13014e45",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9990614652633667
+    },
+    {
+      "src_id": "filehash:35705c1e9070c07a08346e5a71cbdbc530fc79e1",
+      "dst_id": "filehash:d1237fd461ff62d9c67940090ef1c7b1aa1f17fc",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9989042282104492
+    },
+    {
+      "src_id": "reporter:9d39bda2a325fb67273333b62fffc9dbea6bf87e",
+      "dst_id": "filehash:44e007741f7650d1bd04cca3cd6dfd4f32328c401f95fb2d6d1fafce624cc99e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9989026784896851
+    },
+    {
+      "src_id": "reporter:09ab3ab2d4add4bf041b7764b0b0954e28023c44",
+      "dst_id": "filehash:5e7408a5bbf08f9d7921ca2805a523120cb9a899",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9988089799880981
+    },
+    {
+      "src_id": "filehash:21ff0ddf5c494c6dfa37a4f1e3e90cce6dac2efd",
+      "dst_id": "filehash:2c5e264cb53f44ffea96f8a6b03e1fe0a2481a67",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9986699819564819
+    },
+    {
+      "src_id": "filehash:26265b496a99406a992a76a9b5363d59a958d6ff",
+      "dst_id": "filehash:19f62f13f4aa781756f15e933fbe311efa134baf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9983563423156738
+    },
+    {
+      "src_id": "filehash:9e25db61c2fb977505283a0fce79e9baa179a708",
+      "dst_id": "filehash:09ed9f8c90e2794470fd3e4841860d4362e52004",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9983408451080322
+    },
+    {
+      "src_id": "filehash:2e7f52ab46c13d464217bf653ecf1223074b1912",
+      "dst_id": "filehash:2ba483453e84963b8392b2f8e3fe161b72d0866e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9979876279830933
+    },
+    {
+      "src_id": "filehash:1e28b24ae46c3385d58d148ed497f2336b500c95",
+      "dst_id": "filehash:f848acb94b31369ae030a6acdd34acd5050e1b36",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9979382753372192
+    },
+    {
+      "src_id": "filehash:c2c104f50819f95f49aef50eaa1ed60e17a87ae4",
+      "dst_id": "filehash:82162dd5acae99b6c7e8f565511300047d97424d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9978195428848267
+    },
+    {
+      "src_id": "filehash:8165560ec416522466b69c366773d584418d5e95",
+      "dst_id": "filehash:e905a639eaa517bb04e53b5925e3fa0ac5994600",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9977939128875732
+    },
+    {
+      "src_id": "filehash:ec61fd29b0ebc597847325a61aceac5eeab4ae2c",
+      "dst_id": "filehash:4459b8c75388c690feccc458a07a1187b76c4ee2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9974386692047119
+    },
+    {
+      "src_id": "filehash:2e5080e50ae50ee3d8efb65f89ec8d738333680e",
+      "dst_id": "filehash:bccd56a6b6c9496ff1acd40628edd25e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9974291324615479
+    },
+    {
+      "src_id": "filehash:af8317970ddc7a34b7258649e9372be31e62ae52",
+      "dst_id": "filehash:1ca61c753c29703bf7ab84ecab77d39aed4e316e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9974225163459778
+    },
+    {
+      "src_id": "filehash:0ab048cd20d240cf5069afb335d4ffb3ca938699",
+      "dst_id": "filehash:c4c58ec4bddcfa0cc3321600022c67fb206f3189",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9974179863929749
+    },
+    {
+      "src_id": "filehash:e47a3b0d1229d6a738a33ea351068931b4cf07dd",
+      "dst_id": "filehash:82b3bc0e33767fd3ad6e8b63d672984a53138b28",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9974179863929749
+    },
+    {
+      "src_id": "filehash:d40e327cdb06db476fe57746fdd340ddc3de4f03",
+      "dst_id": "filehash:b2baebe269951a86c0cfa33fd85af0cfc0574271",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9974179863929749
+    },
+    {
+      "src_id": "filehash:bfa6efafcf1f4097340261f364940bd75daa1262",
+      "dst_id": "filehash:8f6a76d9a00438ea6bf4908270b5944cdbeefca6",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9972723722457886
+    },
+    {
+      "src_id": "filehash:775e294d449375bbd1a7db5af6d971c6a997fbf9",
+      "dst_id": "filehash:5bcb9f187320893d1b1c36fa0c18e094",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9972148537635803
+    },
+    {
+      "src_id": "filehash:3f20e1708df97ecbb010c7c513351320c42c9b99",
+      "dst_id": "filehash:78066f82804410625f6cd02a913464e163c5613e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9971878528594971
+    },
+    {
+      "src_id": "filehash:f073f81ba0d191ecd95ecfbed0bc0e3914a6f4d7",
+      "dst_id": "filehash:0ee7c70c8c9601464da07def73ec48a7611002c0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9971747398376465
+    },
+    {
+      "src_id": "filehash:e8db0ab131e6a8d6b6cfb88c073fe5a245daa188",
+      "dst_id": "filehash:96eddcbc48abff1b80384f8fe35396dce960548f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.997046947479248
+    },
+    {
+      "src_id": "url:0e24aaef8731adbc40f67bcc03023cbd662f5617",
+      "dst_id": "filehash:ff4dccc1f400f0e1764942bc5650ec79723dfd1d",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9969931840896606
+    },
+    {
+      "src_id": "filehash:705bd4a96650bf47b2be7c0de4ea571a48057f8b",
+      "dst_id": "filehash:dd7b3ae5adb411c129788da18a339f4cb145cda6",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.996872067451477
+    },
+    {
+      "src_id": "filehash:e448557d26cf2917efded8e30c67db8094ce1f6db78801742988ea21f3429d7c",
+      "dst_id": "filehash:6fdd11d2209522ca7f663d9bd82c45a62bf6027f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.996841311454773
+    },
+    {
+      "src_id": "filehash:4e4f46fca8f9ec1b35217c306a6d8d0223e72ed0",
+      "dst_id": "filehash:cdd19c7d5d0e53194ebd9c33167786292021b866",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9968244433403015
+    },
+    {
+      "src_id": "filehash:6f2fa9050d5b7afc08cdde71aa9073928013b1ca",
+      "dst_id": "filehash:bbedc389af45853493c95011d9857f47241a36f7f159305b097089866502ac99",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9968237280845642
+    },
+    {
+      "src_id": "filehash:2b97f2bc0a93884b68bfba63d74a52dc44cf504e",
+      "dst_id": "filehash:245d110196518314b552ace35696c84526ebd1d0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.996815025806427
+    },
+    {
+      "src_id": "filehash:e24be0cfb060784bc14db8e43786cdb6670d228e",
+      "dst_id": "filehash:f7670c3be122fa68625a0894e798a1ce58cdbda9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9967179298400879
+    },
+    {
+      "src_id": "filehash:46e0a33e7c63e49b42e8adbcfb8207aaab265ef4",
+      "dst_id": "filehash:5171fa6eccfe727afa00055843d7ea09a2eee0a1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9966706037521362
+    },
+    {
+      "src_id": "filehash:48b6f3a8d46dad310d600bfa6d8bd5d6b9028df2",
+      "dst_id": "filehash:e28f8fce4967d516abeb11b5e60a3109d2c2b084",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9966214895248413
+    },
+    {
+      "src_id": "filehash:445d5e5944a77c7f367bf09d97edf2c4",
+      "dst_id": "filehash:cbd1634cf7c638f2faf5e3ec79137db6704ec9de8df798fc46aeeed38de3da9b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9962953329086304
+    },
+    {
+      "src_id": "filehash:e67be50c84e2cc2228bbcdbc7fa99398dc12e2e4",
+      "dst_id": "filehash:32758f6bc3720c4d353b841a36f502cfc2ad081f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9961860775947571
+    },
+    {
+      "src_id": "filehash:40c839469f3fdec3fe4cbc00574aea25456adbdc95431e1e4d32bb8bc7a3ef83",
+      "dst_id": "filehash:edfe121ca8304dde60bb81e72df4c223202f4b27",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9961724281311035
+    },
+    {
+      "src_id": "filehash:f2284f62625f117c57384b1c5b8b8f58",
+      "dst_id": "filehash:cb2741203668f77485440d2589426740",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9959847331047058
+    },
+    {
+      "src_id": "filehash:162b07be3d69748758ce91f3ce81db400eb2818a",
+      "dst_id": "filehash:579f6c8b8d948ec719add8d1f13b47350a27996f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9959105849266052
+    },
+    {
+      "src_id": "filehash:fd2f027744d509ecc9fd0bba86b1dc451f209c27",
+      "dst_id": "filehash:bb389b003091c9839d92862468763f9147d93f8e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9958032369613647
+    },
+    {
+      "src_id": "filehash:cc7055558b8f142a82061f8533601f0351a1ae02",
+      "dst_id": "filehash:79b7a8c978737c274ea58d22b3f879c7721b5f9c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9957881569862366
+    },
+    {
+      "src_id": "filehash:e0adefb780b1c07d80300fd08b163e936a931aff",
+      "dst_id": "filehash:2a1a7607060d166b310907f7887c5cfc5df5e6aa",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.995771050453186
+    },
+    {
+      "src_id": "filehash:7af91b4c0736ca38a342c96375ed2f7f77f957ef",
+      "dst_id": "filehash:a70bca91c0c197599cda23ab51d91dc555395af8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9956538677215576
+    },
+    {
+      "src_id": "filehash:c18485a4e1ce0fe1a59a6f5607ace48b1f7a8225",
+      "dst_id": "filehash:81988f1be9713a20c2ab83d35b1bfc29a7c64417",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9955194592475891
+    },
+    {
+      "src_id": "filehash:93e35b2f8205450c3feae3e5c2b064722ef5bc95",
+      "dst_id": "filehash:664c3adcffac7a08e775eca88e7bf323e8d3e379",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9955194592475891
+    },
+    {
+      "src_id": "filehash:5cfc6fe89462653e176dbdc0dddde270784abc77",
+      "dst_id": "filehash:1e1347db74014db37e8dd883341e5929367901bf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9955194592475891
+    },
+    {
+      "src_id": "filehash:cd44d0ce3326393f9e9533874f22e359a1303d19",
+      "dst_id": "filehash:0c8f258882c43cf9060ad0a78c7fe9524dc42866",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9955194592475891
+    },
+    {
+      "src_id": "filehash:061a7ae55b8f5bc9ebd9a4c4caefd46e54f8bb3a",
+      "dst_id": "filehash:042a8bd1171287d45d740c8fd800c973825dc472",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9955194592475891
+    },
+    {
+      "src_id": "filehash:41e3f8b09378bf94b1f3bed89c94622a3de37514",
+      "dst_id": "filehash:86e61d0a64705f3882a83757c9c66cd68b0dcad0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9954162836074829
+    },
+    {
+      "src_id": "filehash:6003ea15cacc38ea427e51a55968c72b2d54b0e3",
+      "dst_id": "filehash:d1ad51ee745aa44c6b50343c0058ce8d0cf9b2cf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9953667521476746
+    },
+    {
+      "src_id": "filehash:fbcb4f9cb83441f1d1b35b6dc6cda1c033702e63",
+      "dst_id": "filehash:be5ece56ae3f08db8fe4f21f8650e026e01b760e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9950637221336365
+    },
+    {
+      "src_id": "filehash:8dd21b4c266246dab865013f9cb52afae501851f",
+      "dst_id": "filehash:1150c019b10cb70f7788d6a2be823b65c0ee515d44a60202063728824d00740c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9948415756225586
+    },
+    {
+      "src_id": "filehash:b23aa1725045d4017fb1f9c948e40284efe2a0b1",
+      "dst_id": "filehash:f4062804fcade9b6d8c9a36d20ab8ef4b48e5198",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9946268796920776
+    },
+    {
+      "src_id": "filehash:4697ae2fa32aa862ee758928cac3a5c81070eccf",
+      "dst_id": "filehash:9a7f4584b76d222ca39ab4681ce2e7eb2676bb06",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9945510625839233
+    },
+    {
+      "src_id": "filehash:f62de3beebbab769796cc4139463c740db74df61",
+      "dst_id": "filehash:fb501ea9d396f9307b60ecb248930ab156a4cec2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9945106506347656
+    },
+    {
+      "src_id": "filehash:aa190a6f997e40e9d86fbee1f7be5a9283eba0b0",
+      "dst_id": "filehash:8a6bfa0af14f5b793884e31a3016df830e8c21ed",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9944400787353516
+    },
+    {
+      "src_id": "filehash:ba06b9f26861dd52ab10b2234c0858b4527d992a",
+      "dst_id": "filehash:d16c331159a27cdaa6ec9b4f4f288cbce908fc28",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9941526055335999
+    },
+    {
+      "src_id": "filehash:22f46b7a2e4ca25a468f89e3b9136fc5965a3993",
+      "dst_id": "filehash:87e914a8586fb639f6ce3a9e77368b1a4da44f8a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9940592050552368
+    },
+    {
+      "src_id": "filehash:880ff594dbd5fdb421795fec5417da3815358b1f",
+      "dst_id": "filehash:38d88c8d55dcbfe833eb1697beaccac8eebc3ca7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9937907457351685
+    },
+    {
+      "src_id": "filehash:dd20aa7a39f4aeefbccee66165e721a1a5f5a903",
+      "dst_id": "filehash:81b4e1fa4c08f8443a6a40145c5687ec0574a1c0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.993747353553772
+    },
+    {
+      "src_id": "filehash:2d3c9796abf752f2e135165cc98ae6865d39c3be",
+      "dst_id": "filehash:1f8621162595ca516ae92eb868fb73751b0ca2f4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9934689998626709
+    },
+    {
+      "src_id": "filehash:32295e0e509420973dadb6b05d9d929c2b22f8ca",
+      "dst_id": "filehash:3c48b1c0878c44e551f9131deb20d48efa3a3f3d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9932717680931091
+    },
+    {
+      "src_id": "reporter:41f8ef363a84a685667a6d939fdd9a042821e455",
+      "dst_id": "filehash:d398f76c7ba0bbf79b1cac0620cdf4b42e505195",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9930508136749268
+    },
+    {
+      "src_id": "filehash:409ca10aa9023c015582b880a1712a8cef8c1473",
+      "dst_id": "filehash:ec1c6bdb7f46f028876c503a0de613f72f1d8895",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9926481246948242
+    },
+    {
+      "src_id": "filehash:664e418ebd67f487b70fa4220863f8b09140baef",
+      "dst_id": "filehash:01e3f2952d5d5c8af70571808f6e93b76454249e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9926213622093201
+    },
+    {
+      "src_id": "url:01369896a7cd734dd1a5ea76e5ff8be0ef745b69",
+      "dst_id": "filehash:5da741da7823a5ebddd2d5fee560f28e89c74d102efb9dcb81c533db276d26fb",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9925457239151001
+    },
+    {
+      "src_id": "filehash:8b12a36fcec5eb843323ac145c8bd86c6f5a2275",
+      "dst_id": "malware:a38d73fb8061dccb06b9bd7979f0f9530d2c82f4",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9923714399337769
+    },
+    {
+      "src_id": "url:f29b0a9fe7e0ecb57be06d24d49bcb278d893ab3",
+      "dst_id": "filehash:ad1abee55d0429355a2ac2cc84c8e33a9fd911a5",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9922758340835571
+    },
+    {
+      "src_id": "url:a7bc2cd253125bf5bfae863170aeb083229f2f32",
+      "dst_id": "filehash:af34d19ecddd00bdb8b39ea7ae2a253b3cd0c1e4",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.99222731590271
+    },
+    {
+      "src_id": "filehash:f841e066e40e15304e0efec9e8a39be040e93510",
+      "dst_id": "filehash:8e9a6876541a3b561f41cd7524e78dfb91c09917",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9922196865081787
+    },
+    {
+      "src_id": "filehash:b354889d21dc9d8b3a77fea4f195860f73748a22",
+      "dst_id": "filehash:769c57cf27e6bb1bcb4ec455810b02c2dc3185ee",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.991918683052063
+    },
+    {
+      "src_id": "filehash:eb592bddeedccaf00f349ebfddbdd7a100f735b3",
+      "dst_id": "filehash:d5f95de9ba8a360f4f1a672a4c56c525dca61e40",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9918855428695679
+    },
+    {
+      "src_id": "filehash:0dbebe0e7000442eed6ed92f2266ca9ae497eb1f",
+      "dst_id": "filehash:b6e0c6104c63094be3b1d822ef63e9839996243a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.991665244102478
+    },
+    {
+      "src_id": "filehash:d1d622deabc6b51cd8b010081b001fbcc34a7a66",
+      "dst_id": "filehash:156d7fee2a869c9d08f04a6bf22a79dfe1a701fa",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9907663464546204
+    },
+    {
+      "src_id": "filehash:5df9d3cb8986fd39ebfa3f60a6d1d31bab522fa0",
+      "dst_id": "filehash:c41154fa4c0496975eabf801bf7473991c340b52",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9907536506652832
+    },
+    {
+      "src_id": "filehash:ebd724125d52a5c8d98deb8f3dd055422bfb77af",
+      "dst_id": "filehash:d69fa2ca5f9a4f9748e8470aef88a99d181c0cd1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9906975030899048
+    },
+    {
+      "src_id": "filehash:40c4506bd70aa940547b3ffef707e2c5647e908836c489672838479949b9a968",
+      "dst_id": "filehash:080c40632be33e73fc9727ab59c8fd85aa092b7d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9899053573608398
+    },
+    {
+      "src_id": "filehash:b63e3439dbb58730555e67b353ffc602583b4f6924d1bf28a4eeddfd21496c90",
+      "dst_id": "filehash:906a983c98b75a9373f94357e50b3b15107ab9c7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9899053573608398
+    },
+    {
+      "src_id": "filehash:8fc890bbdacbc769ea430e4a582f58394371257ba27ed8c249ffebeb1beb255e",
+      "dst_id": "filehash:9d7040f6b402dc74ac5c089f3e9b9be389f825251042faa78b3063759ebfbb9c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9899053573608398
+    },
+    {
+      "src_id": "filehash:731859e265fda9d6992fb348c36c949ae3fbaee2",
+      "dst_id": "filehash:29f406f5cc8ad0fe259811a4fb04ed95d33d7105",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9899053573608398
+    },
+    {
+      "src_id": "filehash:6013de7e399fa26c7d69e27921201554e6c7061fce8dd511b87a3252ac1a2d56",
+      "dst_id": "filehash:f4d933e71ad7f6042fe26220164290a91e6c5d76",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9899053573608398
+    },
+    {
+      "src_id": "filehash:07163ba5af0327a86c27c45c1d5413072b673f721db8686e7dd9a9bcf918c0f9",
+      "dst_id": "filehash:43604751bb329959a6e5dfb42e544486fdbee855233624e040c5d473624f393e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9899053573608398
+    },
+    {
+      "src_id": "filehash:6c5d017dcc6921a2b008373dca156d6ee454ed875b361c89d2cb724d20929c81",
+      "dst_id": "filehash:3c0e62d2471af44108bc3ebdd75bfa9221d029b0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9899053573608398
+    },
+    {
+      "src_id": "filehash:5a2a1e7ba2989299572f19ccee8c83241eab619f",
+      "dst_id": "filehash:3228982ebea528624f75dbe047e8e305c14cd214",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9897007942199707
+    },
+    {
+      "src_id": "filehash:1d202fad565a154e74abbf1aae9923a24202d7a4",
+      "dst_id": "filehash:098acd06224cfeee51516a69d6bef3634e545086",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9896440505981445
+    },
+    {
+      "src_id": "filehash:99f2c4773560eb515cfcb0ad45cf8e47c46580ab19494463160f885e048ce830",
+      "dst_id": "filehash:5198a3c45910fc2a141c5b2ecd339758b7421ee8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9890777468681335
+    },
+    {
+      "src_id": "filehash:05aa090b88123472d00d676e71c38e974ab3cd01",
+      "dst_id": "url:65556fcdb5df78e2dbd658db043d6b19a4a6344d",
+      "type_pair": "reporter\u2192url",
+      "relation": "REPORTS",
+      "confidence": 0.9889581799507141
+    },
+    {
+      "src_id": "filehash:1192a819c03b0b987d793304112eca75987bc8785410a6648e970f63f0676282",
+      "dst_id": "filehash:4a6eb9d8fc9bef8f992d5004dbacd831cdaaf7820ed71e805eb42ae703da60f2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9885818958282471
+    },
+    {
+      "src_id": "filehash:7d87f5a729eadaf7ebce1fdedb00e80a534a58a7",
+      "dst_id": "filehash:de0cbf55fb16479317c599e9f65f1fb3b9a7adac",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9884402751922607
+    },
+    {
+      "src_id": "filehash:e271e1606262dbe2b8300c6c40a0817d750b8e12",
+      "dst_id": "filehash:14a20fe5fc4966e3ff26e268fb8cb695176b3377",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9881135821342468
+    },
+    {
+      "src_id": "filehash:23ab8901256b114e199f54b7696b0b9dc35904a8",
+      "dst_id": "filehash:f3fe24347e391385c79e5167b19be7f3a7db1d9a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9875843524932861
+    },
+    {
+      "src_id": "filehash:755a51ef6d962965220efbe1d282627af10d8167",
+      "dst_id": "filehash:d6e93cdd41d2f1010a1b1b679c568c9bd01d177a9ef8a600d6ea0b355a5c63e7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.987392783164978
+    },
+    {
+      "src_id": "filehash:3955f6fc16ce4d34bd50409f6f98825d3568e370f9f980d8e82dfbe8d7dbd04c",
+      "dst_id": "filehash:e9d6e4d3b5ce6326dbaa6a0cbf9f979be35f28ea319c199c77639159bac51594",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.987392783164978
+    },
+    {
+      "src_id": "filehash:629710183e38659888e9b0fb9512a91f6ff90821",
+      "dst_id": "filehash:86c4aa11560634429305bfbf16bbc075fed1057a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.987392783164978
+    },
+    {
+      "src_id": "filehash:9cd11bbc84b3baeb7242d3bfbbbf938bf7eb5005",
+      "dst_id": "filehash:d8f394944850e5c00109418d512dca9d5a797cd8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9871730804443359
+    },
+    {
+      "src_id": "filehash:66d813139eec2c8f37999cd613d945d11201560d",
+      "dst_id": "filehash:bd52128874f58a2607f4fe64390dda72eb631695",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9870882034301758
+    },
+    {
+      "src_id": "filehash:9d2f0f4cb20ade7ef24c8f1e2a17b5fa954c223c",
+      "dst_id": "filehash:9847633257f0000fdf80b605b5b67f68a084f98a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9867193698883057
+    },
+    {
+      "src_id": "filehash:8800ed9ad8c767abaa4d6e32b5f2902ee454e4ad",
+      "dst_id": "filehash:5237a318ea4de5a3997f7ea4c5d100d33f06fbbd",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9865802526473999
+    },
+    {
+      "src_id": "url:2035065fb597aa67cc3c112ae05a80af57cd7148",
+      "dst_id": "filehash:8058cb2d324a6a1241e93d6afa52715ce5378090",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.986546516418457
+    },
+    {
+      "src_id": "filehash:2edbc5f9563690725e7ef6aceccb78b39d183021",
+      "dst_id": "filehash:05d468ab518ad76c8d2609f21e957927504d3b6f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9864600896835327
+    },
+    {
+      "src_id": "url:7374d8ac269f7621bfbb9d7cd9665ab821bd6549",
+      "dst_id": "filehash:d2a98247f73d6f6cb86eb5b0e0d80685437f78e0",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9864543080329895
+    },
+    {
+      "src_id": "filehash:733714767a49c00c5c825c8e689da0c3bb23fbfa",
+      "dst_id": "filehash:fe82ca9c694ca26458a01c890e315378e78be962",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9863109588623047
+    },
+    {
+      "src_id": "filehash:977858ccc3cf1c6a1054b4c78cb9583d2d4cf20f",
+      "dst_id": "filehash:290d267bf8da5c0e19c2d4480654ce5de18a54f01d87c7d2916df31e59883bf5",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9861038327217102
+    },
+    {
+      "src_id": "filehash:5b03f551cab70b0280b98fcf16b44d63ec35d085",
+      "dst_id": "filehash:68fad5acfb4356e72811fff45ea1f2c092f0c1c7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9860885143280029
+    },
+    {
+      "src_id": "filehash:605a3695f956878983707b0a22819c853b9d0f7b",
+      "dst_id": "filehash:4dad7db5fc776f570a796d07ae4504dab554fae7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9858365058898926
+    },
+    {
+      "src_id": "filehash:39c03497f2a062be4141c022416c154d2be03699",
+      "dst_id": "filehash:4bf58d8254c63419aab03f77d3db9123cc4109b7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9852970838546753
+    },
+    {
+      "src_id": "filehash:776097ea28a62419945c291b3f395f35a0d4ee958691e677604eb958b04af5e7",
+      "dst_id": "malware:247df3169222fa339e11e3b7df31cf8a3f67a85d",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9849683046340942
+    },
+    {
+      "src_id": "filehash:7e1b0a2bc92cb45e9ab4bf8dbc8546f1ace4fa67",
+      "dst_id": "filehash:5a2268937ed7d3573401aebba002120c0d07bdb8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.984738826751709
+    },
+    {
+      "src_id": "filehash:f29c75e9dd48971ee6c138304e9a0fbc4a07c352",
+      "dst_id": "filehash:9bd80e5bd93e256c7e98581a3f90304d9a048f4b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9847278594970703
+    },
+    {
+      "src_id": "url:1eb8c1f511dff31ae8cf673aa6353e9778456e0b",
+      "dst_id": "filehash:82ebbed64afa974f30a796d774c696602ffabc500596c25472dc74b5e5f3f960",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9847098588943481
+    },
+    {
+      "src_id": "filehash:f7462c0aba91448942cb3cdaed43f404f959af6d",
+      "dst_id": "filehash:bcfc9a96bb2dd485f7a48d236479ecb0052d887b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9844774603843689
+    },
+    {
+      "src_id": "filehash:5c09fe9490fcf72747e98a4fb7cea0c5a0c78290",
+      "dst_id": "filehash:d5aab15b03845d6a738f3737dd3be0983794a1e0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9844774603843689
+    },
+    {
+      "src_id": "filehash:92b66e9db713065f6346d5ab66cdd7921a2f5825",
+      "dst_id": "filehash:97a3d6eca6273db09f294cbb613e11755f1d88e5",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9844774603843689
+    },
+    {
+      "src_id": "filehash:50f552a443dfb9f365f06b5b64439cb1e7256f45",
+      "dst_id": "filehash:bbeb87e862e49905434c9f1fd2de6ad1e5b16e10",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9840455055236816
+    },
+    {
+      "src_id": "filehash:24b1f4360cf2d9a8bd0fbf87483ef6c31eb656ba",
+      "dst_id": "filehash:cac93174190d36df964b7530dec879160060e767",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9834770560264587
+    },
+    {
+      "src_id": "filehash:455d6acc00ba66f71d577862ec8831e4fc280aff",
+      "dst_id": "filehash:8a4fc1ca00712fe7b7b42761f868b50141ece198",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9834736585617065
+    },
+    {
+      "src_id": "ipv4:ed548284ed3a59d289143d935d17ce20c75556b8",
+      "dst_id": "filehash:44346b8523e2dd1d6a722aca7aabccc787a2d8183527cfbe46da8d1a80362dcb",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9824784994125366
+    },
+    {
+      "src_id": "filehash:cd70aae059394a6990b81ec42a9d0079",
+      "dst_id": "filehash:0699150b434c05cbb25217f80809adcddfaa9571",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9819186925888062
+    },
+    {
+      "src_id": "filehash:f024075b6370210333c6426c8f323c81",
+      "dst_id": "filehash:542c78bfc8b43a61b3ee3e9f093854d6b9518726",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9811433553695679
+    },
+    {
+      "src_id": "filehash:69284499d88e11e1c6660d673754b1a9591e304a",
+      "dst_id": "filehash:72fee59826ef97c00b4aa7ade1f079e9ac564ff7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9809560179710388
+    },
+    {
+      "src_id": "filehash:7f11354011a67eb69cc7d34515ecad54aad9ff8e80490221c810c7335567ee71",
+      "dst_id": "filehash:d7cce37facc5e72c11c1f80a609abfc4294adaff",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9809560179710388
+    },
+    {
+      "src_id": "filehash:1a17648a3ec477f839b39a54c8edd377007a7495",
+      "dst_id": "filehash:7a642717b0b4979ed2e1d42373924c5a9450e39a3627f5083400d1f001b1103c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9809560179710388
+    },
+    {
+      "src_id": "filehash:6f452e8cce02aa701c763049af8412eb3c2d7a6e",
+      "dst_id": "filehash:ce6745514ba3cb2ec2e23abd3e146b1e8c77ee3c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9809079170227051
+    },
+    {
+      "src_id": "filehash:e30f079cec5a9f543dc2ba0395e165b322d8b6d9",
+      "dst_id": "filehash:df6d0aa7c7bac926de4dad63322e2c9111b471e3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9798781871795654
+    },
+    {
+      "src_id": "filehash:fd19ab09cdb20daa0c91dc6ef45aee81d85a7d40",
+      "dst_id": "filehash:cd42b35c7c6a77240cf56d7c87d6f0f5163b0d3e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9797122478485107
+    },
+    {
+      "src_id": "filehash:fcc43d6e1d0f85c816ccb272629e196a645da5fc",
+      "dst_id": "filehash:8fcdc406e1c9424347fcaa110a824bc0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9791282415390015
+    },
+    {
+      "src_id": "url:d431c99ff7005fe8a3fa5f71a59ce66da65f1329",
+      "dst_id": "ipv4:e23056bc6d406111477c571f8e93acd87a615435",
+      "type_pair": "url\u2192ipv4",
+      "relation": "HOSTED_ON",
+      "confidence": 0.9782025218009949
+    },
+    {
+      "src_id": "filehash:ed5f63172dd1a73bd2e299d6a48788fcc901df87",
+      "dst_id": "url:6f16ffa78f417c6c0fa192e6c515ba25f830d121",
+      "type_pair": "reporter\u2192url",
+      "relation": "REPORTS",
+      "confidence": 0.9781643152236938
+    },
+    {
+      "src_id": "filehash:cdb892229d803e65027020e362a446ca96b5a3ad",
+      "dst_id": "malware:b108215dc321abc5116659cf117f85d012901583",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9780395030975342
+    },
+    {
+      "src_id": "filehash:63f3f149ea4accea79b181ae90569ac05fbc9c4a56dc6097d4f7c5373aecac36",
+      "dst_id": "filehash:675791976aa7d285cbb7e2be56995bf905b23284",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.977830171585083
+    },
+    {
+      "src_id": "filehash:2fac59925f8d90f52854484240de5723ca5c0648",
+      "dst_id": "filehash:08d1c6ecaced466748bbebfbda7862278e56d8f0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.977830171585083
+    },
+    {
+      "src_id": "filehash:2905426001dee9e8b81c4d009c8c5b24e321e980",
+      "dst_id": "filehash:1499f31bb714f4ae49ee5e24bce3290684f4fbff",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9777712821960449
+    },
+    {
+      "src_id": "filehash:f93f53247039026272703e711411b5abab95f2e2",
+      "dst_id": "filehash:5cb284e9f8565f9fa4dc9a170cba247375a28cbc7141325fd05cfebd3e2494a3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9776803255081177
+    },
+    {
+      "src_id": "filehash:2f3c91416bcce6467f44ef7c7d1ae5a6b0d7e6ee",
+      "dst_id": "filehash:5e3648bf42ba9f89684cc4b795c797e435a11e14",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9772285223007202
+    },
+    {
+      "src_id": "filehash:89379989993075615347755dfece05ddeb20342c",
+      "dst_id": "filehash:6c1af71142020c19216d3f71c0218494e62dad47",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9772285223007202
+    },
+    {
+      "src_id": "filehash:716f0135f828641a209727c0c14388a516905dc6",
+      "dst_id": "filehash:48b7c9805fc30ae673bf354556c5e383d18763c3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9771141409873962
+    },
+    {
+      "src_id": "url:7ce36d6c8d90c4a1e9b5aec819fb34351ae94816",
+      "dst_id": "filehash:570ab6f889e680ca04088e2c4848b3f092d27fe5",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9770536422729492
+    },
+    {
+      "src_id": "ipv4:63e5606ee9aec0bf8e274e762c99225775ace170",
+      "dst_id": "ipv4:71ae16da32441e4f909c29bcc214914d99f5dfdf",
+      "type_pair": "reporter\u2192ipv4",
+      "relation": "REPORTS",
+      "confidence": 0.976414680480957
+    },
+    {
+      "src_id": "url:f65c0fc58b072e39b695f4e2060c612f7c3da9e1",
+      "dst_id": "filehash:bd6bb89ad3712ec0279b008a7b40bfbd66bd31e5",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9762221574783325
+    },
+    {
+      "src_id": "reporter:47ca54f542c8e26e731873f1b6ee4680819a6384",
+      "dst_id": "filehash:dce14ce8b435b0a5f46f83205dde300cdf98feee",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9761413931846619
+    },
+    {
+      "src_id": "filehash:4810327ab269276cb7a29d449aa3ba5195c78031",
+      "dst_id": "filehash:d8ca8d8b6fb49f2e0df8f14a0cf7788c3e1bd873",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9749361872673035
+    },
+    {
+      "src_id": "filehash:1499f31bb714f4ae49ee5e24bce3290684f4fbff",
+      "dst_id": "filehash:bb47713097f9b947ac07d0a83c7c8d249b4f7e68",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9749361872673035
+    },
+    {
+      "src_id": "filehash:83a0c21ecc569b11179c269f1f03cf27cd46f0d6",
+      "dst_id": "filehash:f5d199b92bb985130c9b778aa9d72781c3bf9efb",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9748368263244629
+    },
+    {
+      "src_id": "filehash:cb36e228ff7b02d1dae96c11e490e5031efc7887",
+      "dst_id": "tag:e0bbfde489b701cdf25eb395eda5db079e7e5bc3",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9746056795120239
+    },
+    {
+      "src_id": "url:81cc79f62fa28a3992ff9f80840bbce80ce4f136",
+      "dst_id": "filehash:5859754f602327ec9f13ddaedf4610185130ccb7",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.97435462474823
+    },
+    {
+      "src_id": "filehash:bf8c09a42727df44bbb508e907d206a16399607e",
+      "dst_id": "filehash:c19898fad717fdf4202c8e801c5bd971cd17aa98",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9741295576095581
+    },
+    {
+      "src_id": "filehash:678d85eb343aeb2207ed4bbcddc4a325042bd4cc",
+      "dst_id": "filehash:719f8bf236a15cfc07d4d61cb0d3475c31e52f6f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9740813970565796
+    },
+    {
+      "src_id": "filehash:709c97cb9e6871988e3d5f3a20138e9588c6cfc425ecccf165cadab7c2f26f05",
+      "dst_id": "filehash:536252337214ddd4b271dd9c7679f3babf9efc6a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9736984968185425
+    },
+    {
+      "src_id": "filehash:8c9457985cce5cebf6e937a80d9f138ef9789d39",
+      "dst_id": "filehash:bb11bea463ab1b976c3716591f93eccc71c1a2d1c389a371416b140cd8faa6f0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.973028302192688
+    },
+    {
+      "src_id": "filehash:9e5ab83570b92ea7664a7db3e01022d6b14fca90",
+      "dst_id": "filehash:87d2a4dd825ede9447e2ca6b387978e9487342cf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9726605415344238
+    },
+    {
+      "src_id": "url:41954b8a8fbcedfa34941a16adeb81a886400c0a",
+      "dst_id": "filehash:dced31ca6ee8a0a73efcdf89d15fa27bc2b5a827",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9726436138153076
+    },
+    {
+      "src_id": "filehash:426b6253ef7a4e31cedcb6a27f13bc636a7be2b7",
+      "dst_id": "filehash:5f8b3056b1b1747809b9b5ba2ee285555e6eb155",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9725320339202881
+    },
+    {
+      "src_id": "filehash:e95a3837d1f67d4b3175e23b8422dfcb5d8342c9",
+      "dst_id": "filehash:e3f9321b725b5890fb60857ef8d663252112d2b0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9722529649734497
+    },
+    {
+      "src_id": "filehash:530184df4c2c577c0955ba1ed71fab49042ea8b6",
+      "dst_id": "filehash:1bc5329969e6bf8ef2e9e49aab003f0b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9711880087852478
+    },
+    {
+      "src_id": "url:1770f89fdc345e6e1f02226a82fc6f406666edf5",
+      "dst_id": "filehash:2682c174de65e46a7db43d508505160c36485e94",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9705983400344849
+    },
+    {
+      "src_id": "filehash:3d280715f04fb071c81fc3a0d4693e996cf13633",
+      "dst_id": "filehash:2963e27ffb31ea6b8485dc9823831afe230b9f35",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9702835083007812
+    },
+    {
+      "src_id": "filehash:5573369ed5d370e9f815812097c380d9aea31194",
+      "dst_id": "filehash:5ec455d211387cd21715b1af8084232e40da32fb",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9702457189559937
+    },
+    {
+      "src_id": "filehash:b48e47e8eed01eb98a6bd780ad063b1049da72eb",
+      "dst_id": "filehash:9cd11bbc84b3baeb7242d3bfbbbf938bf7eb5005",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9688358306884766
+    },
+    {
+      "src_id": "filehash:234f7abffef7b4abc400f8fe3569d8038484b871",
+      "dst_id": "filehash:e6488a2fc0ffe51bf4321f80c071217ad34b6009",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9685750603675842
+    },
+    {
+      "src_id": "filehash:fd8f1b5e1a92cb94722b3937c6ec254654a2d697",
+      "dst_id": "reporter:fc28cc466c5ea3616d2ee9d866c21b7b2fc075b8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9682296514511108
+    },
+    {
+      "src_id": "reporter:ccd6d3d0e113a5e2f031a8b48a7609f6ed1c74da",
+      "dst_id": "filehash:e1712e6a34d9f96a6a439575369eb2c7167c2d4a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9679244756698608
+    },
+    {
+      "src_id": "filehash:448d1f970ce6b874bc83e42d35d2227223aca2a7",
+      "dst_id": "filehash:eaf1314d9f547217a454ff62272539193a6454af",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.967306911945343
+    },
+    {
+      "src_id": "filehash:cca29aef8dd3080fe329559c1fc8d223757fa85d",
+      "dst_id": "filehash:9b70cfc8414c8f51d09b4e8036a5b648574a19ab",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668776988983154
+    },
+    {
+      "src_id": "filehash:bea96646d0395144ce32cec3cc18451a50516d22e587a915a37c2add3447c5bb",
+      "dst_id": "filehash:288bdc0c26b01d7557f748dc46c970bba855ea9e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:32d6d339c039e1449d15345ddfa367e28e281751",
+      "dst_id": "filehash:7e5b26e9b88daf4cc309bf1e1911c584083bb60c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:478a90d3e840d13ec54602d091a0def7614833865dcce67df97cdba0f9effe37",
+      "dst_id": "filehash:37bbfbb12766be5ad90947b2016e031cd32a4f1bef0476c65961b794030a0cc1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:a741858aa0f434e989de4b7699551dfa5b685b50ea07a9aaf867ee30c9ea05a8",
+      "dst_id": "filehash:0b1b1d68390552d988837830e79138e227554fc1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:c786734f12be728fae67cd5b77032a4ab92bcd31",
+      "dst_id": "filehash:1f795f1b9ff053e3a07e440fab6c3ca3e8db0a35",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:06aeeb1201d8bd0b7c2de552b075b5047d5088fd",
+      "dst_id": "filehash:9d8fde89c19633f24fb27568ea420a90b3793777422c2017c108bb9e7de63c30",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:cba40186109efc683012b2f45b4cb7400ce21026",
+      "dst_id": "filehash:07a27cd953e547d466896c2847c8968f18a0ce5e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:c76356cf872c72f8cb705737fc5f66a19fa189e9",
+      "dst_id": "filehash:799e03b5135a83cfecb8afb67bdf91bc68cc2a97",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:394e6864bc465adb09c7214b5424f47bf305e8d1",
+      "dst_id": "filehash:97802b1dea30453d690bc2907b6ca1f8f669075fb0c99991fb14a9d3afaf74a7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:a4aa1b3438167dcfdd99f11886b31971c555f319",
+      "dst_id": "filehash:7553b5e3b5361ebd488bcb2588b6fa9cbc70da60",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:78a339ccdda10717f172f2c3b8c5028d1645e4bef2553c310048cc48474c77e6",
+      "dst_id": "filehash:5575476d5d7a7fe817dd97bcf6d7644e96fc7ca2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:3f2c2a27ffd45d9aac74c88a5cca6a086e1205e8a88ad9b951a6b093c0d6ed34",
+      "dst_id": "filehash:96201e0bc9553c13f725f23fcb7f94f5be88e5f1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:0d4ee3f0d61f54789cb970d6889902e7fe4d9f7f",
+      "dst_id": "filehash:6a248710e2ae87a9bcaa2e0bfd7f4414d5809862",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:384dca2ddf2dc8f345192b174a29344c11975e2c",
+      "dst_id": "filehash:ed81b1af043369c8f89cd0eb9ee29633f7cc1858",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:a8135d8e1eacfeafec79805bf07c4598ef033ce67eb934681bccd207da69e46b",
+      "dst_id": "filehash:85fbf7b25b35692558c82ff8cc06ff6725417db6",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:d2fcd0aa013349a6b6356132f39e7936ba6ba9d4dccc19ccee243165917bbe19",
+      "dst_id": "filehash:d417889b3296668d0087038d419ef1c056720ede",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:c481adbd4b048bf821a9e7b01233f1d33884fb5c972a4fc9701f507a3de274fd",
+      "dst_id": "filehash:c2e5a6890e464ce0b57dedea0aeabf4da47171c1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:f25c60fcc9b33d8968b8adf2f007b55a464056ef",
+      "dst_id": "filehash:841ef9f1323b9fe2d873cd2e2d7d7d6762b8a3e4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:9f23d5a2fd461ea6cf66de255a4a2a24f8d2a1493c5d0fca55d0d75f86d41893",
+      "dst_id": "filehash:2587f971e5c83543cc9f6f3c51cb8e06a88c72c6",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:4d009fc6c5021793bed0f0cb74677b82c579fe3d",
+      "dst_id": "filehash:689ec45e0cd5b173b11ca8e316ecc8437cae63ce",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:97b2e0f5ed516c8af0f67192135d424ce8e5136d",
+      "dst_id": "filehash:f40201d63ef8ce03cf2eb785fa8bbb933376ad2e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:e550c13afd2fb9d6b1c126f7bfc5f4fe2b5295ae",
+      "dst_id": "filehash:66dc699e50611d7e45621b430620312753b63c2e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:2ced2e20694ac5fc799ef309a131c969961d9a6fcf98e2a96594f7ec25f650ac",
+      "dst_id": "filehash:d100c67292a511f79bb38a32ef29fd12b9e03637",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:a591dde80f4c026d98cacd520a3d56377c6757f6",
+      "dst_id": "filehash:6dd8ae3d1d268df3b75eed165a13707cc0debb0951c9038677e73effaeaa012d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:e69624902e5f2e5a4203a92b0cf81592a804529d",
+      "dst_id": "filehash:d0f1d466c2e0e8217d64184937941b67a8159ba2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:fc8e855e7368bf32d2e9511125e01acce1a01921",
+      "dst_id": "filehash:49959657c81f3f3b50bf5c10af3600bbfd5dc01507f8105738184aaed98bf093",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:43bea921f6ba7eb3680962541ce3123210ce6576",
+      "dst_id": "filehash:cdbc34765209470ed861dbe905f5db30ff1f85fca4a7c183f16039eed81ad551",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:a9fe209833b6021fe6078f0940002632863f274199000255d33d1e638ad21a52",
+      "dst_id": "filehash:a0d366eb4dfa74314cfadb7f132659d3acaeb89d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:e9b1a9190c791754f9d5a4e817657d8bc4c4750b",
+      "dst_id": "filehash:11a75a0d6c4c7b7ab3e2958f616067f939cb4cf319ed0a9642b9f4910ad94207",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:323df4658813de0b771f044ee29d1e7f5e845c16",
+      "dst_id": "filehash:fbeacc19842742c19181eb930a0cd2baca9f900e388204a30e941090809f7fd7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:fa97c306355ebaefb756e8a2b98b04cdf4a11c11",
+      "dst_id": "filehash:3a56178a1e81d430d532cf977f20cb7640b5e1af",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:323df4658813de0b771f044ee29d1e7f5e845c16",
+      "dst_id": "filehash:60055dfa8b928ef6b28b3a324627aa14ac76f0a3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:593526395cf343459bdc619d8f7be73753a9d782",
+      "dst_id": "filehash:df45616a560f81821767655d5967afb9c35f98a4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:510cc2958a441c76bee5b5058fb7d99da7c7ed2e",
+      "dst_id": "filehash:7e54858f22392573b31e400bb2c79a037941f1e2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:2919b4228db878e636b261adb4df213c17b67ac7",
+      "dst_id": "filehash:45dd842b0fd61b4604f8722f340644658d180620",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:4c87def7846fa5e7d26be97673ba93c089e8c249",
+      "dst_id": "filehash:46ab28771053d0ac2607de413a2cb045aaa8a32b036445b928070ec37eeb130a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:fa879f5e07778c244b79088553f1c115750989645cd109de76563515b165b8ec",
+      "dst_id": "filehash:c298432900511f2f9e5185345b91989564cdba39",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9668556451797485
+    },
+    {
+      "src_id": "filehash:a2dccbcd23297139d06b1f052f515873526ef436",
+      "dst_id": "filehash:3e2bf13579c91f4034332323c4aa7f1cb66c0d3c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9661669731140137
+    },
+    {
+      "src_id": "filehash:0b67d298c72d5ce44862870a253e2fae7011e9bb615b4edb17fee6227f252819",
+      "dst_id": "filehash:2a2f17b25c5f1a527c53f4568cd735e60bab7373",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:d006338f7984eed9ab94b767f3bacf8d2923c98cd1c2812be37da605166f9e09",
+      "dst_id": "filehash:d2fcd0aa013349a6b6356132f39e7936ba6ba9d4dccc19ccee243165917bbe19",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:42186ab13d3acb0b7e4e2d925baf31022f909ab9",
+      "dst_id": "filehash:3dbb71af6682901827c88dc196e9a8a0259f00e0278ca95ab2597adf506c6151",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:09519ea3cd5389a923fef227861326cf8b73484e",
+      "dst_id": "filehash:24df98671cc6a633a835322979ed11dd8ed1fc2b300c8e09263099bf1b4479b3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:ca753f8e0ad5ae7051dfaca77fbc3c32095aa0ab",
+      "dst_id": "filehash:3dbb71af6682901827c88dc196e9a8a0259f00e0278ca95ab2597adf506c6151",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:af281338b305f6db08f2bb8c96511cb1c87a38bf",
+      "dst_id": "filehash:754f0954990bd6d6000f8ff65f0cc8af902636bd",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:dee54dac56cb8e170091ffa913ad62cdf05c8db0",
+      "dst_id": "filehash:b1e23258e292e62e18ad562539f9fc6f8cce9f53",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:32a47b17b2d1b6e513c939aa74e1cfbddd42ebca",
+      "dst_id": "filehash:f477c3b2c3d2a68b19dd133f9c9a4e70999cbe4b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:ff5978063950b2ebae5b44fc4d734ed80961d769",
+      "dst_id": "filehash:9d77a3f5308dc596d62466656c574409df7a1369",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9658030271530151
+    },
+    {
+      "src_id": "filehash:f62010b7a1b10bb8cc3bcdfa7e4c96e4acc5e792d670916e0fd7372288a28510",
+      "dst_id": "filehash:cd5223f70292eed4f3fea9603f2b133c4b463966",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9648762941360474
+    },
+    {
+      "src_id": "filehash:0536536613477dd3af8251b0a5494a6ba87256ee",
+      "dst_id": "filehash:0a77296e9d763cc7fc5b68488c1a66f8d3179518",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9648762941360474
+    },
+    {
+      "src_id": "filehash:228fe5c072f4c5754d53bd04a160cf7b0a76b6bc",
+      "dst_id": "filehash:563946c4985bc83bb1549ca8dc490be8429cef55",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9648762941360474
+    },
+    {
+      "src_id": "filehash:0e91a279f6f6e0d64a27c9cd64859b2f51a5324d",
+      "dst_id": "filehash:2d322854614fd613a33baff88e859ecb1b8a4233",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9648762941360474
+    },
+    {
+      "src_id": "filehash:d6430de28dd1691d899e5e5c82d9c3ee1195e201",
+      "dst_id": "filehash:96ba7ced15ec0f230013c914cfeb20db17d544ef",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9643532037734985
+    },
+    {
+      "src_id": "filehash:66e76a879a7ca8baed927fb539aa34e649070f6050ec8070aeba193d4a5746c4",
+      "dst_id": "ipv4:5a5a14a97646b5313f54cf0de319bd109a0105a4",
+      "type_pair": "reporter\u2192ipv4",
+      "relation": "REPORTS",
+      "confidence": 0.961061954498291
+    },
+    {
+      "src_id": "filehash:b1443644b8afab27c9da08bdaa22496576c0400a",
+      "dst_id": "tag:e260fd9d2ac140ffced69087e352ecdd921f9015",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9608691334724426
+    },
+    {
+      "src_id": "filehash:05de7260d5c5b7f09620ff9ec10f11f7c66bd7e6",
+      "dst_id": "malware:002c6d81f20301877a162de39d31708dbe2ba435",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9600407481193542
+    },
+    {
+      "src_id": "filehash:14efa7cb7feb3d7f223ab61723141276622261b6",
+      "dst_id": "filehash:3f45adde7d8cdef5743dbb4dfa8d69f830cf40d4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9594540596008301
+    },
+    {
+      "src_id": "filehash:07c9a854c028942bc02db8f17036db30dac9c222",
+      "dst_id": "filehash:5b9cdcd1d809773601f109a660dbf35096e6535a933445ceeb8d943322bb42f9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9594540596008301
+    },
+    {
+      "src_id": "filehash:fd0fd2adb51cfb6d891e9931c4055c24c8f28f9b",
+      "dst_id": "filehash:e83890ef64df0a1b5bf52c00e9ffe24c7137c613",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9588420391082764
+    },
+    {
+      "src_id": "filehash:6140e5c10cd37f2230471db06c3b360529101e84",
+      "dst_id": "filehash:89c6a50ae0da39de5c50b2566f219cdbf26b5fdd",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9583674669265747
+    },
+    {
+      "src_id": "filehash:9d851834e52acf77d7cb58b9a205a5451e14bdff",
+      "dst_id": "malware:53b2ed9fb588a293a8aa74e9ef824697bec109d0",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9580250978469849
+    },
+    {
+      "src_id": "filehash:5c2f663c8369af70f727cccf6e19248c50d7c157fe9e4db220fbe2b73f75c713",
+      "dst_id": "filehash:0b146f770e078c6ce267e87906378fecc85868c4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9576745629310608
+    },
+    {
+      "src_id": "filehash:c7111b694d5466521b8769972ff63142ce04b03d",
+      "dst_id": "filehash:22ca140e8e38595b1404f0f6fef6b38e9c1e0372",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9572049379348755
+    },
+    {
+      "src_id": "filehash:c10b5a9b335a84de73dc423e1ca7ac98637b3fd5",
+      "dst_id": "filehash:d5730512c8d9111c9adf242c7caa9905a6a30679",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9572049379348755
+    },
+    {
+      "src_id": "filehash:d4f7f9b2ff7658ead14265ccd8b0e652548907a8",
+      "dst_id": "tag:d1cb5e66445170f0dc420e0c9fb6955666cebae1",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9569609761238098
+    },
+    {
+      "src_id": "filehash:4363f578b56f26b3f170821279fd1b9b9e5d8d94",
+      "dst_id": "filehash:d9f2e95785314c08a97ec4ba2296084f74098bc0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9562665224075317
+    },
+    {
+      "src_id": "filehash:161802f37e4172598cf7a6f1bddced4ee44a611a",
+      "dst_id": "filehash:d2e90dcac830faed506a44cf11a56cf85433e407",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9562665224075317
+    },
+    {
+      "src_id": "filehash:31f75e866a3955ccc760d3fac480650ceac8a935",
+      "dst_id": "filehash:01f0ef34e992536e7730c086b1b6fa884188969a6f6b62cff1e7204020603147",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9562665224075317
+    },
+    {
+      "src_id": "filehash:ab9ede035d7ca89ab2f83812cb0956c3e25ae247",
+      "dst_id": "filehash:2d1891b6d0c158ad7280f0f30f3c9d913960a793c6abcda249f9c76e13014e45",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9557496309280396
+    },
+    {
+      "src_id": "filehash:bcf71bbc4fd3a853cc7fdb812e678a7b6c62a0b0",
+      "dst_id": "filehash:715726dbaa69450c2cda681ff54df88460d53fbb",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9553613662719727
+    },
+    {
+      "src_id": "filehash:f7c3b298464f6c5140bbf39d1b4d40b8cb3dbece",
+      "dst_id": "url:33fc465ebc4ec759f9dce14b07614dcf5a774d25",
+      "type_pair": "reporter\u2192url",
+      "relation": "REPORTS",
+      "confidence": 0.9544810056686401
+    },
+    {
+      "src_id": "filehash:1404bc991bd85a7b8c973e10dfc18e8510324140",
+      "dst_id": "filehash:bcfc9a96bb2dd485f7a48d236479ecb0052d887b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9531601667404175
+    },
+    {
+      "src_id": "filehash:f7f5c99ab6f9b1f86bbe0de6b02f990a86e4fc3d",
+      "dst_id": "filehash:cff6de2c41a6cf8d346c9246c6f234ff66b07023",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9531601667404175
+    },
+    {
+      "src_id": "filehash:4690f6b7ee31f08d068e97dceaebe0bd9215b2f8",
+      "dst_id": "filehash:07c9a854c028942bc02db8f17036db30dac9c222",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.952488899230957
+    },
+    {
+      "src_id": "url:6b979361e603f93e01aa09b76772e32272164ddd",
+      "dst_id": "filehash:c681292e5ee3c13ab1b751dbf42f47a4da961da5",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9518256187438965
+    },
+    {
+      "src_id": "filehash:cf60d99140ca4dd4ebea02896e8983a6f15b709f6102df86309a32098d0fb1d8",
+      "dst_id": "filehash:1d68d56f5fdfc76557ad8b30d0ca88ffcf56dec5eee7717e96c53709dae543a9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9516857266426086
+    },
+    {
+      "src_id": "filehash:73e63582a4ace61d3a535bfbd0471e3ef97a8a8e",
+      "dst_id": "filehash:619d625b08b10bc9685132e967d128d9cbfde7ca",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9510329961776733
+    },
+    {
+      "src_id": "filehash:ecb4ea267a52a14021b7860e4c92935f3d306f37",
+      "dst_id": "filehash:2c72be64320635a74aca1a98d217cddeba9d3180",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9510329961776733
+    },
+    {
+      "src_id": "filehash:58a294df6657bf80579d458e449b701e70c27706",
+      "dst_id": "filehash:e9c2f8fa59316c19303cae59ba48871b4712bbe9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9510329961776733
+    },
+    {
+      "src_id": "filehash:203bfc4e3a273cedfe72d6bf738981bde8e50db5",
+      "dst_id": "filehash:06814df1855fe9368601b7a75ccca475f4de3a2f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9510329961776733
+    },
+    {
+      "src_id": "filehash:d93444f0694347d4c4fd0d39b20b26e31a6bb24b",
+      "dst_id": "filehash:d36444427c008c66f6901ef6eb5009e75478c479",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9506502151489258
+    },
+    {
+      "src_id": "filehash:b2a7fdccdf41b7748896db5ce6dcd5d5b8da8d7a",
+      "dst_id": "filehash:4797b288157fa992bb5d3248e1ea9f28d815aad8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9506502151489258
+    },
+    {
+      "src_id": "filehash:594ca18b030da6262495af12eef99da58b4fdcb8",
+      "dst_id": "filehash:4a479648bf870c6845b7383bd98e68bbda2cdfac",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9506502151489258
+    },
+    {
+      "src_id": "filehash:16e6deda398135c8fe41c9aeccf4c58e",
+      "dst_id": "malware:bc3cbddd5be0aaf658361a6083eab2affb269f8e",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9497674703598022
+    },
+    {
+      "src_id": "url:4f5f9044210d762bed67f52f59e5714c7002aaee",
+      "dst_id": "filehash:0488ded1b993f4fdca90e751a66b538332d7fd6d",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9489401578903198
+    },
+    {
+      "src_id": "filehash:9c401a6c02dcb58e6bfb80b9df2281f76026c451",
+      "dst_id": "url:e2f717450613aa08a31d6da41ee77c9ba9a39eed",
+      "type_pair": "reporter\u2192url",
+      "relation": "REPORTS",
+      "confidence": 0.9484805464744568
+    },
+    {
+      "src_id": "filehash:30010d0493428b7caa37df1c681d720218c06f15",
+      "dst_id": "filehash:22a95560f21ceba0945541de62b98355bcf28e18",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9480339288711548
+    },
+    {
+      "src_id": "filehash:724ef1c307fa9d50b1ad7e36714187d0b6ac011c",
+      "dst_id": "filehash:64029bcd8ad4b0d0fc05a77936995c9d012f6534",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9480109214782715
+    },
+    {
+      "src_id": "filehash:2d1cb943fc7751681e875f71f2021cd80992775b",
+      "dst_id": "filehash:066fe462f7bc0c26dbab7e5fe2f6878c9e30e97b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9478968977928162
+    },
+    {
+      "src_id": "filehash:a895c7a72f646eeb06ba07898142c4b4b6c918dace9ffb8fbc3b6c846f6fda1a",
+      "dst_id": "filehash:a61b05795ce6f292ab30e8d2fb0f5c412f9697b7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9478859305381775
+    },
+    {
+      "src_id": "filehash:22a759b1a76bc8a2f3fa21c9d02c0054d71c555b",
+      "dst_id": "filehash:df7cfc055875237ee49ea9e5176b29a2baf41830",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9475631713867188
+    },
+    {
+      "src_id": "reporter:0b297305e8fadfc19fa718f8be5d52cc2e32fd16",
+      "dst_id": "filehash:81ba3ec8c4fdf1db7821ff31e7a72f4cc5f536fc",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9463233351707458
+    },
+    {
+      "src_id": "malware:2713bdcf7a2ec63415b367bd02cf05660d120068",
+      "dst_id": "tag:5484c4e7e10b2472aa7aabce69b27609b1610d9a",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9462354779243469
+    },
+    {
+      "src_id": "reporter:cd155b768bcc8054a9712473f97c00b4f0c2cf92",
+      "dst_id": "filehash:4caf05c6d98e4be6c28bdd42ef94fa2f33071a86",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9451181888580322
+    },
+    {
+      "src_id": "url:971c2eb9c702ed6407e2340af6d77cdf9f890e85",
+      "dst_id": "domain:2351cce65a9129bbc85ace6e5816a2463542ceff",
+      "type_pair": "url\u2192domain",
+      "relation": "HOSTED_ON",
+      "confidence": 0.9450942277908325
+    },
+    {
+      "src_id": "url:0243c60c621e825b8d243bea7c9cc4164e0717d3",
+      "dst_id": "filehash:8a39578e8a0f42729aedddd3d86120ade80154a3",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9450551271438599
+    },
+    {
+      "src_id": "filehash:f76b83421861134ce54fe3253bfa5bdba8912e44",
+      "dst_id": "url:ac296f57c90bedbcc0abe50a30f0f224c42b955e",
+      "type_pair": "reporter\u2192url",
+      "relation": "REPORTS",
+      "confidence": 0.9431926608085632
+    },
+    {
+      "src_id": "filehash:8afe65b457bb833f8e3a21bf70ab2e2f4589f10e",
+      "dst_id": "filehash:f579c5e002456286eb25f3086d8c9ebab78d9c85",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9429758787155151
+    },
+    {
+      "src_id": "url:e3c5957c89e155264747d7681adfb5b8631d5c72",
+      "dst_id": "filehash:3baabf5d03f985d314b796a7b7addc1e47c5d2a66ff38500bd022b36a405c635",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.942822277545929
+    },
+    {
+      "src_id": "filehash:cd5077192e0a1c905cb4dccd76e2de464fd82d98",
+      "dst_id": "filehash:d07eb2db2621c425bda0f046b736e372",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.942609429359436
+    },
+    {
+      "src_id": "filehash:e2a7a88a4f8d825b28b0a088bdc02389065f8785",
+      "dst_id": "filehash:511e648459f0d42a90927c9ee056404afbb026a8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9420408010482788
+    },
+    {
+      "src_id": "filehash:aa9dd96a84f2f0298fd6f30c82107418e508d05f",
+      "dst_id": "filehash:88e4b4d22a4dfb9eb31b08393d7522cff2ec8691",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9420408010482788
+    },
+    {
+      "src_id": "filehash:09d1903e2247832067cecd7e49ec0fcd3c80dbd8",
+      "dst_id": "filehash:d5f22b635414fb48265bb021d3dc56fa7c26d952",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9401700496673584
+    },
+    {
+      "src_id": "hostname:ccf325aec1957d1d6393b2a456b18ae66236550b",
+      "dst_id": "tag:2857f821314747e9f9f070120f59ff3e43cfbb43",
+      "type_pair": "hostname\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9395550489425659
+    },
+    {
+      "src_id": "filehash:532939e9f40cefcd5e015edacf98272d34862565",
+      "dst_id": "filehash:f112bb524724168ad8959531b16cc741ce8d582b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9393969774246216
+    },
+    {
+      "src_id": "filehash:0e27251b576be7bc5025eda814b31be8e36588d5",
+      "dst_id": "filehash:23dd25647781b0b3d61c4a9c5b0bafc9d3d109c5",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9393969774246216
+    },
+    {
+      "src_id": "filehash:c9cd58e66b831528537cf80f8c30cec8a9211a02",
+      "dst_id": "filehash:0dfc1c3ffd858301b950478f5d6a3e702115ad96",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9393969774246216
+    },
+    {
+      "src_id": "filehash:761b1a2677a49f8fea63d0e9b718ed704e535de3",
+      "dst_id": "filehash:35390312d0b98d727388bf9e82c48aae9947b2d6a0f04028e77ab6e25cf1a074",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392879009246826
+    },
+    {
+      "src_id": "filehash:757b9df28843c658d9b1caae6ad3419a12d33925",
+      "dst_id": "filehash:01a4d74f32fe3bfad763910b366f904adea265ce",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392154216766357
+    },
+    {
+      "src_id": "filehash:e5a9f992c51c8b4e6a0bd69eeadee5d433ba8255",
+      "dst_id": "filehash:91c2cd990c8f41403ec06bd1bafc37350c64dc83",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392026662826538
+    },
+    {
+      "src_id": "filehash:7678db0bc0955e2724f00c798a50b446d5e277c7",
+      "dst_id": "filehash:fa1cee13ec92b30b427097d26f843403e2acb355def3d034df662bf4d208ba01",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392026662826538
+    },
+    {
+      "src_id": "filehash:81071180554602fa44a2e4ba786a5b36ce2730e15f9a490578f703b13ac4e265",
+      "dst_id": "filehash:7d51d497ef5befe51278089e5df51464fa6a2438ddfa9877a4e9c98f6dcd8825",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392026662826538
+    },
+    {
+      "src_id": "filehash:9c174bcec3cab32c55c6739c69a56cbb889dece9",
+      "dst_id": "filehash:227fdbe088771366173624a76b3271daeb356c98",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392026662826538
+    },
+    {
+      "src_id": "filehash:11217e20608641ddd3aad41ac996a6b98a4d4951",
+      "dst_id": "filehash:2e6a134d79612b07c9ac9e00b1315a9b86fe4d2476f378139bc7eecd68e4a060",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392026662826538
+    },
+    {
+      "src_id": "filehash:b14cbfed365ec5b1b7ec904a4281c94237becf5b",
+      "dst_id": "filehash:8767a0d46b8ce39c5cbe8feef9289db0bad62245",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9392026662826538
+    },
+    {
+      "src_id": "filehash:a14b969348c91ab4043866166696cea96b71dbcb",
+      "dst_id": "filehash:c02582dcf8285355dde0aa4b54f8e422d5f69390",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9386761784553528
+    },
+    {
+      "src_id": "filehash:d13b3b157998fd20c4e5fc1305cc00912a4cde84",
+      "dst_id": "filehash:0a2c980cb5c0dbe2d0e596d256dcfc0b2ea58635",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9380958080291748
+    },
+    {
+      "src_id": "filehash:067627da50980a93cb45d199d2ad93de517547e3",
+      "dst_id": "filehash:f6896134aad21c8c65e9a3d80ab629065a759449",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9369840621948242
+    },
+    {
+      "src_id": "filehash:f008b0e3cd6b1f022ba46a7b7fa3947c00bc6c30",
+      "dst_id": "filehash:bd5d615bddedae5c5febb10a2b3fedc6f29b4d44",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9369840621948242
+    },
+    {
+      "src_id": "filehash:25367ccfdded275e3e453e8c437ac985334ee0ef",
+      "dst_id": "filehash:124ccfea01f7586666af3f806b397cf429dcb3da8970a3191b5d6a0377dde7cb",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:093f007fe0a5d7b89cf49191ac5f06fd8d0566bd",
+      "dst_id": "filehash:ec03835bebd61bfb7320d8e99be8a61d06d54c17",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:4c0d91afd88b5374bdbe6997682ba1b7cf33e1960fcf09db90a64ed1c078db81",
+      "dst_id": "filehash:6ae699f0e29f2428cf09c96a095a685bae0b9b17",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:4e00df9bbb33b31de62e2a0319d49354af19eb0b",
+      "dst_id": "filehash:166338671f6e635c0bce3483769300dfd464460d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:b9996535738e6edcd6839570dd564d7878a8769d",
+      "dst_id": "filehash:5ee928cab5c8778fca68b9be190c7c90cde03ee2d3db746f442f9ca9c1da6737",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:400f46618a796a886ff698ec3bc12cf8b5ebe7ef",
+      "dst_id": "filehash:049941c6c5af46bf841f6c74df053d9863f1e9b3f1badf93c7e5c1ff390dd834",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:b49e3eb19b6149a631b568930414d51484151f9f10f13edff24fde9e3160ef80",
+      "dst_id": "filehash:3354005c0057b20aab11df01e77bbe6205986247",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:ce097b528a98c86e3d8996ab5d818b41a7a1abe5",
+      "dst_id": "filehash:2d60d60b316032be46c8d07a783d4331045c98a8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:5cd4ac16e11f4033424818a716de08f5b351157d629002a406c87192198bf4a7",
+      "dst_id": "filehash:1d44538bc4db54d63f6ce0be87f47c728aec6a1e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:29bd782e1deb5a0e2b35627b7d20c1c14f985ea99c5fc9299ecd6fc68fdcca85",
+      "dst_id": "filehash:980db5a08aaf9ad2da63005e9ba6916331c9973547c6efde0452e272cdd64b61",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:ed76f6e1df10e5a7ae4bef18114837c837a6af9f",
+      "dst_id": "filehash:38fcad903fa9f76f2fe473edb5b9f36533e5bbae",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:eb36e241e230db9f279cd90c377e45cc18215642",
+      "dst_id": "filehash:b3632aa5de44b1c880eb8fae0e97966870225adf7ff18ad240157175778de6e2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:9cd644795d4937797174289421ece434a9577d8c",
+      "dst_id": "filehash:45e2cd7579b520e76cbcab19ceb968c8a248c879",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:3598d775a80ef388fca620fee335179b5c64a030",
+      "dst_id": "filehash:53a3208698fd238200eadbedaaa6514d92f54e9c201198285f4167d8f7a7d20b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:a557e6d8716f10dfa8d18d08d89ca2b04e50d89e",
+      "dst_id": "filehash:4da8958c1a74676b7732cfb1d03194787e4a43836633b55a1b1daf61db94c3f7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:af14a866f23d114996ebd1e82b6d1c06c09a64f4",
+      "dst_id": "filehash:dc808069f863ecaaaf5387228af7b4141951b8ddedb80e17d75f1a5be53cc246",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:d04e67bdada143c39533ecc3b5bc1de837d0af7a",
+      "dst_id": "filehash:20faab924df9f91d1f48e44653e317164c860eb4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:f8d457eaf1d1f7862ee31a1baceedbe19a50d43c",
+      "dst_id": "filehash:866f52e714570e89a4deb54272e044d6d1a9f16e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:8a87bdd3aef02ee05edebd3a8a61984d28f4a8d5",
+      "dst_id": "filehash:a591dde80f4c026d98cacd520a3d56377c6757f6",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:f40158c1681afa4f0611e7c48c64aa540831b7de",
+      "dst_id": "filehash:4a978ee93ac4763c0176ac18a3a3ddcd88c4839c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:8f6bfe40cbba3a582dbe62182a418f393be57cf4",
+      "dst_id": "filehash:660bb0b00bc4699d8caa237118d5009145fd7250",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:da2f58c4b980d645020ff188457551b0feb9989d",
+      "dst_id": "filehash:d1b967c4d76722c479f82854997efff85f5af6962272ec9ef3c028ad4446cc6e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9355343580245972
+    },
+    {
+      "src_id": "filehash:5baed5afd234d83cdcc4e3b57ae92b84439174f5",
+      "dst_id": "filehash:6ce77e3081db51cd19f8771b7aaefaaeea8c2cb051c265a1365bc17ba2605101",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9350212812423706
+    },
+    {
+      "src_id": "filehash:58f3fc074a5f8bfe3beda6cd91bae3460a05a368",
+      "dst_id": "filehash:a19fc714ce58f58ca2e3f30cd3fde404e51c2e0f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9346990585327148
+    },
+    {
+      "src_id": "filehash:7a897305229d1899c9df6962cfde77e2f98acef5",
+      "dst_id": "filehash:3cf1dc820f6613c16040c950dda311911609e9ed",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9341945648193359
+    },
+    {
+      "src_id": "filehash:f9f2f2ce11a7f433a84f2b9b55d56ca928dbc625",
+      "dst_id": "filehash:f0035e964386be23ec2bf486454d079b87329ded",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9331308603286743
+    },
+    {
+      "src_id": "filehash:7cdb3a9acc5b5417789cdef212ece675971a90c7",
+      "dst_id": "filehash:ed0232814fe9adb9fe62e04c8982cebf5c5e79ab",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9325389862060547
+    },
+    {
+      "src_id": "filehash:239ab1e0e2343643b65f99a961f84a17aa494522",
+      "dst_id": "filehash:bac3ef7f1ec396090e52fedf151ef7ef7150777d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.93190598487854
+    },
+    {
+      "src_id": "filehash:974488fabe1dcc2adf53e99c952e60c3fd606f63",
+      "dst_id": "filehash:5723605721509a00ab13c8a46de326b5db6b4f82",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.93190598487854
+    },
+    {
+      "src_id": "filehash:dcc999be8d60523c69238b760aa300235a8fb461",
+      "dst_id": "filehash:7753f78709ec0db24d20e29da7631bee5ce121d1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9303710460662842
+    },
+    {
+      "src_id": "url:9b725c693086dc5e92966bd3c1e28b13e24097ff",
+      "dst_id": "filehash:e4311b3d39c36f102ef01c5472b84f3d043de23c",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9302135705947876
+    },
+    {
+      "src_id": "filehash:ff22fa61c21fe779220ab2a732fe6b600353428c",
+      "dst_id": "malware:f9352876bb80ed78b9b1a492a8a4a3846b6547f6",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9301276206970215
+    },
+    {
+      "src_id": "url:a4d7be63b9b473c842fc242309a801648495910d",
+      "dst_id": "filehash:f52670aaa63fcba2240ec5e0549d9e3c5d8decdb",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9300808310508728
+    },
+    {
+      "src_id": "filehash:86c82af9ff33fb2aa29a1d02aac55fdf583375bb",
+      "dst_id": "tag:801ed0bfb6462594954b948eea1e9dc35b5b13c8",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9288136959075928
+    },
+    {
+      "src_id": "filehash:4231ebb949d9007d140786baae45768bd7c075574a478c18b3733aa055591663",
+      "dst_id": "filehash:5c9308969d6a015234d0edc048c1b68908e5b699",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.928451657295227
+    },
+    {
+      "src_id": "filehash:c76ededf3edc8f9f67cd7a5e2698e4d265eda7d1",
+      "dst_id": "filehash:94bb47119f811edc4971a70b2ea6e32810d37892491b37171b72d57f84c34f21",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.928451657295227
+    },
+    {
+      "src_id": "filehash:5a4e47d2443f5acb550355d2a614b2d5a5b7b4ab",
+      "dst_id": "filehash:eefe1e31560772075345a4ed9b83715d6a9f5579",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9280505180358887
+    },
+    {
+      "src_id": "filehash:25d37f0962a50f37fa097aabff21cd9eee5f864c",
+      "dst_id": "filehash:f3c34bddbc9b95907a669bdd3b8a775cecd22a29",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9273914694786072
+    },
+    {
+      "src_id": "filehash:6949faeb5e9c18d14f5e60f33100127da791a448",
+      "dst_id": "reporter:505e060600d7e65028fe8460ba21e00a2de3d8fa",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9273478984832764
+    },
+    {
+      "src_id": "filehash:75b5b4808d7b43b675e6f021c5451ee0916ea6b5",
+      "dst_id": "filehash:536a48917f823595b990f5b14b46e676",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9269866943359375
+    },
+    {
+      "src_id": "filehash:60775fb4bf32a083e97f7ce059a9a48c55d2d414",
+      "dst_id": "filehash:0ac3659a3cb28c5140888645428355a7e6b8c1a0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9265682101249695
+    },
+    {
+      "src_id": "filehash:f0328fd99774625861ca5887b99f6a8ecc659d62",
+      "dst_id": "filehash:8765613dbb347f1d5243b2a1c611deffd84b317e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9261939525604248
+    },
+    {
+      "src_id": "filehash:de9c13b1abeab11626a8edc1385df358d549a65e8cc7a69baca84cd825acc8e7",
+      "dst_id": "filehash:e4b8fc0f61bcad6713f1867bbdd68697cf3c0b4f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.925650417804718
+    },
+    {
+      "src_id": "filehash:b48d295ac3098e9ffc36914ad09f4ef011db1221",
+      "dst_id": "filehash:1656361a2d9138e76c0f83cd70c9c8fb42421e9a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9256479740142822
+    },
+    {
+      "src_id": "filehash:268237ab45430cbadf4596d08f8bda2fb7c36b4b",
+      "dst_id": "filehash:d9aecc9d4bf1d4b39aa551f3a1bcc6b7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9255949854850769
+    },
+    {
+      "src_id": "filehash:6dafad9844bc3398b9d173bb99ed04305ff5521a",
+      "dst_id": "filehash:b4d2dc12470a7912b2350d93b8d0970959600ef2ace4422016d518be3edf80f5",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9254927635192871
+    },
+    {
+      "src_id": "filehash:46681870ab27bd84b341962e896489c2a527b614",
+      "dst_id": "filehash:86110e2ed953406fe7ad7bf24c4488adf2803998b2e3a2225d386b98b021b0cb",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:19a3c01f828bf994722e1b0a918cadcc499d669f5255e50e4d506b29674f2c64",
+      "dst_id": "filehash:49dc5404a8267d0ff4227a24ef1bece79c87d50e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:26b41c8a665500e0958c5553ce95378789805e29d6c56092e5ac265187a05e28",
+      "dst_id": "filehash:4c0023e96ef2172d406e0cd9526c38266de60283",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:5cd4ac16e11f4033424818a716de08f5b351157d629002a406c87192198bf4a7",
+      "dst_id": "filehash:c6113d38b157b316943297f3981f9cb3291e0c4b62fbbded5143d115586fd1dc",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:88d19c876715a282a015c9042f10423d71a7cf27",
+      "dst_id": "filehash:b62882d995056971e0c6803a9b3192ec20c798346190cd1e74cae8bcc58cd91f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:9a26a20c1c856f0c56fa47bcb82c6d12efa2ce61",
+      "dst_id": "filehash:063a9e7683d60da11dc16038293f7186e726dbc7901ac56ab26344db89f585eb",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:7a242a960861efbae315a471853f89b030b01583",
+      "dst_id": "filehash:cbafd2f403fc6c5bbfafff4edf8c57b088259d1f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:fe71fc46fbe41a00b7f1dc215e684196096b3b51",
+      "dst_id": "filehash:29bd782e1deb5a0e2b35627b7d20c1c14f985ea99c5fc9299ecd6fc68fdcca85",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:51153d5060f40d5a3fb0a666eb4ddb98443ad040",
+      "dst_id": "filehash:b19f0dc3adc32f483f92eae6851e4cc2050aee07",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:47513be3ee6a02fc6f172cbb49d855fe5aa2749d02a9b0fe9feaff34b159ae82",
+      "dst_id": "filehash:7e80a72fc6c2a26bc1cdbcfe78174dd688ddd648",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:3e25af8320d27e54a4878bb727ef363c8dc6bd9e",
+      "dst_id": "filehash:4eb1a37274f073ecb85b7777edc838551dc465efcc63477f333b907bcbbca7f5",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:eebbaa24d7dd9575572c9ef524316048fee123122c83b2fef6fa0912f798bfeb",
+      "dst_id": "filehash:afb1d61187fd66f3cfa5cd9c4fd21314fb29e15f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:caa97772cbb0a459a26d57b095e2e2b2329d9595167755f2de6da963bba67427",
+      "dst_id": "filehash:9170715fdbead25e7222802ea0398b2910be15f8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:9953780c9e32b72048ab50b001181b55e9f0b1803b322c02d259265d4fa0148f",
+      "dst_id": "filehash:3a050583160ffd02d0640d8540e7313b9d3e3072",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:404d195d5e3536933413f19e53307a14b099ba7872f9b6a4794dc09795570f03",
+      "dst_id": "filehash:3267485f753ca20ad6384328b42444aaaaad5746776b38b8b2d707f5f0439931",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:d6aeb9e5221cbc332054b3d03932f75e1df0da72",
+      "dst_id": "filehash:79ded91f88c22c8a2ad3c30dbdee40dc576b3c5f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:4c20a5442aefe4858d9f8af8c93d685d38e8cc0f95a461ba331731ac60754626",
+      "dst_id": "filehash:8efaf971e05132d95b89c535190c1c60cab6ffd1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:80b1ca0cd6db7eb76b8a7c24cf4f00b49e1f09d7",
+      "dst_id": "filehash:4789c816b9a167518458f48bd45bea58c9387cac",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:77af6ae114d5c77b4a54aada5bce14a97ce03c9e8c3464641717771f5c84b421",
+      "dst_id": "filehash:68143a07993260c788c29acd4041625b662c504c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:d182f04d80d1ad6c29e9f57a4b87f9b1e43ec152",
+      "dst_id": "filehash:eb860fb38819b401d0a3ee1c1309da8a5e431f9f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9253132343292236
+    },
+    {
+      "src_id": "filehash:337ba0b5d40387f0e2dc8526e12771822621bd4dd5d16bfe3eaf7c4b842d1fc4",
+      "dst_id": "malware:1321c8235770d32943333f8435d8307836d14127",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9250397682189941
+    },
+    {
+      "src_id": "filehash:7b9cd033e026cb798edc7c8bbe9022ae83c97c5a",
+      "dst_id": "ipv4:494629ed5501362825fbe67884afb8da1f23474e",
+      "type_pair": "reporter\u2192ipv4",
+      "relation": "REPORTS",
+      "confidence": 0.9240816235542297
+    },
+    {
+      "src_id": "filehash:061ef69bc4afd07dda116f2a269bf3a079cfe977e7e2d39f0602c3e0d60dad06",
+      "dst_id": "filehash:7a242a960861efbae315a471853f89b030b01583",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:dee54dac56cb8e170091ffa913ad62cdf05c8db0",
+      "dst_id": "filehash:b1872d39a3f4761e3feb01fc9278424ecc3a4335",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:10d8486d8fa34d6a50b650d5555ef9a40091b1882715d9dc2b485ddd5c11e698",
+      "dst_id": "filehash:bc42c500ddfe936e9f0cef1aab23de3458bf4eba",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:f651561acf8ef81c38b39a952024677e23417078",
+      "dst_id": "filehash:ee80e11d6264215c437349e78e640fe9302a5d01",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:017168f27dc8e456f30549f9aaf51ac80079d634d49bff6e1c680462d397adca",
+      "dst_id": "filehash:efc0b4c5081ab50a3d1985ee29b960dabd7578a7e1f1b06381ea3fe7aad7c8ff",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:9cbe424b4cd36e8e135f2b555919862e8955fd5fefd69097715722280d2b5763",
+      "dst_id": "filehash:a88bac75d15d1bfcbfa547e2c0b2a42afcee8481",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:1ee4775eb6719484597dfe33fa6768228a751f74a7ddcb4035663bb5681beeb3",
+      "dst_id": "filehash:94e06de12342cde5ecfef11f4ef1b254d0461ba7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:d848a2e007bcd541f890c8d9e8405157355f4068574db765b7eaad62e7482059",
+      "dst_id": "filehash:5d2f8795adca89134e4b5a876466b04e35b22ad538dbefd2185440c38df42aff",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:b0fb3cc74d18179c885f4f13225ec29acd49273218cce1bb67824e2bcbc7a723",
+      "dst_id": "filehash:5fc15121412e464a3c8c0fc2cd305c484ff88f50",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "filehash:424dcf52b1152d0224ca0f98eaa9bcbc80d5dd61101c89af7a0d706f80c902e3",
+      "dst_id": "filehash:13b1bddd77426ebf7a6b89af10b337f153930d1d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9237752556800842
+    },
+    {
+      "src_id": "url:dc965f39f4b2210ba5bd1e4c1ddf80b383f13749",
+      "dst_id": "filehash:99b3eb8ab137d15f1fd1d1062e116fbbe95ff881",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.923232913017273
+    },
+    {
+      "src_id": "filehash:02fc12065cd033516a34e0a3493f54b15c8d2e98",
+      "dst_id": "filehash:51ebf63360efae592215332346a9da933d0c577d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9231194257736206
+    },
+    {
+      "src_id": "filehash:15a273ce14056db1e148063f61d7d7ee842f5307",
+      "dst_id": "file_type:978ea7af39ad5fefb6bfbc82a1c5023494bdade2",
+      "type_pair": "filehash\u2192file_type",
+      "relation": "HAS_FILE_TYPE",
+      "confidence": 0.9231131076812744
+    },
+    {
+      "src_id": "url:cb46d99481aeea36d54c832befb5dc8624fec0e4",
+      "dst_id": "filehash:9d7cb2d3c0e588ac378a7ecae79e2cca803e5b38",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9220260977745056
+    },
+    {
+      "src_id": "filehash:ecafd18ecdf7175aaacd765f2e1e0254fcd52989bf903df27b2be2a7c3855317",
+      "dst_id": "filehash:105d7f017dbd32958ec1e1f7fc8aabc94294a2f8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9214544296264648
+    },
+    {
+      "src_id": "filehash:855055a1a1e504d6af46ebfe4f8e1dd876f06d5f",
+      "dst_id": "filehash:ae3617b76360586f6b73419e3d90cd561aafcaaf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.921333372592926
+    },
+    {
+      "src_id": "filehash:f06f507d3203bd8b35c75e4c2b7a25ddb7a1cb2d",
+      "dst_id": "filehash:c3f3275379c6eb48bc715f42d29ad5d133b09cd7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9206454753875732
+    },
+    {
+      "src_id": "filehash:8d4ccdc639e02c5af3389f2195bd047333495657",
+      "dst_id": "filehash:766442a53878217ccda6bf9e913a4a9af7cbc701",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9206454753875732
+    },
+    {
+      "src_id": "filehash:fa254ab1b68a2aa987e8b54234cd107c71860c99",
+      "dst_id": "filehash:29ca8251ba53d728047961b061c99c05dc412068",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9206454753875732
+    },
+    {
+      "src_id": "filehash:a34e5562b000ec7054331b25a58399bde6a1fa0a",
+      "dst_id": "filehash:da5745c2cb18ef21971269c5d4719fde847f9a62",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9204897880554199
+    },
+    {
+      "src_id": "filehash:a06e982df903e1bdec1f3dfadc8d052ae57c6fca",
+      "dst_id": "filehash:17280a1c6d57e3b75102ff8f473942036e6749ed1464152f85c5295c46fc10a9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:acfbc4342c62bbc072738209397039b8740e47d450eb4450f55c4f23a1bd36ad",
+      "dst_id": "filehash:49e6aa7bd1f0d4c76eb8feee3a39915e0a934b3d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:83589fb11a9b436813166ef5434d4cd97e356ad1",
+      "dst_id": "filehash:03c2d6b386036590d6d55c154819c1058f1bc9f3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:557fb5b82b131e8c22a238f8fc53f2dac1b8acd4b9140575fc8a794ea321229e",
+      "dst_id": "filehash:9924d550be21a11312b3e6bfa85e273c773ae9d8daca46124b78c7a5cf8014c3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:2aa2733dcf96b4f789ffafaa15b76b65c795cee069ef2e047585506406a46def",
+      "dst_id": "filehash:3ec6992d402055b5e92c7f8c1024e1e6c79ebc99",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:ba5c6b14a9bd5ffb878481de784b0928e4ca2976",
+      "dst_id": "filehash:05bea67dc14c9b04374f96299b4d1481b979dd6e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:59f1d3c8cf7c6262fc4c1487d6263af29e6fa70d",
+      "dst_id": "filehash:2038e15bacc58424937c541e87af3ac33f9f6a6e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:c188ab039d997ebc7f2ea7e6ef45cd64fa4b694b",
+      "dst_id": "filehash:06b693f37e833d4b27cc204e079dbe7b50800d41264f5df1e746e4416d62f1cc",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:7c039bc103f815abbe2a5133448b23bbb3a10584",
+      "dst_id": "filehash:f30df6843d54c75c01dd8618d4245215498b9286",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:fb8550b56c33f293a388617c9f593172e0cc5943f635a2d7065632cc47192b99",
+      "dst_id": "filehash:8c61fadaf0677e5912aa3267de2c4160f84feb40",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:aa3bb72e02cec848b27b3592a7bec4ba1b66915e",
+      "dst_id": "filehash:74287dcf5d939dd2fe82f82322922faa7ef2dba0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:c7395747991b37d3930cb7e44e5ceaec0fc87e83c636955bc16e076c705ddeea",
+      "dst_id": "filehash:9e11cb6308d613935165336a23c30e2402642b480804f702c4a3980ae2312be9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:c80f1d0f9d136512c4e9d83a082ddd14efd3af95",
+      "dst_id": "filehash:40a9d16629adecebfc266e3e97f1b390a1ee9740",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:de3bd44346ee186e67fef4c87774f452833e37908a3dea173c2969ebe2443ad6",
+      "dst_id": "filehash:b3f7fd71a6b51a1d52dfdca30e8cfb991febfd63",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:6750b97123ed0b62286192a6eb27cd4349c252d3",
+      "dst_id": "filehash:6f596607bf308e02e82308d7c4bcaefec6f3d07b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "filehash:3a6cdf4d9eb0d91dc2125de430207fc449a34acb22787078b19b11df5b42ae32",
+      "dst_id": "filehash:e2470a1fd1d8c4588ccf0509ada17e7b62bc0d5f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9203163385391235
+    },
+    {
+      "src_id": "url:27240b98045ab7d4a3eb381f34287d38ea965b1a",
+      "dst_id": "filehash:db0b0c7cab44b1333b6f94dc3b999e8dfe692df8",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9202738404273987
+    },
+    {
+      "src_id": "ipv4:14642c7155a684d27a29a5b9070ea6128ea81ebd",
+      "dst_id": "ipv4:811b0c7fc16f3d54b622ac80128cb510948b255c",
+      "type_pair": "reporter\u2192ipv4",
+      "relation": "REPORTS",
+      "confidence": 0.9197800159454346
+    },
+    {
+      "src_id": "ipv4:d72d00795137310ed17743cce4daac50501f69c2",
+      "dst_id": "ipv4:034e66751bf56495e1b333d3186b48e2fbdf4da8",
+      "type_pair": "reporter\u2192ipv4",
+      "relation": "REPORTS",
+      "confidence": 0.9195630550384521
+    },
+    {
+      "src_id": "filehash:a820c039f6e0cae6064f45e453d5d4fbeface35e",
+      "dst_id": "filehash:dcfe333fa768c049be5e0fc3aa5774fa97347196",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9188514947891235
+    },
+    {
+      "src_id": "filehash:b706db80b1a106ba605b3a315bf9a43f4b596fb0",
+      "dst_id": "tag:36556d9ad84ff263091bdc850482b101e0f4a6ce",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9172573685646057
+    },
+    {
+      "src_id": "filehash:3d29df701e56080cd1dea5470f0dd351cd876be1",
+      "dst_id": "filehash:2436465429e64d0bae32c51515ce265486f719ff",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9163601398468018
+    },
+    {
+      "src_id": "filehash:d69cbff6c1c11fdb7bf99ad039d225e9dff3c92f643d09ce51007ff2c71570b9",
+      "dst_id": "filehash:36bdca35d50364cbd10262b45fba0606654a8e43",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:0ecde1ca6a8db4cdfed225efe3161b72eb7b0e7dd9b15623abde1fcd81f77137",
+      "dst_id": "filehash:b40beba50f07548ffb37dcdde59a104d565e1b2f994d53c564eca32af777aa96",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:4a70090c6e45ea4e465b05d22d335b3e6391b66d",
+      "dst_id": "filehash:d47ec613c0b9c1e266c5d8bb1c226408b6c7dbc3",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:38c1839a16fc6644ece9ab7f005b5cd039536bcb",
+      "dst_id": "filehash:f09cd1e9647b249b2afaf61a3d2a241af26e1c8d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:ba4cf5723b9fb243dafa28cb716b86609d91c7cafcc87ff28ef2b772604a1dc6",
+      "dst_id": "filehash:4f3084bbfac2cf3a36fb2d6a4cc8ffcee31c64e0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:4c9d780aa353827c3aad739f90088221c09a77be",
+      "dst_id": "filehash:137b478811aa5d04efa9d5d8bd90c04cf28cec82",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:6cd56f0b601722945ffc79d0a5468784fe9b1552fdd1931a64cd0f5608a7d697",
+      "dst_id": "filehash:9953780c9e32b72048ab50b001181b55e9f0b1803b322c02d259265d4fa0148f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:77c8c7129c35b6b5106cc8f5183c56a8764a9a57",
+      "dst_id": "filehash:66ec1508fb3c6e4b9328381b27f6d7f0121edb42",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:b3287ba04019c383b440353127c073f175c39133",
+      "dst_id": "filehash:f61c347ad5fc67070b8fa1759b3ee8a431908819",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:ca28d015d4603c14ad88780e3e0bef5b0ef5d864",
+      "dst_id": "filehash:3612a11c40daf008ca674fa1339d92c5737db78907d3aa6fcf5a88fbad381fa7",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:1ac58b42aac805c0f74a459d07769052e0b0f37a",
+      "dst_id": "filehash:afc5ac87965cd297d3717e716130b689ab79d6e9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:eaff77da0437e7f8b97254a138538f4368a6f42182f131e1c7182923d1a5db85",
+      "dst_id": "filehash:0621414de2999bb831377720b70c2e58ed1ca506",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:3f45d323b8c7ad7590fe792388dd5c5d722f36d64177e091869134b707a0b60a",
+      "dst_id": "filehash:19cf91839b26ab929f6c2427c4af594f67aa3c79",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:0eab7ceb40c73e6b29b11dde806b0ef0abfb475a",
+      "dst_id": "filehash:9170715fdbead25e7222802ea0398b2910be15f8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:85634b825b8015e7f87bc314cea727dc54b47e93",
+      "dst_id": "filehash:e17c5efc9e4ae1e9f826ef704a4632c5938009c6",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:e877c7f88e28ccab6de29ca7556eae87e09496a9c18d1aa3416dd0e029407aba",
+      "dst_id": "filehash:2f239530189c70a045d089aa28db0210106c0c0f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:6da1e61e09e858e571bc76b70e0d2cf408341508",
+      "dst_id": "filehash:e1214c0213d5c11a0e1b64f72e4d851fddcbe7522d864dc22af29d3fe7f0297b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:7f109e37d25c497e43ba66af8ac83b6b02feee9c",
+      "dst_id": "filehash:9e30e012fdf7f868dc7bf8ec003624a49a5a7a7b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:660bb0b00bc4699d8caa237118d5009145fd7250",
+      "dst_id": "filehash:17da84a298bf94dd33832bcce2f1fc3bbbfecda9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:1bfeada59790096161306f969c3b631b2f4098b4d0269a97c4e9518618d6eac2",
+      "dst_id": "filehash:0d468fa4bfc0fa7f1a87d347938dbf60ea563e7d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:0132619e0b5cadbe652623f109c3833fd37b4b6d",
+      "dst_id": "filehash:5d2f8795adca89134e4b5a876466b04e35b22ad538dbefd2185440c38df42aff",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:f960a9ac07a61b6ded4deb0eccfe99e54ea6c47d",
+      "dst_id": "filehash:bff745b436196bede6b3aa2dff9b86b17af0ecee794f2b81e1c5bc814cc38dd2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:e713901c621afb075d0c001a7945cf2f2f4eb80d114e15520fa07d784ca3f028",
+      "dst_id": "filehash:50e99e193d2fc952482e6a4e5890439253e9d9d5",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:1b28aa319996142598f385ee3ed65a881febc83a",
+      "dst_id": "filehash:699f54e3ab8960f2def82ad7e7bc40b22c05c17aae5165ca65cf8859d5fd95cd",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:8b740c1d29a0c1607868ad3bc5a094e35199e38e",
+      "dst_id": "filehash:11367bc6693c7f452d56a63cabc7470558704eb8088348656459830ed1b7de7c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:b03f10218071ba223f7489685dd73bfaf636d961",
+      "dst_id": "filehash:e6d3de7d47f77f881290176df9198f2ec32761d46bf199004d7f768c47d4a1b6",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:eaff77da0437e7f8b97254a138538f4368a6f42182f131e1c7182923d1a5db85",
+      "dst_id": "filehash:46cef498823dc4947aead0a5f71239d622b3801f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:a07e0b088aaecbda8acad232273baeb5195959cd88208b3344b461eb196161d4",
+      "dst_id": "filehash:a1ed68fab29c6dc56e447763b4c8dd4c2e7e68ca",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:c2364296ee0035d245976d6dfd78f78589f62df0cf423a6b97a43da2350139fd",
+      "dst_id": "filehash:6b7b52355a19efd22232b02975060578839ebef4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9161338806152344
+    },
+    {
+      "src_id": "filehash:3d280715f04fb071c81fc3a0d4693e996cf13633",
+      "dst_id": "filehash:e19c7d3362e15ecef3469331a9a7e471bc69b4c1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9154529571533203
+    },
+    {
+      "src_id": "filehash:930c4b8a868d8ce9dcf45a4490f187f1dc4818369cfdf56fb350563b9640dfbd",
+      "dst_id": "filehash:e150d073e77b39e9e0d0eadfcd4ff6615205196d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9146220684051514
+    },
+    {
+      "src_id": "filehash:d95e3d273d4800e285f61b1a417343cacad472e3",
+      "dst_id": "filehash:992c7fa99c906a22a35faef865b21ea6f2499264",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9144614338874817
+    },
+    {
+      "src_id": "filehash:01a9aadf4f6e6a58d38f97b39b64d143286d894b",
+      "dst_id": "filehash:fc0be142a0d7da29257e8bd112f9ac1ce705f425",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9138211011886597
+    },
+    {
+      "src_id": "filehash:3f254e96bc886246519de494ba9b7f45c0188810",
+      "dst_id": "filehash:74ac0b095f749e0c1ee1b1c5b7b19a1c45d702cf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9132799506187439
+    },
+    {
+      "src_id": "filehash:d715d3c5ea2127216acbd5bb988d10f8b2a1eeb8",
+      "dst_id": "filehash:38a599acb4aa54c90267b251c22dda1a994bd65d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9132799506187439
+    },
+    {
+      "src_id": "filehash:a058b68ba0f4c79a3dd08659f90d29d8280e4418",
+      "dst_id": "filehash:551d343705509524c1b64a3f84dc701e5934424b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9131245017051697
+    },
+    {
+      "src_id": "filehash:35181274db58a95c48d344dfa968443c377928b9",
+      "dst_id": "filehash:be1cbf7a683a47da332a4e6833cee4e8567c717c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9131245017051697
+    },
+    {
+      "src_id": "filehash:c41cbfde89e21b93df9fc16acb0b27921f0a78f6",
+      "dst_id": "filehash:63ab594a265efd07a99c095e8bf3f63b2838147c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9131245017051697
+    },
+    {
+      "src_id": "filehash:60d09857df6d6ab5053ad090fa760908c51018b5",
+      "dst_id": "filehash:6becc02d52fb9524745eb3462c6a874a2239e4f9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9131245017051697
+    },
+    {
+      "src_id": "filehash:8bb82efc10338bd051f9b8e3e811215a663753ba",
+      "dst_id": "url:91f0be4c34b5d91627eabb2355713999695bb4c3",
+      "type_pair": "reporter\u2192url",
+      "relation": "REPORTS",
+      "confidence": 0.9127346277236938
+    },
+    {
+      "src_id": "filehash:4202a37e620dad87eb93552ceb19a2d39f42d362",
+      "dst_id": "url:1d55c9b36ab646f37377c8f55bb29618a05a2838",
+      "type_pair": "reporter\u2192url",
+      "relation": "REPORTS",
+      "confidence": 0.9123119115829468
+    },
+    {
+      "src_id": "url:61ff1d2d939e45df69031f45e7fa689b156868f4",
+      "dst_id": "url:9b874ff3db0117eba744c55bd938e9f83f659662",
+      "type_pair": "url\u2192ipv4",
+      "relation": "HOSTED_ON",
+      "confidence": 0.911513090133667
+    },
+    {
+      "src_id": "filehash:48998b74ab63af7a97e1180ac853c719a54cdcdf",
+      "dst_id": "filehash:7bab11e7a4f26195af408c054b25e2bff0fdfb7d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9110839366912842
+    },
+    {
+      "src_id": "url:32e1708bd0b8fa12da787c8cd79f15c5e026a17b",
+      "dst_id": "filehash:5b127e440e540e854baad9c601c6c7fe1045f355",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.911077618598938
+    },
+    {
+      "src_id": "filehash:b2885a8ae9f478a87e7d4e35fee63fc00aab4f9c",
+      "dst_id": "filehash:45d69707e28bb38f969e2f43833bdca93ab77ab1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9084255695343018
+    },
+    {
+      "src_id": "url:64c1c093d186e07f353d1247e6c74fc1f57ca548",
+      "dst_id": "filehash:da2e47519fe1f2a366b6e556dfa6dda298a8e87f",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9076995253562927
+    },
+    {
+      "src_id": "filehash:3ec4a0183e0d895e60d4a0a2693c299235642111718eb6e21d616f85b16e236a",
+      "dst_id": "filehash:9069c4c3af4485ac8c148820004a55865e166a53",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9063975214958191
+    },
+    {
+      "src_id": "reporter:80f2004364a7b8210b6ecf2c63c909801775873f",
+      "dst_id": "filehash:9361b672cea75deada33cbd7c08a019086151afc",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9057868123054504
+    },
+    {
+      "src_id": "filehash:6dfcdbee9cf867ab4040935f745e976d45ed117b90f5c9e27bd10df0c3415c48",
+      "dst_id": "filehash:723dbe0d4e6dce65b8ca1c872176ca0630eb64c4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9051487445831299
+    },
+    {
+      "src_id": "filehash:0b1eb71d6cd4d9827ec9b6e56eb59fc489199ed2",
+      "dst_id": "filehash:aa033c3249caf039388ca782ef11d7e483566b31",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9051487445831299
+    },
+    {
+      "src_id": "filehash:dbf8dfcc0e7722c4b144a64ca0ff1bd6b4f31778",
+      "dst_id": "filehash:77a700c719730e7aa8d3e446322b76e4df10d13e3aa7130c37f825c8cb4c824a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9051487445831299
+    },
+    {
+      "src_id": "filehash:b18abbbfc94cbd0e6c0d7d276f0f15b40cd23dae",
+      "dst_id": "filehash:09351b6a1a6064d502208866a9f562beaf4561f2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9051487445831299
+    },
+    {
+      "src_id": "filehash:3d8fd42b0b66074337d630d6a89e2602f7561d72",
+      "dst_id": "filehash:f9709ca0977732089105dd338a3373d8b99fe4f0",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9051487445831299
+    },
+    {
+      "src_id": "filehash:d1b5bfe2739c5df7b8faab54b8050048b61111c3",
+      "dst_id": "malware:471fee7c5faaeeff5d90c2a5401ff06893ad653f",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9051194787025452
+    },
+    {
+      "src_id": "filehash:4af5c898f355996fda50988e9f8083b4ac069bb6",
+      "dst_id": "filehash:cd69339a7c355cb19c4e46e21862b2b8148f5fd5",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9031364917755127
+    },
+    {
+      "src_id": "filehash:fbe13fe8dc49ed974199c91ad4212aac5bd92efc",
+      "dst_id": "filehash:3207df38d612de3c77bdec4c25ec8a7e6a7cd34b",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9027376770973206
+    },
+    {
+      "src_id": "url:3e72abf785cd8b68f6b46b25a9f89a8a21bc9e6e",
+      "dst_id": "filehash:a4da5ef13e7fc2e0da9f88ebd3a86ecb285c4906",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.902633786201477
+    },
+    {
+      "src_id": "filehash:9237728a96db188f51ab0bba42cd5b43573e15c1",
+      "dst_id": "filehash:c81518c96f63979b24ce71fdfcf7dbb9e0bff577",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9021278619766235
+    },
+    {
+      "src_id": "filehash:fafa1f5cb2f2cf35ae26b377d5f03d4dc32d625f",
+      "dst_id": "filehash:16166ca3d89c74a4103d3341041582a974446100",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9021278619766235
+    },
+    {
+      "src_id": "filehash:231e6bee1ee77d70854c1e3600342d8a69c18442f601cd201e033fa13cb8d5a5",
+      "dst_id": "filehash:f7af912ce9aaddd6c50ea55be108238f3175a14f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.900833249092102
+    },
+    {
+      "src_id": "filehash:c4def20492d641fe37809a362b85fa5a111daf17",
+      "dst_id": "malware:32556775e38c12ebfbcfda10532540fc6fc83fd3",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9006658792495728
+    },
+    {
+      "src_id": "filehash:cdb892229d803e65027020e362a446ca96b5a3ad",
+      "dst_id": "malware:01322886b831e0ff757d27862c960f4b32bde247",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9002302885055542
+    },
+    {
+      "src_id": "filehash:aa5c2321c72a3781cbf09efbb285ec5a50f93a60",
+      "dst_id": "filehash:74064358661d6372bf122a76f1f262b9286ca1368fd7d639816678e06fd4e5f7",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.8996825218200684
+    },
+    {
+      "src_id": "filehash:31d20a8e42683274a41b8f4f50ab1bd9a3760d67",
+      "dst_id": "filehash:8a7dd309ef52118a32a7d34cb75698882dfcb211",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8995364904403687
+    },
+    {
+      "src_id": "filehash:c1083f406437651d99f4b0a6fdbb3dc57f7268fc3c1f071b8330007ca9f36de6",
+      "dst_id": "filehash:f5af1eb123e270948cce709eb73ac874859875c9",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8995364904403687
+    },
+    {
+      "src_id": "filehash:edbc5516c91ab41c51a41633650d292028c8d809",
+      "dst_id": "filehash:cfb5048a9d0cc366ac2ac986608d00ab6ef296ec",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8995364904403687
+    },
+    {
+      "src_id": "filehash:9568975c0bd4cd446bfae3652b63a04ee16d2237",
+      "dst_id": "filehash:e97a2cad19ba9f849230547a9e1335f3793dd6f2",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8995364904403687
+    },
+    {
+      "src_id": "filehash:387ed00ffe216ef5ad891fbfb4c831aed7e3930c",
+      "dst_id": "filehash:2927e68b3a401922c214d7bd8ba0971f9a397ffd",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8995364904403687
+    },
+    {
+      "src_id": "filehash:72cacdbeb2fde206b876d718be21d562bb90562f",
+      "dst_id": "filehash:ee18697097483a3f14bf2632893885bbc6cf3cd1",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8981237411499023
+    },
+    {
+      "src_id": "filehash:13239c924bb9c8c184b6c8a57595d34b840904f7",
+      "dst_id": "filehash:3ead32bfdccc2582bfca64eae1c45df956363f67",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8979341387748718
+    },
+    {
+      "src_id": "url:970cee848cb689986a8e265d12d423edfe4fa6d5",
+      "dst_id": "url:c32180ef580e0d7055b8674374df5731536986c2",
+      "type_pair": "url\u2192ipv4",
+      "relation": "HOSTED_ON",
+      "confidence": 0.8969631195068359
+    },
+    {
+      "src_id": "filehash:b78c1f9ac50178308b39fd438291f70a4f330cdb",
+      "dst_id": "filehash:4d9cac512dd4eee23eba57d27517bc9bd3685bdb",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.8947142362594604
+    },
+    {
+      "src_id": "filehash:6a0765de145b064c6189b3716b9ccdc6a2eec695",
+      "dst_id": "filehash:eedc995ef785a20fadbfaa8516f65057bedf482e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8936938047409058
+    },
+    {
+      "src_id": "filehash:3706b9e70059d57671a84b375974ed91d5ca3550",
+      "dst_id": "filehash:9d3b7c45a20b60afdf43c8e19b81b37a4e456422",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8936938047409058
+    },
+    {
+      "src_id": "filehash:47236bc85ad23344e89eaf380f720fd19de77470",
+      "dst_id": "filehash:283d2535ee4e85d12870867b92c7bab86c32d8bf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8935596942901611
+    },
+    {
+      "src_id": "filehash:c7af93d344c071138d33bded9d9455223152dc0c",
+      "dst_id": "filehash:b794bc4beb75b8c5d1f484d2557a3815b748984d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8935596942901611
+    },
+    {
+      "src_id": "tag:903a5426af314429fb75d559dbdc7210cf2c3604",
+      "dst_id": "tag:8e8a1da1d6d1e320294688e003ae2e55a1a74e66",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.8927028179168701
+    },
+    {
+      "src_id": "url:82227187099b2e014a2c607dedcbbbf660beb720",
+      "dst_id": "url:ae4d9410c46862c8e10ac66da0f8357a8ff662a0",
+      "type_pair": "url\u2192ipv4",
+      "relation": "HOSTED_ON",
+      "confidence": 0.8923661708831787
+    },
+    {
+      "src_id": "filehash:a8b1695f022c9cfe87742786a0517d9589b1fca9",
+      "dst_id": "filehash:dd18c99894ac782882c961204fd772008d11d91d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8913801908493042
+    },
+    {
+      "src_id": "filehash:ca50030f2f2d95d35789be84e3bdc4ffb19bcac6",
+      "dst_id": "filehash:f0b1d328f379686ef163ddb49ccbfd581c8a6cbe",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8912535905838013
+    },
+    {
+      "src_id": "filehash:465056d72a42892759d376c8f35f8eeb5e0dbfdd3835b2b5b916f6a4a9331059",
+      "dst_id": "filehash:76e8f651959da39b0e0aeea40efa9e3f97d544805e2eb136f7f9bdb963d78729",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8911463022232056
+    },
+    {
+      "src_id": "filehash:67b58134a75ffb6ca5c49402fbd99a96113112bd",
+      "dst_id": "filehash:58f67259733549acaa97598655f64a4a9f7ea605",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8911463022232056
+    },
+    {
+      "src_id": "filehash:bbd8232431ffba25e7e4481ba11bda237cb43f4a",
+      "dst_id": "filehash:d03ceec6d54ea2353ca8bacb010530bd855e8f39",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8911463022232056
+    },
+    {
+      "src_id": "filehash:a133106d3433a0877582e0b9f0457687808cc7c0",
+      "dst_id": "filehash:c6191c73030a7f0a978e8f8617d83d4786b613c8",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8911463022232056
+    },
+    {
+      "src_id": "filehash:183a4e9e5ee32d7177c92092528b109cd7ab727e223db34bc1844af83fb7cf69",
+      "dst_id": "filehash:230fb10b299f054e2c03c7ce319312ee38a0e920",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8911463022232056
+    },
+    {
+      "src_id": "filehash:eac9cec6202ceafe153e7519fe3b9e11bc974cf8",
+      "dst_id": "filehash:d0ebd3384a1bba9f61f392c892896351c3bfc556",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.88637375831604
+    },
+    {
+      "src_id": "filehash:1d7cf07b1dbeaa92ba268af23366f1dd59d1afe3",
+      "dst_id": "filehash:c45b70fd15eecfe309d4736ccca7394fdca45aa5",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.88637375831604
+    },
+    {
+      "src_id": "filehash:2bb94741a7895cda8fc140564b8ab55cd27e52fd424f85d272c301765e7bf4f5",
+      "dst_id": "filehash:850bf4549a900d97ed3b95f1f3ee3196fbc4e30ea2a1db381538ae4c53eab51d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.88637375831604
+    },
+    {
+      "src_id": "filehash:68af2f2f3c3fc52bee8414050cdd326a2b77938a",
+      "dst_id": "filehash:2b5979a0354319c320b546aeac1b4a46d275fdf29ef0e6a305d5df42c854f373",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.88637375831604
+    },
+    {
+      "src_id": "filehash:2eadb9f33cc4fbbe24535f32ef8919084a84c469",
+      "dst_id": "filehash:1ffb45bc503eff1ce9cb2d08a7c60a4018cbf035",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.88637375831604
+    },
+    {
+      "src_id": "tag:9b214a0fbc91794f9b2f7c03b2ffdadc705bb106",
+      "dst_id": "tag:f4812bfcdf6af68d38b2397f013bbd8927382cc2",
+      "type_pair": "cve\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.8857994675636292
+    },
+    {
+      "src_id": "filehash:3f0ce9f914ad187790e4367246dc1ad98a84013a",
+      "dst_id": "filehash:f7705970446d35acfacdc5180e6ea31daf518c6f",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.8848959803581238
+    },
+    {
+      "src_id": "filehash:cc8ca4fae39272a210623962269c370b49914da0",
+      "dst_id": "filehash:46d2f12ae0281b2c29ca56e1c7a65e1bfbdfa40a",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.8847551941871643
+    },
+    {
+      "src_id": "filehash:f9aa5ac34f899f11ef0f12aeb0d9613034eb806970df781a7755068023499d14",
+      "dst_id": "filehash:cffc0300ab142fa7858aff18763c7a06302beb4c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:b7c2b869fa757af67a7c9c506df79a4019626829",
+      "dst_id": "filehash:78c721f602529f15a3fd651aec122a01938d30db4cd776a6f7582d71f71bdf57",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:1893d42aef2205de90886ac323bbe79eaa579269",
+      "dst_id": "filehash:a8240507aa12bf594c89226343e37839d6cb32833504fb0456644b1c6e3ad183",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:8a518519b0cea9104ba49f9f9025c2a920b1d7ce1412bfed7ab55e412a3af42a",
+      "dst_id": "filehash:29b9562f0694ac126456b0dedbe1457b68d5122f2b830f99e4aa41f8148fe25b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:809ea53b8504a335103fb7400ed77bafae562e22443988ebce61577a1e950236",
+      "dst_id": "filehash:69f6e9d8370353dd6fa656edbfa831c0a2ef056ca84001779d38261d5cb663b4",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:c9400a864597c2bff87a07f52000217e58f85525972fd9f5be46c18f9c001ce9",
+      "dst_id": "filehash:c2a55a8c9d1cc9d5a90435980d05363c7728195c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:5e23c79a05248fc115f60c625607e5ea8ae7f21a786e8d2b008ab0555caaef15",
+      "dst_id": "filehash:26b3368e764648c9801484b8a341cddb7207271f",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:075723b96381141ef254fa9b07c180895746e4ea",
+      "dst_id": "filehash:d4c959ecd533abf25f093006c0209de540576703",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:0955335112d84846c35ba6bf77034e1960db65f5",
+      "dst_id": "filehash:766f484d750da86d48845af9d856bf800e188ddf",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:9c174bcec3cab32c55c6739c69a56cbb889dece9",
+      "dst_id": "filehash:205ef090cc7f0a0639fcdec06d41885d36679dafb9feb8d9872fab16f13535ac",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8839279413223267
+    },
+    {
+      "src_id": "filehash:5926388c81e25bd2146db6cf6fb6e52a93754a07",
+      "dst_id": "filehash:56babf6356ab954143a9f102732fb4dd3d3aa477",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8775591254234314
+    },
+    {
+      "src_id": "filehash:3f2fb3b9de9a1f8d38ca392427bded267a6a67a6",
+      "dst_id": "filehash:50ff74b6da6ab8f1660a42a3f599a3214ba80b8c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8775591254234314
+    },
+    {
+      "src_id": "filehash:2fe043f9a0741b3e8d02fc92d63c53c0cbf7155e",
+      "dst_id": "filehash:82687d5014d5b8a074dce62c0d8f050e8bbdacd5",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.860079288482666
+    },
+    {
+      "src_id": "filehash:53024f294fe5153517c876047792d3a1a817c10a",
+      "dst_id": "filehash:0347e78fea93ea8d7ac74628d71fb7d8cd06725a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8575479984283447
+    },
+    {
+      "src_id": "filehash:2031b1720f0e9762d2c911c382b6615112b20b9be757a6138d282b11581ab9ae",
+      "dst_id": "url:11d4a1d32321cee3a59ac1551240eabe9de4d646",
+      "type_pair": "reporter\u2192url",
+      "relation": "HOSTED_ON",
+      "confidence": 0.8391058444976807
+    },
+    {
+      "src_id": "filehash:a20be7ecda972e0533f0af5a3926755fde028d2c",
+      "dst_id": "filehash:ea95bbc327338430bbc9c042b9e257317fc92e50",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.8387582898139954
+    },
+    {
+      "src_id": "url:bdae2c1d7c7c2aeeeb8a6468307586d94aeb841f",
+      "dst_id": "url:f9f4f3469cea012aaacb96c366651182daa87c6c",
+      "type_pair": "url\u2192ipv4",
+      "relation": "HOSTED_ON",
+      "confidence": 0.8366104364395142
+    },
+    {
+      "src_id": "filehash:5a187ed310b71448c50a472d646b4ef3bedd4e27",
+      "dst_id": "filehash:a2fee59f398dc9f49b6467fbccca2a888ae53343",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8318315744400024
+    },
+    {
+      "src_id": "filehash:3738f3a248e0c725c1d32fdfca2104e71a3f75d1",
+      "dst_id": "filehash:8cbcd0c63cdc91be50f584f16ae8fc31a66b8083",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8217670917510986
+    },
+    {
+      "src_id": "ipv4:23b6998536fd233ba6a19b3e30822e139aec5ef7",
+      "dst_id": "url:fbecb9c2f7c887ed82da32e1583c801cbe249dd6",
+      "type_pair": "url\u2192ipv4",
+      "relation": "HOSTED_ON",
+      "confidence": 0.8132126331329346
+    }
+  ]
+}

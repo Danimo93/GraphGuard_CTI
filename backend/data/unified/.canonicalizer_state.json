@@ -1,0 +1,10 @@
+{
+  "processed_dumps": {
+    "malwarebazaar": "b5ab7c95eb2e772a",
+    "urlhaus": "d3c838da40fef970",
+    "alienvault": "f90deabc71453348",
+    "threatfox": "836a1cc4e650d6c8"
+  },
+  "processed_api_timestamps": {},
+  "last_run": "20260315_204308"
+}

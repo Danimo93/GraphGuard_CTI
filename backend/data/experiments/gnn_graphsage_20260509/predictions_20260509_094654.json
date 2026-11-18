@@ -1,0 +1,6 @@
+{
+  "model": "graphsage",
+  "num_predictions": 0,
+  "threshold": 0.8,
+  "predictions": []
+}

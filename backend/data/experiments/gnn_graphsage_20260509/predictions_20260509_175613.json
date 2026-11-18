@@ -1,0 +1,371 @@
+{
+  "model": "graphsage",
+  "num_predictions": 52,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "reporter:61ed2f03a33ea0d9096ee7e5119bf7ea923d7fcb",
+      "dst_id": "filehash:18fd7cc55d672f874b7f280de55fa8d4ed98061d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9973082542419434
+    },
+    {
+      "src_id": "reporter:cd155b768bcc8054a9712473f97c00b4f0c2cf92",
+      "dst_id": "filehash:4caf05c6d98e4be6c28bdd42ef94fa2f33071a86",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9829037189483643
+    },
+    {
+      "src_id": "reporter:80f2004364a7b8210b6ecf2c63c909801775873f",
+      "dst_id": "filehash:9361b672cea75deada33cbd7c08a019086151afc",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9804014563560486
+    },
+    {
+      "src_id": "domain:f9995d98c0f455753ee29847ace26b58d7b2158b",
+      "dst_id": "tag:803137e1ccc868733e224126832a2540b5a20ce9",
+      "type_pair": "domain\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9778385162353516
+    },
+    {
+      "src_id": "reporter:0b297305e8fadfc19fa718f8be5d52cc2e32fd16",
+      "dst_id": "filehash:81ba3ec8c4fdf1db7821ff31e7a72f4cc5f536fc",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9765039682388306
+    },
+    {
+      "src_id": "url:f65c0fc58b072e39b695f4e2060c612f7c3da9e1",
+      "dst_id": "filehash:bd6bb89ad3712ec0279b008a7b40bfbd66bd31e5",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9761558771133423
+    },
+    {
+      "src_id": "filehash:cdb892229d803e65027020e362a446ca96b5a3ad",
+      "dst_id": "malware:01322886b831e0ff757d27862c960f4b32bde247",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9733791351318359
+    },
+    {
+      "src_id": "url:0e24aaef8731adbc40f67bcc03023cbd662f5617",
+      "dst_id": "filehash:ff4dccc1f400f0e1764942bc5650ec79723dfd1d",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9731703996658325
+    },
+    {
+      "src_id": "url:81cc79f62fa28a3992ff9f80840bbce80ce4f136",
+      "dst_id": "filehash:5859754f602327ec9f13ddaedf4610185130ccb7",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9672383069992065
+    },
+    {
+      "src_id": "url:2035065fb597aa67cc3c112ae05a80af57cd7148",
+      "dst_id": "filehash:8058cb2d324a6a1241e93d6afa52715ce5378090",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9670604467391968
+    },
+    {
+      "src_id": "domain:49a58a9353061348023cb6934f206b678dbad4f6",
+      "dst_id": "tag:ec57094fa2184fd283a5fdfe580c3ecef8d742a8",
+      "type_pair": "domain\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9649893045425415
+    },
+    {
+      "src_id": "filehash:9ff3693bacf7e0b1a792a4e46888865dcb37de61",
+      "dst_id": "malware:ee94e3911cfc0750b993d4599882a82bb8e21c3c",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9628720283508301
+    },
+    {
+      "src_id": "reporter:8f5b3da5433f249601166e252fcd32bca53b25f2",
+      "dst_id": "filehash:a18c745ed3d28e66ad4b6d4bcaeed5f0503f2e50",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9614928960800171
+    },
+    {
+      "src_id": "filehash:c4def20492d641fe37809a362b85fa5a111daf17",
+      "dst_id": "malware:32556775e38c12ebfbcfda10532540fc6fc83fd3",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9590960741043091
+    },
+    {
+      "src_id": "filehash:d4f7f9b2ff7658ead14265ccd8b0e652548907a8",
+      "dst_id": "tag:d1cb5e66445170f0dc420e0c9fb6955666cebae1",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9570568799972534
+    },
+    {
+      "src_id": "filehash:b802498456a0dd8588afbaf5e4580d8bac661f6d",
+      "dst_id": "filehash:a61f2f18e6aaae0bf44a7d72c39673eee348b79c",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9554380178451538
+    },
+    {
+      "src_id": "filehash:55867647f5980bb95ce0c9c2d3b893e7d5bd60e5",
+      "dst_id": "tag:4a0a5a41e285d81c5e7e00283ba540aedbfc42db",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.955289900302887
+    },
+    {
+      "src_id": "filehash:c16a8258cd2af129e8284b33f81a84e950fda4efc74d8fa19fc918f0f7bb3024",
+      "dst_id": "malware:e88bcbe2b7f225beeb2717f21ee9d3b3f3496fd6",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9539978504180908
+    },
+    {
+      "src_id": "filehash:2e4e4ea817ad2286616f809ca84fc932",
+      "dst_id": "malware:10cac5e3a0dc2bf09f380b6b92135e25d14de25e",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9527870416641235
+    },
+    {
+      "src_id": "filehash:16e6deda398135c8fe41c9aeccf4c58e",
+      "dst_id": "malware:bc3cbddd5be0aaf658361a6083eab2affb269f8e",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9527605772018433
+    },
+    {
+      "src_id": "domain:6d7be6e69295303a2cb12544b90c64de4798113f",
+      "dst_id": "tag:5ad239cb8a44f659eaaee0aa1ea5b94947abe557",
+      "type_pair": "domain\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.949128270149231
+    },
+    {
+      "src_id": "hostname:297c6229ef5c326f0aff6a5bc477c238552a0576",
+      "dst_id": "tag:18bc354e94113425e0acf3c44f8a7273d9cc8428",
+      "type_pair": "hostname\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9470982551574707
+    },
+    {
+      "src_id": "url:971c2eb9c702ed6407e2340af6d77cdf9f890e85",
+      "dst_id": "domain:2351cce65a9129bbc85ace6e5816a2463542ceff",
+      "type_pair": "url\u2192domain",
+      "relation": "HOSTED_ON",
+      "confidence": 0.942609429359436
+    },
+    {
+      "src_id": "url:3c33a1cf6dcd2327de5ca25b76b570257b1373dd",
+      "dst_id": "filehash:f95187f0489f498c932ec698245e824170ca97d28405bf984fd89e9bb8488ff6",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9397119879722595
+    },
+    {
+      "src_id": "url:3e72abf785cd8b68f6b46b25a9f89a8a21bc9e6e",
+      "dst_id": "filehash:a4da5ef13e7fc2e0da9f88ebd3a86ecb285c4906",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9391030073165894
+    },
+    {
+      "src_id": "reporter:b7c6127e9c927bb4135c2f45fdc6e11c32ac41e5",
+      "dst_id": "filehash:b47e710ea001d4c9eb0c7f2ec48f3bbb9740af61",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9372655153274536
+    },
+    {
+      "src_id": "url:1eb8c1f511dff31ae8cf673aa6353e9778456e0b",
+      "dst_id": "filehash:82ebbed64afa974f30a796d774c696602ffabc500596c25472dc74b5e5f3f960",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9342787265777588
+    },
+    {
+      "src_id": "url:937bc6cce7733f93c640825ff5e5ccd92bd034c7",
+      "dst_id": "filehash:d30ac968ad9657028176acd59a5af01d0db46f4f21a6c991ff2953e886636265",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9334193468093872
+    },
+    {
+      "src_id": "hostname:ccf325aec1957d1d6393b2a456b18ae66236550b",
+      "dst_id": "tag:2857f821314747e9f9f070120f59ff3e43cfbb43",
+      "type_pair": "hostname\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9294565320014954
+    },
+    {
+      "src_id": "url:e3c5957c89e155264747d7681adfb5b8631d5c72",
+      "dst_id": "filehash:3baabf5d03f985d314b796a7b7addc1e47c5d2a66ff38500bd022b36a405c635",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9290839433670044
+    },
+    {
+      "src_id": "url:d97700d4154170c36f227e438c7f43b564eb0b9a",
+      "dst_id": "tag:d9e6ac54843a81d20229c189ff7871fcd038b836",
+      "type_pair": "url\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9286036491394043
+    },
+    {
+      "src_id": "filehash:5351d1691abd7ed2e5c7a361ca623148862c66db",
+      "dst_id": "file_type:978ea7af39ad5fefb6bfbc82a1c5023494bdade2",
+      "type_pair": "filehash\u2192file_type",
+      "relation": "HAS_FILE_TYPE",
+      "confidence": 0.924959659576416
+    },
+    {
+      "src_id": "filehash:776097ea28a62419945c291b3f395f35a0d4ee958691e677604eb958b04af5e7",
+      "dst_id": "malware:247df3169222fa339e11e3b7df31cf8a3f67a85d",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9211354851722717
+    },
+    {
+      "src_id": "filehash:3d96932aa517f032985386be3f61c2d6e0a9c6d5b1832144a45384ead254d114",
+      "dst_id": "malware:ffbcb973995142c82bf466dc886625f88d2fbcf8",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9192823171615601
+    },
+    {
+      "src_id": "reporter:ec4fe61f8cb8ebb943aeaddc680bdcacbff65c80",
+      "dst_id": "filehash:0b3754a9742edcb0df1b0d055952cdab0bcbea3e",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9191901087760925
+    },
+    {
+      "src_id": "domain:a1ee66d125e0cf69913a986b33a0137b171b844e",
+      "dst_id": "tag:803137e1ccc868733e224126832a2540b5a20ce9",
+      "type_pair": "domain\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.917817234992981
+    },
+    {
+      "src_id": "url:a71408d8ef30201b42cd3d3cdc7d43abfe3e8c6f",
+      "dst_id": "filehash:d76a7eda4fc4def444612d249ff9f8682902fde0",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9145834445953369
+    },
+    {
+      "src_id": "filehash:2d0cc4a0a19bcc0c65cdd28061e573adf668d707",
+      "dst_id": "tag:d92928cebb36ce4138f10e4e82cf6303a7b5b8ce",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9144836068153381
+    },
+    {
+      "src_id": "filehash:22bfb5bb79ada1272e4cea5dd67cfe31c5b1477f",
+      "dst_id": "tag:8b655b6428e7098f701df21efcd5e9d42081b284",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9122140407562256
+    },
+    {
+      "src_id": "filehash:54a9d4e69573b2967307f1a844155e433ef093bf",
+      "dst_id": "tag:13a729ce070c648b52c7735bbad6ef000220e4c6",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9109421968460083
+    },
+    {
+      "src_id": "url:7374d8ac269f7621bfbb9d7cd9665ab821bd6549",
+      "dst_id": "filehash:d2a98247f73d6f6cb86eb5b0e0d80685437f78e0",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9080877304077148
+    },
+    {
+      "src_id": "url:90e73e115ab6131afd9c3b88a56ec8f2d8971fc5",
+      "dst_id": "tag:33857cb4d1bbba36afd0a0f69ad506a88d87fcae",
+      "type_pair": "url\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9067416191101074
+    },
+    {
+      "src_id": "reporter:b027bbd5ed0bc4e5601876a46accf39f1fe7b307",
+      "dst_id": "domain:aba0a6e082c3f6906b2d1512d317e64cfb087405",
+      "type_pair": "reporter\u2192domain",
+      "relation": "REPORTS",
+      "confidence": 0.9065331220626831
+    },
+    {
+      "src_id": "reporter:25556c2fc6fc6a1ef2bfb8fb780dcc20bfb792f4",
+      "dst_id": "malware:d19284b5d3c700535de6df847822975d66c1b1fb",
+      "type_pair": "reporter\u2192malware",
+      "relation": "MENTIONS",
+      "confidence": 0.9050793051719666
+    },
+    {
+      "src_id": "filehash:24878339e4827c405502bdcee4ffe204708807a5",
+      "dst_id": "malware:3e2bc7029bdb0ef039c8ec1ab9debfaf53f7f60b",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9049686193466187
+    },
+    {
+      "src_id": "filehash:272c86c6db95f1ef8b83f672b65e64df16494cae261e1aba1aeb1e59dcb68524",
+      "dst_id": "tag:8ac1a67a7c7ef973c8e95822c6cd860f62325591",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9045939445495605
+    },
+    {
+      "src_id": "filehash:337ba0b5d40387f0e2dc8526e12771822621bd4dd5d16bfe3eaf7c4b842d1fc4",
+      "dst_id": "malware:1321c8235770d32943333f8435d8307836d14127",
+      "type_pair": "filehash\u2192malware",
+      "relation": "CLASSIFIED_AS",
+      "confidence": 0.9031658172607422
+    },
+    {
+      "src_id": "url:32e1708bd0b8fa12da787c8cd79f15c5e026a17b",
+      "dst_id": "filehash:5b127e440e540e854baad9c601c6c7fe1045f355",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9023845791816711
+    },
+    {
+      "src_id": "filehash:d17bbdf0329aab15ecd53d9900667eed",
+      "dst_id": "tag:d0c203a95a2d26ebf01089913979df9b9738d64a",
+      "type_pair": "filehash\u2192tag",
+      "relation": "HAS_TAG",
+      "confidence": 0.9012082815170288
+    },
+    {
+      "src_id": "filehash:6d4966494a6cc675123e26541e8dc019a49a4a67",
+      "dst_id": "file_type:395df8f7c51f007019cb30201c49e884b46b92fa",
+      "type_pair": "filehash\u2192file_type",
+      "relation": "HAS_FILE_TYPE",
+      "confidence": 0.9010345935821533
+    },
+    {
+      "src_id": "url:a4d7be63b9b473c842fc242309a801648495910d",
+      "dst_id": "filehash:f52670aaa63fcba2240ec5e0549d9e3c5d8decdb",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9007987380027771
+    },
+    {
+      "src_id": "ipv4:14642c7155a684d27a29a5b9070ea6128ea81ebd",
+      "dst_id": "ipv4:811b0c7fc16f3d54b622ac80128cb510948b255c",
+      "type_pair": "reporter\u2192ipv4",
+      "relation": "REPORTS",
+      "confidence": 0.8938519954681396
+    }
+  ]
+}

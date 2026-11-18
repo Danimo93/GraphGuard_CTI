@@ -1,0 +1,21 @@
+{
+  "model": "rgcn",
+  "num_predictions": 2,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "reporter:61ed2f03a33ea0d9096ee7e5119bf7ea923d7fcb",
+      "dst_id": "filehash:18fd7cc55d672f874b7f280de55fa8d4ed98061d",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9291839003562927
+    },
+    {
+      "src_id": "reporter:67624ef274981116b6ab76e5b32fc949f2b54ed7",
+      "dst_id": "filehash:1690a37101bb540d72243ad772c6bba1a0fac1462ce45c33f708a608a103d95b",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9150043725967407
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "cve\u2192ioc_type": {
+    "precision": 0.9487179487179487,
+    "recall": 1.0,
+    "f1-score": 0.9736842105263158,
+    "support": 74.0
+  },
+  "cve\u2192tag": {
+    "precision": 1.0,
+    "recall": 0.5204918032786885,
+    "f1-score": 0.6846361185983828,
+    "support": 732.0
+  },
+  "domain\u2192ioc_type": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 397.0
+  },
+  "domain\u2192tag": {
+    "precision": 0.8196107784431138,
+    "recall": 0.5836886993603412,
+    "f1-score": 0.6818181818181818,
+    "support": 1876.0
+  },
+  "domain\u2192threat_type": {
+    "precision": 0.7395209580838323,
+    "recall": 0.7017045454545454,
+    "f1-score": 0.7201166180758017,
+    "support": 352.0
+  },
+  "email\u2192tag": {
+    "precision": 0.7142857142857143,
+    "recall": 0.11627906976744186,
+    "f1-score": 0.2,
+    "support": 43.0
+  },
+  "filehash\u2192file_type": {
+    "precision": 0.5685811696826646,
+    "recall": 0.4429009193054137,
+    "f1-score": 0.4979329352319706,
+    "support": 4895.0
+  },
+  "filehash\u2192ioc_type": {
+    "precision": 0.6513629842180775,
+    "recall": 0.9347975291695264,
+    "f1-score": 0.7677564825253664,
+    "support": 1457.0
+  },
+  "filehash\u2192malware": {
+    "precision": 0.7621359223300971,
+    "recall": 0.5512546030658559,
+    "f1-score": 0.63976544252845,
+    "support": 11677.0
+  },
+  "filehash\u2192tag": {
+    "precision": 0.9935843793584379,
+    "recall": 0.5505835072262153,
+    "f1-score": 0.7085384653637675,
+    "support": 12939.0
+  },
+  "filehash\u2192threat_type": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 226.0
+  },
+  "hostname\u2192ioc_type": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 36.0
+  },
+  "hostname\u2192tag": {
+    "precision": 1.0,
+    "recall": 0.5075,
+    "f1-score": 0.6733001658374793,
+    "support": 400.0
+  },
+  "ipv4\u2192ioc_type": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 323.0
+  },
+  "ipv4\u2192tag": {
+    "precision": 0.6727521679598357,
+    "recall": 0.7039159503342884,
+    "f1-score": 0.6879813302217036,
+    "support": 2094.0
+  },
+  "ipv4\u2192threat_type": {
+    "precision": 0.9904458598726115,
+    "recall": 0.9904458598726115,
+    "f1-score": 0.9904458598726115,
+    "support": 314.0
+  },
+  "no_edge": {
+    "precision": 0.6725920725090956,
+    "recall": 0.813769403042706,
+    "f1-score": 0.7364760972882304,
+    "support": 51796.0
+  },
+  "reporter\u2192cve": {
+    "precision": 0.9611650485436893,
+    "recall": 0.9705882352941176,
+    "f1-score": 0.9658536585365853,
+    "support": 102.0
+  },
+  "reporter\u2192domain": {
+    "precision": 0.735593220338983,
+    "recall": 0.8460038986354775,
+    "f1-score": 0.7869446962828649,
+    "support": 513.0
+  },
+  "reporter\u2192filehash": {
+    "precision": 0.6559567361221569,
+    "recall": 0.6481219550526481,
+    "f1-score": 0.6520158102766799,
+    "support": 6363.0
+  },
+  "reporter\u2192hostname": {
+    "precision": 0.9821428571428571,
+    "recall": 0.9821428571428571,
+    "f1-score": 0.9821428571428571,
+    "support": 56.0
+  },
+  "reporter\u2192ipv4": {
+    "precision": 0.7313432835820896,
+    "recall": 0.6125,
+    "f1-score": 0.6666666666666666,
+    "support": 480.0
+  },
+  "reporter\u2192malware": {
+    "precision": 0.9772727272727273,
+    "recall": 0.9227467811158798,
+    "f1-score": 0.9492273730684326,
+    "support": 233.0
+  },
+  "reporter\u2192reporter": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 130.0
+  },
+  "reporter\u2192tag": {
+    "precision": 0.9623149394347241,
+    "recall": 0.7997762863534675,
+    "f1-score": 0.8735491753207086,
+    "support": 894.0
+  },
+  "reporter\u2192threat_actor": {
+    "precision": 0.36363636363636365,
+    "recall": 0.23529411764705882,
+    "f1-score": 0.2857142857142857,
+    "support": 17.0
+  },
+  "reporter\u2192url": {
+    "precision": 0.6981981981981982,
+    "recall": 0.7878017789072427,
+    "f1-score": 0.7402985074626866,
+    "support": 787.0
+  },
+  "url\u2192domain": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 127.0
+  },
+  "url\u2192filehash": {
+    "precision": 0.7176938369781312,
+    "recall": 0.6397873283119184,
+    "f1-score": 0.676505036308269,
+    "support": 2257.0
+  },
+  "url\u2192ioc_type": {
+    "precision": 0.9428571428571428,
+    "recall": 0.9850746268656716,
+    "f1-score": 0.9635036496350365,
+    "support": 134.0
+  },
+  "url\u2192ipv4": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 301.0
+  },
+  "url\u2192tag": {
+    "precision": 0.7116010119262739,
+    "recall": 0.7009611961552153,
+    "f1-score": 0.7062410329985653,
+    "support": 2809.0
+  },
+  "url\u2192threat_type": {
+    "precision": 0.9375796178343949,
+    "recall": 0.9919137466307277,
+    "f1-score": 0.9639816633922724,
+    "support": 742.0
+  },
+  "accuracy": 0.7142911267712359,
+  "macro avg": {
+    "precision": 0.8457862102827018,
+    "recall": 0.7739407484239369,
+    "f1-score": 0.7931847369907326,
+    "support": 105576.0
+  },
+  "weighted avg": {
+    "precision": 0.736488932093871,
+    "recall": 0.7142911267712359,
+    "f1-score": 0.7102641551936862,
+    "support": 105576.0
+  }
+}

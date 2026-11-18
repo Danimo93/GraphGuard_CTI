@@ -1,0 +1,49 @@
+{
+  "model": "rgcn",
+  "num_predictions": 6,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "cve:da63d127c8f07e1ae4502dfc481e609550b3e81f",
+      "dst_id": "filehash:0718c53b8e5145f6f8c4cf59003b7eab1f7fc723",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9117473363876343
+    },
+    {
+      "src_id": "filehash:fb98b5ae2dd126fa63b54f723ea220939d93b1f0",
+      "dst_id": "filehash:7d3f2ac5835371cb6f54ece645972144de7b8271",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8911604881286621
+    },
+    {
+      "src_id": "tag:99a79812ba53513aa9239a1a3bacbfda188805b5",
+      "dst_id": "threat_actor:1929d739bdd6f4d050a143121b6f7e6028de1bab",
+      "type_pair": "reporter\u2192threat_actor",
+      "relation": "ATTRIBUTED_TO",
+      "confidence": 0.8911302089691162
+    },
+    {
+      "src_id": "cve:8755e3054d5951ad5cb9463a146505441be9d68d",
+      "dst_id": "filehash:6b6ab88282ebf1ec717cffc2dcf1d0fe7c40a18a",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8894997239112854
+    },
+    {
+      "src_id": "cve:a8f7a560e8c865baa500810eec5391fd526bd65b",
+      "dst_id": "filehash:dad3d871e48ecf1bc022914f6ba471dbc2e0f861495337138b0766064d640911",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8718793988227844
+    },
+    {
+      "src_id": "filehash:0e477c81be68d8e523783ae46a5502574d481c2d",
+      "dst_id": "filehash:2e7b876cef91b455ed3323401f01621b009aef18",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.8715388178825378
+    }
+  ]
+}

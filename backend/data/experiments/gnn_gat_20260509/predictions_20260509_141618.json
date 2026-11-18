@@ -1,0 +1,14 @@
+{
+  "model": "gat",
+  "num_predictions": 1,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "url:0e24aaef8731adbc40f67bcc03023cbd662f5617",
+      "dst_id": "filehash:ff4dccc1f400f0e1764942bc5650ec79723dfd1d",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.8921063542366028
+    }
+  ]
+}

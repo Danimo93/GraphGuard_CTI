@@ -1,0 +1,74 @@
+{
+  "method_note": "Projected source/destination node features are ranked by ANOVA eta-squared effect size against edge labels. This is feature relevance, not ablation performance impact.",
+  "n_samples": 501938,
+  "n_features_total": 46,
+  "n_features_kept": 46,
+  "n_features_zero_var": 0,
+  "zero_var_features": [],
+  "targets": {
+    "type_pair": {
+      "n_classes": 33,
+      "n_significant_bonferroni_005": 45,
+      "n_degenerate_or_possible_leakage": 0,
+      "top5_by_eta_squared": [
+        {
+          "feature": "src_type_reporter",
+          "eta_squared": 0.9997977344030239,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_threat_type",
+          "eta_squared": 0.9997340876767762,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_ioc_type",
+          "eta_squared": 0.9991009648031317,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_file_type",
+          "eta_squared": 0.9961481581248721,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_tag",
+          "eta_squared": 0.9907449791164598,
+          "p_bonferroni": 0.0
+        }
+      ]
+    },
+    "relation_type": {
+      "n_classes": 11,
+      "n_significant_bonferroni_005": 45,
+      "n_degenerate_or_possible_leakage": 0,
+      "top5_by_eta_squared": [
+        {
+          "feature": "dst_type_threat_type",
+          "eta_squared": 0.9981385971827859,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_ioc_type",
+          "eta_squared": 0.9927200714672935,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_file_type",
+          "eta_squared": 0.9873659228656686,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_malware",
+          "eta_squared": 0.9004670741610634,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_type_tag",
+          "eta_squared": 0.8717537667227798,
+          "p_bonferroni": 0.0
+        }
+      ]
+    }
+  }
+}

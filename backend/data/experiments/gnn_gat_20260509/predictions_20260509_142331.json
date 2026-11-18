@@ -1,0 +1,77 @@
+{
+  "model": "gat",
+  "num_predictions": 10,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "reporter:f73b0c8e976280eb6da5163d8d1e82a7af7ccf51",
+      "dst_id": "filehash:d0b692d1a7d69510a96ee5bd9bf3b86301192e48",
+      "type_pair": "reporter\u2192filehash",
+      "relation": "REPORTS",
+      "confidence": 0.9314818978309631
+    },
+    {
+      "src_id": "url:0e24aaef8731adbc40f67bcc03023cbd662f5617",
+      "dst_id": "filehash:ff4dccc1f400f0e1764942bc5650ec79723dfd1d",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9226846694946289
+    },
+    {
+      "src_id": "url:7374d8ac269f7621bfbb9d7cd9665ab821bd6549",
+      "dst_id": "filehash:d2a98247f73d6f6cb86eb5b0e0d80685437f78e0",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9198242425918579
+    },
+    {
+      "src_id": "url:f65c0fc58b072e39b695f4e2060c612f7c3da9e1",
+      "dst_id": "filehash:bd6bb89ad3712ec0279b008a7b40bfbd66bd31e5",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9167397022247314
+    },
+    {
+      "src_id": "url:9b725c693086dc5e92966bd3c1e28b13e24097ff",
+      "dst_id": "filehash:e4311b3d39c36f102ef01c5472b84f3d043de23c",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9122647643089294
+    },
+    {
+      "src_id": "url:a7bc2cd253125bf5bfae863170aeb083229f2f32",
+      "dst_id": "filehash:af34d19ecddd00bdb8b39ea7ae2a253b3cd0c1e4",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9071434140205383
+    },
+    {
+      "src_id": "url:2035065fb597aa67cc3c112ae05a80af57cd7148",
+      "dst_id": "filehash:8058cb2d324a6a1241e93d6afa52715ce5378090",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9032083749771118
+    },
+    {
+      "src_id": "url:a4d7be63b9b473c842fc242309a801648495910d",
+      "dst_id": "filehash:f52670aaa63fcba2240ec5e0549d9e3c5d8decdb",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9021624326705933
+    },
+    {
+      "src_id": "url:0243c60c621e825b8d243bea7c9cc4164e0717d3",
+      "dst_id": "filehash:8a39578e8a0f42729aedddd3d86120ade80154a3",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.9019951820373535
+    },
+    {
+      "src_id": "ipv4:51dcfd70831799d063ca1ef57c22afb286075224",
+      "dst_id": "filehash:683b7fcb91a3d1482b707933f25d7902e318401958e04880d24803bea2eaa524",
+      "type_pair": "url\u2192filehash",
+      "relation": "DELIVERS",
+      "confidence": 0.8655756711959839
+    }
+  ]
+}

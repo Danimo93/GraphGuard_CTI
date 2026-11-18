@@ -1,0 +1,5410 @@
+{
+  "dataset": {
+    "total_samples": 703834,
+    "num_nodes": 57433,
+    "num_features": 25,
+    "num_csv_columns": 25,
+    "num_csv_numeric": 25,
+    "num_onehot_dims": 21,
+    "num_runtime_input_dim": 46,
+    "near_zero_var_dropped": 0,
+    "num_edges": 358529,
+    "num_no_edges": 345305,
+    "num_type_pair_classes": 33,
+    "num_relation_classes": 11,
+    "columns": [
+      "src_id",
+      "src_type",
+      "src_value",
+      "dst_id",
+      "dst_type",
+      "dst_value",
+      "adamic_adar",
+      "common_neighbours",
+      "dst_degree",
+      "dst_from_alienvault",
+      "dst_from_malwarebazaar",
+      "dst_from_threatfox",
+      "dst_from_urlhaus",
+      "dst_has_colon",
+      "dst_has_dot",
+      "dst_has_slash",
+      "dst_is_hash",
+      "jaccard_index",
+      "log_degree_product",
+      "shared_sources",
+      "src_degree",
+      "src_from_alienvault",
+      "src_from_malwarebazaar",
+      "src_from_threatfox",
+      "src_from_urlhaus",
+      "src_has_colon",
+      "src_has_dot",
+      "src_has_slash",
+      "src_is_hash",
+      "type_pair_density",
+      "value_substring",
+      "type_pair",
+      "relation_type",
+      "split"
+    ],
+    "numeric_features": [
+      "adamic_adar",
+      "common_neighbours",
+      "dst_degree",
+      "dst_from_alienvault",
+      "dst_from_malwarebazaar",
+      "dst_from_threatfox",
+      "dst_from_urlhaus",
+      "dst_has_colon",
+      "dst_has_dot",
+      "dst_has_slash",
+      "dst_is_hash",
+      "jaccard_index",
+      "log_degree_product",
+      "shared_sources",
+      "src_degree",
+      "src_from_alienvault",
+      "src_from_malwarebazaar",
+      "src_from_threatfox",
+      "src_from_urlhaus",
+      "src_has_colon",
+      "src_has_dot",
+      "src_has_slash",
+      "src_is_hash",
+      "type_pair_density",
+      "value_substring"
+    ],
+    "categorical_features": [],
+    "source_csv": "multiclass_link_prediction.csv"
+  },
+  "class_distribution": {
+    "relation_type": {
+      "no_edge": 345305,
+      "HAS_TAG": 145237,
+      "CLASSIFIED_AS": 77846,
+      "REPORTS": 56209,
+      "HAS_FILE_TYPE": 32636,
+      "HAS_IOC_TYPE": 16141,
+      "DELIVERS": 15045,
+      "HAS_THREAT": 10891,
+      "HOSTED_ON": 2853,
+      "MENTIONS": 1556,
+      "ATTRIBUTED_TO": 115
+    },
+    "type_pair": {
+      "no_edge": 345305,
+      "filehash\u2192tag": 86258,
+      "filehash\u2192malware": 77846,
+      "reporter\u2192filehash": 42419,
+      "filehash\u2192file_type": 32636,
+      "url\u2192tag": 18724,
+      "url\u2192filehash": 15045,
+      "ipv4\u2192tag": 13957,
+      "domain\u2192tag": 12506,
+      "filehash\u2192ioc_type": 9714,
+      "reporter\u2192tag": 5958,
+      "reporter\u2192url": 5247,
+      "url\u2192threat_type": 4947,
+      "cve\u2192tag": 4877,
+      "reporter\u2192domain": 3420,
+      "reporter\u2192ipv4": 3201,
+      "hostname\u2192tag": 2667,
+      "domain\u2192ioc_type": 2645,
+      "domain\u2192threat_type": 2344,
+      "ipv4\u2192ioc_type": 2156,
+      "ipv4\u2192threat_type": 2095,
+      "url\u2192ipv4": 2009,
+      "reporter\u2192malware": 1556,
+      "filehash\u2192threat_type": 1505,
+      "url\u2192ioc_type": 894,
+      "reporter\u2192reporter": 869,
+      "url\u2192domain": 844,
+      "reporter\u2192cve": 682,
+      "cve\u2192ioc_type": 495,
+      "reporter\u2192hostname": 371,
+      "email\u2192tag": 290,
+      "hostname\u2192ioc_type": 237,
+      "reporter\u2192threat_actor": 115
+    }
+  },
+  "feature_stats": {
+    "adamic_adar": {
+      "mean": 0.106,
+      "std": 2.1085,
+      "min": 0.0,
+      "max": 1480.944,
+      "median": 0.0,
+      "skew": 503.8,
+      "zero_pct": 85.9
+    },
+    "common_neighbours": {
+      "mean": 0.3517,
+      "std": 3.5129,
+      "min": 0.0,
+      "max": 1575.0,
+      "median": 0.0,
+      "skew": 161.94,
+      "zero_pct": 85.9
+    },
+    "dst_degree": {
+      "mean": 893.1108,
+      "std": 2081.6812,
+      "min": 0.0,
+      "max": 9918.0,
+      "median": 102.0,
+      "skew": 3.35,
+      "zero_pct": 0.2
+    },
+    "dst_from_alienvault": {
+      "mean": 0.6128,
+      "std": 0.4871,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "skew": -0.46,
+      "zero_pct": 38.7
+    },
+    "dst_from_malwarebazaar": {
+      "mean": 0.4014,
+      "std": 0.4902,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 0.4,
+      "zero_pct": 59.9
+    },
+    "dst_from_threatfox": {
+      "mean": 0.2957,
+      "std": 0.4564,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 0.9,
+      "zero_pct": 70.4
+    },
+    "dst_from_urlhaus": {
+      "mean": 0.4516,
+      "std": 0.4977,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 0.19,
+      "zero_pct": 54.8
+    },
+    "dst_has_colon": {
+      "mean": 0.0227,
+      "std": 0.149,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 6.41,
+      "zero_pct": 97.7
+    },
+    "dst_has_dot": {
+      "mean": 0.0509,
+      "std": 0.2199,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 4.08,
+      "zero_pct": 94.9
+    },
+    "dst_has_slash": {
+      "mean": 0.0159,
+      "std": 0.1253,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 7.73,
+      "zero_pct": 98.4
+    },
+    "dst_is_hash": {
+      "mean": 0.1628,
+      "std": 0.3692,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 1.83,
+      "zero_pct": 83.7
+    },
+    "jaccard_index": {
+      "mean": 0.0051,
+      "std": 0.029,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 10.21,
+      "zero_pct": 85.9
+    },
+    "log_degree_product": {
+      "mean": 7.299,
+      "std": 1.9908,
+      "min": 0.0,
+      "max": 17.3559,
+      "median": 7.3908,
+      "skew": -0.51,
+      "zero_pct": 0.7
+    },
+    "shared_sources": {
+      "mean": 1.0873,
+      "std": 0.2945,
+      "min": 1.0,
+      "max": 4.0,
+      "median": 1.0,
+      "skew": 3.34,
+      "zero_pct": 0.0
+    },
+    "src_degree": {
+      "mean": 392.5918,
+      "std": 1686.9546,
+      "min": 0.0,
+      "max": 9117.0,
+      "median": 11.0,
+      "skew": 4.89,
+      "zero_pct": 0.5
+    },
+    "src_from_alienvault": {
+      "mean": 0.5217,
+      "std": 0.4995,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "skew": -0.09,
+      "zero_pct": 47.8
+    },
+    "src_from_malwarebazaar": {
+      "mean": 0.3393,
+      "std": 0.4735,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 0.68,
+      "zero_pct": 66.1
+    },
+    "src_from_threatfox": {
+      "mean": 0.2021,
+      "std": 0.4015,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 1.48,
+      "zero_pct": 79.8
+    },
+    "src_from_urlhaus": {
+      "mean": 0.284,
+      "std": 0.4509,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 0.96,
+      "zero_pct": 71.6
+    },
+    "src_has_colon": {
+      "mean": 0.1716,
+      "std": 0.377,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 1.74,
+      "zero_pct": 82.8
+    },
+    "src_has_dot": {
+      "mean": 0.2165,
+      "std": 0.4118,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 1.38,
+      "zero_pct": 78.4
+    },
+    "src_has_slash": {
+      "mean": 0.1137,
+      "std": 0.3174,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 2.43,
+      "zero_pct": 88.6
+    },
+    "src_is_hash": {
+      "mean": 0.5886,
+      "std": 0.4921,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "skew": -0.36,
+      "zero_pct": 41.1
+    },
+    "type_pair_density": {
+      "mean": 0.0049,
+      "std": 0.0199,
+      "min": 0.0,
+      "max": 0.165,
+      "median": 0.0009,
+      "skew": 6.77,
+      "zero_pct": 0.0
+    },
+    "value_substring": {
+      "mean": 0.0061,
+      "std": 0.0777,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "skew": 12.71,
+      "zero_pct": 99.4
+    }
+  },
+  "feature_importance": {
+    "src_is_hash": 0.2229,
+    "dst_is_hash": 0.186,
+    "src_degree": 0.1572,
+    "src_from_threatfox": 0.1455,
+    "dst_has_dot": 0.1155,
+    "src_from_urlhaus": 0.1022,
+    "dst_degree": 0.0965,
+    "dst_has_slash": 0.0813,
+    "dst_from_urlhaus": 0.07,
+    "dst_has_colon": 0.0627,
+    "src_has_colon": 0.0515,
+    "src_from_malwarebazaar": 0.038,
+    "jaccard_index": 0.0352,
+    "log_degree_product": 0.0348,
+    "src_has_slash": 0.0298,
+    "type_pair_density": 0.0264,
+    "dst_from_alienvault": 0.0254,
+    "dst_from_threatfox": 0.0245,
+    "common_neighbours": 0.024,
+    "src_from_alienvault": 0.0225,
+    "dst_from_malwarebazaar": 0.0192,
+    "value_substring": 0.0154,
+    "src_has_dot": 0.0136,
+    "adamic_adar": 0.0116,
+    "shared_sources": 0.0052
+  },
+  "feature_correlation": {
+    "features": [
+      "adamic_adar",
+      "common_neighbours",
+      "dst_degree",
+      "dst_from_alienvault",
+      "dst_from_malwarebazaar",
+      "dst_from_threatfox",
+      "dst_from_urlhaus",
+      "dst_has_colon",
+      "dst_has_dot",
+      "dst_has_slash",
+      "dst_is_hash",
+      "jaccard_index",
+      "log_degree_product",
+      "shared_sources",
+      "src_degree",
+      "src_from_alienvault",
+      "src_from_malwarebazaar",
+      "src_from_threatfox",
+      "src_from_urlhaus",
+      "src_has_colon",
+      "src_has_dot",
+      "src_has_slash",
+      "src_is_hash",
+      "type_pair_density",
+      "value_substring"
+    ],
+    "labels": [
+      "AA",
+      "CN",
+      "dst_deg",
+      "d_AV",
+      "d_MB",
+      "d_TF",
+      "d_UH",
+      "d_colon",
+      "d_dot",
+      "d_slash",
+      "d_hash",
+      "JI",
+      "log_degree_product",
+      "shared",
+      "src_deg",
+      "s_AV",
+      "s_MB",
+      "s_TF",
+      "s_UH",
+      "s_colon",
+      "s_dot",
+      "s_slash",
+      "s_hash",
+      "TPD",
+      "val_sub"
+    ],
+    "matrix": [
+      [
+        1.0,
+        0.98,
+        -0.03,
+        0.07,
+        -0.05,
+        -0.02,
+        -0.05,
+        -0.01,
+        -0.01,
+        -0.0,
+        0.02,
+        0.55,
+        0.02,
+        -0.01,
+        -0.01,
+        0.08,
+        -0.06,
+        -0.04,
+        -0.05,
+        0.13,
+        -0.04,
+        -0.03,
+        -0.07,
+        -0.02,
+        -0.01
+      ],
+      [
+        0.98,
+        1.0,
+        -0.04,
+        0.09,
+        -0.06,
+        -0.03,
+        -0.06,
+        -0.01,
+        -0.01,
+        -0.0,
+        0.05,
+        0.58,
+        0.02,
+        -0.02,
+        -0.02,
+        0.11,
+        -0.08,
+        -0.05,
+        -0.07,
+        0.15,
+        -0.05,
+        -0.04,
+        -0.07,
+        -0.02,
+        -0.01
+      ],
+      [
+        -0.03,
+        -0.04,
+        1.0,
+        -0.29,
+        0.34,
+        -0.04,
+        0.36,
+        -0.04,
+        -0.1,
+        -0.05,
+        -0.19,
+        -0.07,
+        0.44,
+        0.15,
+        -0.1,
+        -0.27,
+        0.31,
+        -0.11,
+        0.01,
+        -0.11,
+        -0.08,
+        -0.06,
+        0.23,
+        0.2,
+        -0.03
+      ],
+      [
+        0.07,
+        0.09,
+        -0.29,
+        1.0,
+        -0.41,
+        0.05,
+        -0.35,
+        -0.14,
+        -0.15,
+        -0.12,
+        -0.34,
+        0.13,
+        -0.0,
+        -0.09,
+        -0.23,
+        0.76,
+        -0.49,
+        -0.31,
+        -0.45,
+        -0.06,
+        -0.19,
+        -0.22,
+        0.31,
+        -0.21,
+        -0.06
+      ],
+      [
+        -0.05,
+        -0.06,
+        0.34,
+        -0.41,
+        1.0,
+        0.03,
+        0.54,
+        -0.12,
+        -0.19,
+        -0.1,
+        0.28,
+        -0.1,
+        0.14,
+        0.26,
+        0.16,
+        -0.53,
+        0.56,
+        -0.01,
+        0.22,
+        -0.09,
+        -0.11,
+        0.0,
+        0.03,
+        -0.09,
+        -0.04
+      ],
+      [
+        -0.02,
+        -0.03,
+        -0.04,
+        0.05,
+        0.03,
+        1.0,
+        0.3,
+        0.02,
+        0.08,
+        -0.05,
+        -0.23,
+        -0.08,
+        0.17,
+        0.13,
+        -0.06,
+        -0.17,
+        -0.14,
+        0.33,
+        0.06,
+        0.01,
+        0.32,
+        0.09,
+        -0.17,
+        0.09,
+        0.0
+      ],
+      [
+        -0.05,
+        -0.06,
+        0.36,
+        -0.35,
+        0.54,
+        0.3,
+        1.0,
+        0.06,
+        0.02,
+        0.09,
+        -0.05,
+        -0.13,
+        0.16,
+        0.3,
+        -0.07,
+        -0.49,
+        0.24,
+        -0.07,
+        0.3,
+        0.17,
+        0.21,
+        0.33,
+        -0.01,
+        -0.01,
+        0.06
+      ],
+      [
+        -0.01,
+        -0.01,
+        -0.04,
+        -0.14,
+        -0.12,
+        0.02,
+        0.06,
+        1.0,
+        0.4,
+        0.78,
+        -0.07,
+        -0.01,
+        0.05,
+        -0.03,
+        0.05,
+        -0.11,
+        0.06,
+        0.18,
+        0.13,
+        -0.01,
+        -0.01,
+        -0.04,
+        -0.15,
+        0.01,
+        -0.01
+      ],
+      [
+        -0.01,
+        -0.01,
+        -0.1,
+        -0.15,
+        -0.19,
+        0.08,
+        0.02,
+        0.4,
+        1.0,
+        0.5,
+        -0.1,
+        0.02,
+        -0.03,
+        -0.01,
+        0.13,
+        -0.13,
+        0.1,
+        0.19,
+        0.2,
+        0.05,
+        -0.03,
+        0.03,
+        -0.21,
+        -0.05,
+        0.21
+      ],
+      [
+        -0.0,
+        -0.0,
+        -0.05,
+        -0.12,
+        -0.1,
+        -0.05,
+        0.09,
+        0.78,
+        0.5,
+        1.0,
+        -0.05,
+        -0.0,
+        0.01,
+        -0.02,
+        0.07,
+        -0.09,
+        0.1,
+        0.13,
+        0.15,
+        -0.03,
+        -0.06,
+        -0.04,
+        -0.13,
+        -0.03,
+        -0.01
+      ],
+      [
+        0.02,
+        0.05,
+        -0.19,
+        -0.34,
+        0.28,
+        -0.23,
+        -0.05,
+        -0.07,
+        -0.1,
+        -0.05,
+        1.0,
+        0.08,
+        -0.13,
+        0.02,
+        0.4,
+        -0.3,
+        0.19,
+        0.17,
+        0.38,
+        0.31,
+        0.05,
+        0.21,
+        -0.52,
+        -0.1,
+        -0.03
+      ],
+      [
+        0.55,
+        0.58,
+        -0.07,
+        0.13,
+        -0.1,
+        -0.08,
+        -0.13,
+        -0.01,
+        0.02,
+        -0.0,
+        0.08,
+        1.0,
+        -0.1,
+        -0.05,
+        -0.04,
+        0.16,
+        -0.11,
+        -0.08,
+        -0.1,
+        0.24,
+        -0.07,
+        -0.05,
+        -0.12,
+        -0.04,
+        -0.0
+      ],
+      [
+        0.02,
+        0.02,
+        0.44,
+        -0.0,
+        0.14,
+        0.17,
+        0.16,
+        0.05,
+        -0.03,
+        0.01,
+        -0.13,
+        -0.1,
+        1.0,
+        0.18,
+        0.27,
+        -0.01,
+        0.15,
+        0.13,
+        0.04,
+        -0.21,
+        -0.16,
+        -0.19,
+        0.1,
+        0.19,
+        -0.09
+      ],
+      [
+        -0.01,
+        -0.02,
+        0.15,
+        -0.09,
+        0.26,
+        0.13,
+        0.3,
+        -0.03,
+        -0.01,
+        -0.02,
+        0.02,
+        -0.05,
+        0.18,
+        1.0,
+        0.13,
+        -0.15,
+        0.28,
+        0.17,
+        0.38,
+        -0.11,
+        -0.04,
+        -0.08,
+        0.01,
+        -0.03,
+        -0.02
+      ],
+      [
+        -0.01,
+        -0.02,
+        -0.1,
+        -0.23,
+        0.16,
+        -0.06,
+        -0.07,
+        0.05,
+        0.13,
+        0.07,
+        0.4,
+        -0.04,
+        0.27,
+        0.13,
+        1.0,
+        -0.23,
+        0.31,
+        0.41,
+        0.33,
+        -0.1,
+        -0.12,
+        -0.08,
+        -0.27,
+        -0.05,
+        -0.02
+      ],
+      [
+        0.08,
+        0.11,
+        -0.27,
+        0.76,
+        -0.53,
+        -0.17,
+        -0.49,
+        -0.11,
+        -0.13,
+        -0.09,
+        -0.3,
+        0.16,
+        -0.01,
+        -0.15,
+        -0.23,
+        1.0,
+        -0.52,
+        -0.37,
+        -0.54,
+        -0.11,
+        -0.32,
+        -0.31,
+        0.38,
+        -0.15,
+        -0.05
+      ],
+      [
+        -0.06,
+        -0.08,
+        0.31,
+        -0.49,
+        0.56,
+        -0.14,
+        0.24,
+        0.06,
+        0.1,
+        0.1,
+        0.19,
+        -0.11,
+        0.15,
+        0.28,
+        0.31,
+        -0.52,
+        1.0,
+        0.11,
+        0.23,
+        -0.33,
+        -0.38,
+        -0.26,
+        0.11,
+        -0.07,
+        -0.05
+      ],
+      [
+        -0.04,
+        -0.05,
+        -0.11,
+        -0.31,
+        -0.01,
+        0.33,
+        -0.07,
+        0.18,
+        0.19,
+        0.13,
+        0.17,
+        -0.08,
+        0.13,
+        0.17,
+        0.41,
+        -0.37,
+        0.11,
+        1.0,
+        0.21,
+        -0.17,
+        0.26,
+        -0.11,
+        -0.45,
+        0.15,
+        -0.03
+      ],
+      [
+        -0.05,
+        -0.07,
+        0.01,
+        -0.45,
+        0.22,
+        0.06,
+        0.3,
+        0.13,
+        0.2,
+        0.15,
+        0.38,
+        -0.1,
+        0.04,
+        0.38,
+        0.33,
+        -0.54,
+        0.23,
+        0.21,
+        1.0,
+        0.32,
+        0.33,
+        0.5,
+        -0.45,
+        0.07,
+        0.09
+      ],
+      [
+        0.13,
+        0.15,
+        -0.11,
+        -0.06,
+        -0.09,
+        0.01,
+        0.17,
+        -0.01,
+        0.05,
+        -0.03,
+        0.31,
+        0.24,
+        -0.21,
+        -0.11,
+        -0.1,
+        -0.11,
+        -0.33,
+        -0.17,
+        0.32,
+        1.0,
+        0.49,
+        0.79,
+        -0.54,
+        0.05,
+        0.13
+      ],
+      [
+        -0.04,
+        -0.05,
+        -0.08,
+        -0.19,
+        -0.11,
+        0.32,
+        0.21,
+        -0.01,
+        -0.03,
+        -0.06,
+        0.05,
+        -0.07,
+        -0.16,
+        -0.04,
+        -0.12,
+        -0.32,
+        -0.38,
+        0.26,
+        0.33,
+        0.49,
+        1.0,
+        0.68,
+        -0.63,
+        0.26,
+        0.11
+      ],
+      [
+        -0.03,
+        -0.04,
+        -0.06,
+        -0.22,
+        0.0,
+        0.09,
+        0.33,
+        -0.04,
+        0.03,
+        -0.04,
+        0.21,
+        -0.05,
+        -0.19,
+        -0.08,
+        -0.08,
+        -0.31,
+        -0.26,
+        -0.11,
+        0.5,
+        0.79,
+        0.68,
+        1.0,
+        -0.43,
+        0.1,
+        0.17
+      ],
+      [
+        -0.07,
+        -0.07,
+        0.23,
+        0.31,
+        0.03,
+        -0.17,
+        -0.01,
+        -0.15,
+        -0.21,
+        -0.13,
+        -0.52,
+        -0.12,
+        0.1,
+        0.01,
+        -0.27,
+        0.38,
+        0.11,
+        -0.45,
+        -0.45,
+        -0.54,
+        -0.63,
+        -0.43,
+        1.0,
+        -0.14,
+        -0.08
+      ],
+      [
+        -0.02,
+        -0.02,
+        0.2,
+        -0.21,
+        -0.09,
+        0.09,
+        -0.01,
+        0.01,
+        -0.05,
+        -0.03,
+        -0.1,
+        -0.04,
+        0.19,
+        -0.03,
+        -0.05,
+        -0.15,
+        -0.07,
+        0.15,
+        0.07,
+        0.05,
+        0.26,
+        0.1,
+        -0.14,
+        1.0,
+        0.0
+      ],
+      [
+        -0.01,
+        -0.01,
+        -0.03,
+        -0.06,
+        -0.04,
+        0.0,
+        0.06,
+        -0.01,
+        0.21,
+        -0.01,
+        -0.03,
+        -0.0,
+        -0.09,
+        -0.02,
+        -0.02,
+        -0.05,
+        -0.05,
+        -0.03,
+        0.09,
+        0.13,
+        0.11,
+        0.17,
+        -0.08,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "feature_histograms": {
+    "src_is_hash": {
+      "type": "categorical",
+      "labels": [
+        "0",
+        "1"
+      ],
+      "counts": [
+        289573,
+        414261
+      ]
+    },
+    "dst_is_hash": {
+      "type": "categorical",
+      "labels": [
+        "0",
+        "1"
+      ],
+      "counts": [
+        589238,
+        114596
+      ]
+    },
+    "src_degree": {
+      "type": "continuous",
+      "bins": [
+        0.0,
+        227.925,
+        455.85,
+        683.775,
+        911.7,
+        1139.625,
+        1367.55,
+        1595.475,
+        1823.4,
+        2051.325,
+        2279.25,
+        2507.175,
+        2735.1,
+        2963.025,
+        3190.95,
+        3418.875,
+        3646.8,
+        3874.725,
+        4102.65,
+        4330.575,
+        4558.5,
+        4786.425,
+        5014.35,
+        5242.275,
+        5470.2,
+        5698.125,
+        5926.05,
+        6153.975,
+        6381.9,
+        6609.825,
+        6837.75,
+        7065.675,
+        7293.6,
+        7521.525,
+        7749.45,
+        7977.375,
+        8205.3,
+        8433.225,
+        8661.15,
+        8889.075,
+        9117.0
+      ],
+      "counts": [
+        628310,
+        13178,
+        12907,
+        5817,
+        5900,
+        3901,
+        8904,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24917
+      ]
+    },
+    "src_from_threatfox": {
+      "type": "categorical",
+      "labels": [
+        "0",
+        "1"
+      ],
+      "counts": [
+        561624,
+        142210
+      ]
+    },
+    "dst_has_dot": {
+      "type": "categorical",
+      "labels": [
+        "0",
+        "1"
+      ],
+      "counts": [
+        667985,
+        35849
+      ]
+    },
+    "src_from_urlhaus": {
+      "type": "categorical",
+      "labels": [
+        "0",
+        "1"
+      ],
+      "counts": [
+        503975,
+        199859
+      ]
+    }
+  },
+  "node_type_distribution": {
+    "cve": {
+      "src": 10475,
+      "dst": 1364,
+      "total": 11839
+    },
+    "domain": {
+      "src": 33091,
+      "dst": 8528,
+      "total": 41619
+    },
+    "email": {
+      "src": 580,
+      "dst": 0,
+      "total": 580
+    },
+    "file_type": {
+      "src": 0,
+      "dst": 65272,
+      "total": 65272
+    },
+    "filehash": {
+      "src": 414261,
+      "dst": 114596,
+      "total": 528857
+    },
+    "hostname": {
+      "src": 5648,
+      "dst": 742,
+      "total": 6390
+    },
+    "ioc_type": {
+      "src": 0,
+      "dst": 27735,
+      "total": 27735
+    },
+    "ipv4": {
+      "src": 33047,
+      "dst": 10405,
+      "total": 43452
+    },
+    "malware": {
+      "src": 0,
+      "dst": 158741,
+      "total": 158741
+    },
+    "reporter": {
+      "src": 126731,
+      "dst": 1131,
+      "total": 127862
+    },
+    "tag": {
+      "src": 0,
+      "dst": 290281,
+      "total": 290281
+    },
+    "threat_actor": {
+      "src": 0,
+      "dst": 230,
+      "total": 230
+    },
+    "threat_type": {
+      "src": 0,
+      "dst": 14343,
+      "total": 14343
+    },
+    "url": {
+      "src": 80001,
+      "dst": 10466,
+      "total": 90467
+    }
+  },
+  "node_type_asymmetry": {
+    "num_src_types": 8,
+    "num_dst_types": 13,
+    "num_total_types": 14,
+    "num_src_only": 1,
+    "num_dst_only": 6,
+    "num_both": 7,
+    "src_only_types": [
+      "email"
+    ],
+    "dst_only_types": [
+      "file_type",
+      "ioc_type",
+      "malware",
+      "tag",
+      "threat_actor",
+      "threat_type"
+    ],
+    "both_types": [
+      "cve",
+      "domain",
+      "filehash",
+      "hostname",
+      "ipv4",
+      "reporter",
+      "url"
+    ],
+    "onehot_dims_at_training": 21
+  },
+  "source_provenance": {
+    "dst_from_alienvault": {
+      "count": 431306,
+      "pct": 61.3
+    },
+    "dst_from_malwarebazaar": {
+      "count": 282552,
+      "pct": 40.1
+    },
+    "dst_from_threatfox": {
+      "count": 208119,
+      "pct": 29.6
+    },
+    "dst_from_urlhaus": {
+      "count": 317855,
+      "pct": 45.2
+    },
+    "src_from_alienvault": {
+      "count": 367217,
+      "pct": 52.2
+    },
+    "src_from_malwarebazaar": {
+      "count": 238794,
+      "pct": 33.9
+    },
+    "src_from_threatfox": {
+      "count": 142210,
+      "pct": 20.2
+    },
+    "src_from_urlhaus": {
+      "count": 199859,
+      "pct": 28.4
+    }
+  },
+  "src_dst_crosstab": {
+    "src_types": [
+      "cve",
+      "domain",
+      "email",
+      "filehash",
+      "hostname",
+      "ipv4",
+      "reporter",
+      "url"
+    ],
+    "dst_types": [
+      "cve",
+      "domain",
+      "file_type",
+      "filehash",
+      "hostname",
+      "ioc_type",
+      "ipv4",
+      "malware",
+      "reporter",
+      "tag",
+      "threat_actor",
+      "threat_type",
+      "url"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        721,
+        0,
+        0,
+        0,
+        9754,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3450,
+        0,
+        0,
+        0,
+        25012,
+        0,
+        4629,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        580,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        65272,
+        0,
+        0,
+        19152,
+        0,
+        155629,
+        0,
+        172513,
+        0,
+        1695,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        314,
+        0,
+        0,
+        0,
+        5334,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2819,
+        0,
+        0,
+        0,
+        27845,
+        0,
+        2383,
+        0
+      ],
+      [
+        1364,
+        6840,
+        0,
+        84543,
+        742,
+        0,
+        6387,
+        3112,
+        1131,
+        11916,
+        230,
+        0,
+        10466
+      ],
+      [
+        0,
+        1688,
+        0,
+        30053,
+        0,
+        1279,
+        4018,
+        0,
+        0,
+        37327,
+        0,
+        5636,
+        0
+      ]
+    ]
+  },
+  "splits": {
+    "train": 492681,
+    "val": 105576,
+    "test": 105576
+  },
+  "splits_positive_only": {
+    "train": 250969,
+    "test": 53780,
+    "val": 53780
+  },
+  "split_class": {
+    "test": {
+      "no_edge": 57676,
+      "HAS_TAG": 21787,
+      "CLASSIFIED_AS": 11677,
+      "REPORTS": 8431,
+      "HAS_FILE_TYPE": 4895,
+      "HAS_IOC_TYPE": 2421,
+      "DELIVERS": 2257,
+      "HAS_THREAT": 1634,
+      "HOSTED_ON": 428,
+      "MENTIONS": 233,
+      "ATTRIBUTED_TO": 17
+    },
+    "train": {
+      "no_edge": 235101,
+      "HAS_TAG": 101663,
+      "CLASSIFIED_AS": 54492,
+      "REPORTS": 39347,
+      "HAS_FILE_TYPE": 22845,
+      "HAS_IOC_TYPE": 11300,
+      "DELIVERS": 10531,
+      "HAS_THREAT": 7623,
+      "HOSTED_ON": 1997,
+      "MENTIONS": 1090,
+      "ATTRIBUTED_TO": 81
+    },
+    "val": {
+      "no_edge": 52528,
+      "HAS_TAG": 21787,
+      "CLASSIFIED_AS": 11677,
+      "REPORTS": 8431,
+      "HAS_FILE_TYPE": 4896,
+      "HAS_IOC_TYPE": 2420,
+      "DELIVERS": 2257,
+      "HAS_THREAT": 1634,
+      "HOSTED_ON": 428,
+      "MENTIONS": 233,
+      "ATTRIBUTED_TO": 17
+    }
+  },
+  "src_types": {
+    "filehash": 414261,
+    "reporter": 126731,
+    "url": 80001,
+    "domain": 33091,
+    "ipv4": 33047,
+    "cve": 10475,
+    "hostname": 5648,
+    "email": 580
+  },
+  "dst_types": {
+    "tag": 290281,
+    "malware": 158741,
+    "filehash": 114596,
+    "file_type": 65272,
+    "ioc_type": 27735,
+    "threat_type": 14343,
+    "url": 10466,
+    "ipv4": 10405,
+    "domain": 8528,
+    "cve": 1364,
+    "reporter": 1131,
+    "hostname": 742,
+    "threat_actor": 230
+  },
+  "type_pair_heatmap": [
+    {
+      "type_pair": "filehash\u2192tag",
+      "HAS_TAG": 86258
+    },
+    {
+      "type_pair": "filehash\u2192malware",
+      "CLASSIFIED_AS": 77846
+    },
+    {
+      "type_pair": "reporter\u2192filehash",
+      "REPORTS": 42419
+    },
+    {
+      "type_pair": "filehash\u2192file_type",
+      "HAS_FILE_TYPE": 32636
+    },
+    {
+      "type_pair": "url\u2192tag",
+      "HAS_TAG": 18724
+    },
+    {
+      "type_pair": "url\u2192filehash",
+      "DELIVERS": 15045
+    },
+    {
+      "type_pair": "ipv4\u2192tag",
+      "HAS_TAG": 13957
+    },
+    {
+      "type_pair": "domain\u2192tag",
+      "HAS_TAG": 12506
+    },
+    {
+      "type_pair": "filehash\u2192ioc_type",
+      "HAS_IOC_TYPE": 9714
+    },
+    {
+      "type_pair": "reporter\u2192tag",
+      "HAS_TAG": 5958
+    },
+    {
+      "type_pair": "reporter\u2192url",
+      "REPORTS": 5247
+    },
+    {
+      "type_pair": "url\u2192threat_type",
+      "HAS_THREAT": 4947
+    },
+    {
+      "type_pair": "cve\u2192tag",
+      "HAS_TAG": 4877
+    },
+    {
+      "type_pair": "reporter\u2192domain",
+      "REPORTS": 3420
+    },
+    {
+      "type_pair": "reporter\u2192ipv4",
+      "REPORTS": 3201
+    },
+    {
+      "type_pair": "hostname\u2192tag",
+      "HAS_TAG": 2667
+    },
+    {
+      "type_pair": "domain\u2192ioc_type",
+      "HAS_IOC_TYPE": 2645
+    },
+    {
+      "type_pair": "domain\u2192threat_type",
+      "HAS_THREAT": 2344
+    },
+    {
+      "type_pair": "ipv4\u2192ioc_type",
+      "HAS_IOC_TYPE": 2156
+    },
+    {
+      "type_pair": "ipv4\u2192threat_type",
+      "HAS_THREAT": 2095
+    },
+    {
+      "type_pair": "url\u2192ipv4",
+      "HOSTED_ON": 2009
+    },
+    {
+      "type_pair": "reporter\u2192malware",
+      "MENTIONS": 1556
+    },
+    {
+      "type_pair": "filehash\u2192threat_type",
+      "HAS_THREAT": 1505
+    },
+    {
+      "type_pair": "url\u2192ioc_type",
+      "HAS_IOC_TYPE": 894
+    },
+    {
+      "type_pair": "reporter\u2192reporter",
+      "REPORTS": 869
+    },
+    {
+      "type_pair": "url\u2192domain",
+      "HOSTED_ON": 844
+    },
+    {
+      "type_pair": "reporter\u2192cve",
+      "REPORTS": 682
+    },
+    {
+      "type_pair": "cve\u2192ioc_type",
+      "HAS_IOC_TYPE": 495
+    },
+    {
+      "type_pair": "reporter\u2192hostname",
+      "REPORTS": 371
+    },
+    {
+      "type_pair": "email\u2192tag",
+      "HAS_TAG": 290
+    },
+    {
+      "type_pair": "hostname\u2192ioc_type",
+      "HAS_IOC_TYPE": 237
+    },
+    {
+      "type_pair": "reporter\u2192threat_actor",
+      "ATTRIBUTED_TO": 115
+    }
+  ],
+  "rel_source_flags": [
+    {
+      "relation": "ATTRIBUTED_TO",
+      "d_alienvault": 1.0,
+      "d_malwarebazaar": 0.0,
+      "d_threatfox": 0.0,
+      "d_urlhaus": 0.0,
+      "s_alienvault": 1.0,
+      "s_malwarebazaar": 0.0,
+      "s_threatfox": 0.0,
+      "s_urlhaus": 0.0
+    },
+    {
+      "relation": "CLASSIFIED_AS",
+      "d_alienvault": 0.764,
+      "d_malwarebazaar": 0.553,
+      "d_threatfox": 0.255,
+      "d_urlhaus": 0.496,
+      "s_alienvault": 0.593,
+      "s_malwarebazaar": 0.443,
+      "s_threatfox": 0.035,
+      "s_urlhaus": 0.112
+    },
+    {
+      "relation": "DELIVERS",
+      "d_alienvault": 0.008,
+      "d_malwarebazaar": 0.535,
+      "d_threatfox": 0.067,
+      "d_urlhaus": 1.0,
+      "s_alienvault": 0.003,
+      "s_malwarebazaar": 0.0,
+      "s_threatfox": 0.01,
+      "s_urlhaus": 1.0
+    },
+    {
+      "relation": "HAS_FILE_TYPE",
+      "d_alienvault": 0.0,
+      "d_malwarebazaar": 1.0,
+      "d_threatfox": 0.0,
+      "d_urlhaus": 0.961,
+      "s_alienvault": 0.034,
+      "s_malwarebazaar": 0.951,
+      "s_threatfox": 0.014,
+      "s_urlhaus": 0.251
+    },
+    {
+      "relation": "HAS_IOC_TYPE",
+      "d_alienvault": 0.777,
+      "d_malwarebazaar": 0.0,
+      "d_threatfox": 0.435,
+      "d_urlhaus": 0.0,
+      "s_alienvault": 0.657,
+      "s_malwarebazaar": 0.092,
+      "s_threatfox": 0.408,
+      "s_urlhaus": 0.125
+    },
+    {
+      "relation": "HAS_TAG",
+      "d_alienvault": 0.845,
+      "d_malwarebazaar": 0.144,
+      "d_threatfox": 0.405,
+      "d_urlhaus": 0.346,
+      "s_alienvault": 0.762,
+      "s_malwarebazaar": 0.074,
+      "s_threatfox": 0.192,
+      "s_urlhaus": 0.17
+    },
+    {
+      "relation": "HAS_THREAT",
+      "d_alienvault": 0.0,
+      "d_malwarebazaar": 0.0,
+      "d_threatfox": 0.596,
+      "d_urlhaus": 0.404,
+      "s_alienvault": 0.067,
+      "s_malwarebazaar": 0.042,
+      "s_threatfox": 0.611,
+      "s_urlhaus": 0.545
+    },
+    {
+      "relation": "HOSTED_ON",
+      "d_alienvault": 0.026,
+      "d_malwarebazaar": 0.0,
+      "d_threatfox": 0.3,
+      "d_urlhaus": 1.0,
+      "s_alienvault": 0.021,
+      "s_malwarebazaar": 0.0,
+      "s_threatfox": 0.029,
+      "s_urlhaus": 1.0
+    },
+    {
+      "relation": "MENTIONS",
+      "d_alienvault": 1.0,
+      "d_malwarebazaar": 0.286,
+      "d_threatfox": 0.161,
+      "d_urlhaus": 0.195,
+      "s_alienvault": 1.0,
+      "s_malwarebazaar": 0.0,
+      "s_threatfox": 0.0,
+      "s_urlhaus": 0.0
+    },
+    {
+      "relation": "REPORTS",
+      "d_alienvault": 0.272,
+      "d_malwarebazaar": 0.578,
+      "d_threatfox": 0.157,
+      "d_urlhaus": 0.233,
+      "s_alienvault": 0.241,
+      "s_malwarebazaar": 0.705,
+      "s_threatfox": 0.524,
+      "s_urlhaus": 0.566
+    },
+    {
+      "relation": "no_edge",
+      "d_alienvault": 0.635,
+      "d_malwarebazaar": 0.42,
+      "d_threatfox": 0.304,
+      "d_urlhaus": 0.469,
+      "s_alienvault": 0.529,
+      "s_malwarebazaar": 0.35,
+      "s_threatfox": 0.197,
+      "s_urlhaus": 0.291
+    }
+  ],
+  "degree_stats": [
+    {
+      "relation": "ATTRIBUTED_TO",
+      "count": 115,
+      "src_median": 12.0,
+      "src_mean": 25.3,
+      "dst_median": 3.0,
+      "dst_mean": 3.6
+    },
+    {
+      "relation": "CLASSIFIED_AS",
+      "count": 77846,
+      "src_median": 11.0,
+      "src_mean": 11.9,
+      "dst_median": 102.0,
+      "dst_mean": 584.4
+    },
+    {
+      "relation": "DELIVERS",
+      "count": 15045,
+      "src_median": 9.0,
+      "src_mean": 11.3,
+      "dst_median": 11.0,
+      "dst_mean": 39.5
+    },
+    {
+      "relation": "HAS_FILE_TYPE",
+      "count": 32636,
+      "src_median": 2.0,
+      "src_mean": 2.8,
+      "dst_median": 5897.0,
+      "dst_mean": 5989.9
+    },
+    {
+      "relation": "HAS_IOC_TYPE",
+      "count": 16141,
+      "src_median": 10.0,
+      "src_mean": 10.1,
+      "dst_median": 1461.0,
+      "dst_mean": 1381.0
+    },
+    {
+      "relation": "HAS_TAG",
+      "count": 145237,
+      "src_median": 11.0,
+      "src_mean": 12.6,
+      "dst_median": 133.0,
+      "dst_mean": 301.5
+    },
+    {
+      "relation": "HAS_THREAT",
+      "count": 10891,
+      "src_median": 5.0,
+      "src_mean": 5.8,
+      "dst_median": 2733.0,
+      "dst_mean": 2438.9
+    },
+    {
+      "relation": "HOSTED_ON",
+      "count": 2853,
+      "src_median": 4.0,
+      "src_mean": 4.9,
+      "dst_median": 12.0,
+      "dst_mean": 24.9
+    },
+    {
+      "relation": "MENTIONS",
+      "count": 1556,
+      "src_median": 30.0,
+      "src_mean": 49.8,
+      "dst_median": 35.0,
+      "dst_mean": 100.3
+    },
+    {
+      "relation": "REPORTS",
+      "count": 56209,
+      "src_median": 574.0,
+      "src_mean": 2472.2,
+      "dst_median": 3.0,
+      "dst_mean": 6.2
+    },
+    {
+      "relation": "no_edge",
+      "count": 345305,
+      "src_median": 11.0,
+      "src_mean": 388.2,
+      "dst_median": 101.0,
+      "dst_mean": 850.9
+    }
+  ],
+  "bool_fingerprints": [
+    {
+      "relation": "ATTRIBUTED_TO",
+      "d_colon": 0.0,
+      "d_dot": 0.0,
+      "d_slash": 0.0,
+      "d_hash": 0.0,
+      "s_colon": 1.0,
+      "s_dot": 0.0,
+      "s_slash": 0.0,
+      "s_hash": 0.0
+    },
+    {
+      "relation": "CLASSIFIED_AS",
+      "d_colon": 0.0,
+      "d_dot": 0.02,
+      "d_slash": 0.002,
+      "d_hash": 0.0,
+      "s_colon": 0.0,
+      "s_dot": 0.0,
+      "s_slash": 0.0,
+      "s_hash": 1.0
+    },
+    {
+      "relation": "DELIVERS",
+      "d_colon": 0.0,
+      "d_dot": 0.0,
+      "d_slash": 0.0,
+      "d_hash": 1.0,
+      "s_colon": 1.0,
+      "s_dot": 1.0,
+      "s_slash": 1.0,
+      "s_hash": 0.0
+    },
+    {
+      "relation": "HAS_FILE_TYPE",
+      "d_colon": 0.0,
+      "d_dot": 0.001,
+      "d_slash": 0.0,
+      "d_hash": 0.0,
+      "s_colon": 0.0,
+      "s_dot": 0.0,
+      "s_slash": 0.0,
+      "s_hash": 1.0
+    },
+    {
+      "relation": "HAS_IOC_TYPE",
+      "d_colon": 0.129,
+      "d_dot": 0.0,
+      "d_slash": 0.0,
+      "d_hash": 0.0,
+      "s_colon": 0.055,
+      "s_dot": 0.368,
+      "s_slash": 0.055,
+      "s_hash": 0.602
+    },
+    {
+      "relation": "HAS_TAG",
+      "d_colon": 0.006,
+      "d_dot": 0.009,
+      "d_slash": 0.001,
+      "d_hash": 0.0,
+      "s_colon": 0.17,
+      "s_dot": 0.331,
+      "s_slash": 0.129,
+      "s_hash": 0.594
+    },
+    {
+      "relation": "HAS_THREAT",
+      "d_colon": 0.0,
+      "d_dot": 0.0,
+      "d_slash": 0.0,
+      "d_hash": 0.0,
+      "s_colon": 0.454,
+      "s_dot": 0.862,
+      "s_slash": 0.454,
+      "s_hash": 0.138
+    },
+    {
+      "relation": "HOSTED_ON",
+      "d_colon": 0.0,
+      "d_dot": 1.0,
+      "d_slash": 0.0,
+      "d_hash": 0.0,
+      "s_colon": 1.0,
+      "s_dot": 1.0,
+      "s_slash": 1.0,
+      "s_hash": 0.0
+    },
+    {
+      "relation": "MENTIONS",
+      "d_colon": 0.0,
+      "d_dot": 0.024,
+      "d_slash": 0.001,
+      "d_hash": 0.0,
+      "s_colon": 1.0,
+      "s_dot": 0.0,
+      "s_slash": 0.0,
+      "s_hash": 0.0
+    },
+    {
+      "relation": "REPORTS",
+      "d_colon": 0.109,
+      "d_dot": 0.218,
+      "d_slash": 0.093,
+      "d_hash": 0.755,
+      "s_colon": 0.241,
+      "s_dot": 0.0,
+      "s_slash": 0.0,
+      "s_hash": 0.0
+    },
+    {
+      "relation": "no_edge",
+      "d_colon": 0.02,
+      "d_dot": 0.052,
+      "d_slash": 0.016,
+      "d_hash": 0.165,
+      "s_colon": 0.165,
+      "s_dot": 0.206,
+      "s_slash": 0.109,
+      "s_hash": 0.597
+    }
+  ],
+  "source_provenance_grouped": [
+    {
+      "source": "alienvault",
+      "src_nodes_distinct": 10930,
+      "dst_nodes_distinct": 13969,
+      "src_node": 367217,
+      "dst_node": 431306,
+      "rows_either": 442513,
+      "rows_either_pos": 215439,
+      "rows_both": 356010,
+      "flat_nodes": 14023
+    },
+    {
+      "source": "malwarebazaar",
+      "src_nodes_distinct": 31054,
+      "dst_nodes_distinct": 31498,
+      "src_node": 238794,
+      "dst_node": 282552,
+      "rows_either": 333334,
+      "rows_either_pos": 161087,
+      "rows_both": 188012,
+      "flat_nodes": 31683
+    },
+    {
+      "source": "threatfox",
+      "src_nodes_distinct": 6299,
+      "dst_nodes_distinct": 7152,
+      "src_node": 142210,
+      "dst_node": 208119,
+      "rows_either": 267028,
+      "rows_either_pos": 131564,
+      "rows_both": 83301,
+      "flat_nodes": 7270
+    },
+    {
+      "source": "urlhaus",
+      "src_nodes_distinct": 14989,
+      "dst_nodes_distinct": 14491,
+      "src_node": 199859,
+      "dst_node": 317855,
+      "rows_either": 379742,
+      "rows_either_pos": 186200,
+      "rows_both": 137972,
+      "flat_nodes": 15854
+    }
+  ],
+  "pca": [
+    {
+      "x": 1.39,
+      "y": -3.48,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.09,
+      "y": -4.5,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -2.41,
+      "y": 2.7,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.78,
+      "y": -3.64,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.82,
+      "y": -3.51,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.53,
+      "y": -1.94,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.51,
+      "y": -4.5,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -2.34,
+      "y": 2.69,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.52,
+      "y": -4.5,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 2.18,
+      "y": 0.1,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -1.35,
+      "y": 1.39,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.54,
+      "y": -1.86,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -0.1,
+      "y": -2.47,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -1.34,
+      "y": 1.72,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.82,
+      "y": -2.42,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.8,
+      "y": -3.59,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.71,
+      "y": -2.23,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.23,
+      "y": -2.53,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 2.07,
+      "y": -2.05,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -2.02,
+      "y": 2.31,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -2.37,
+      "y": 2.38,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.54,
+      "y": -1.83,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -1.93,
+      "y": 2.26,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -0.08,
+      "y": -2.23,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.89,
+      "y": -3.85,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.4,
+      "y": -4.5,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.07,
+      "y": -1.01,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -0.18,
+      "y": -1.63,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.8,
+      "y": -4.5,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -0.87,
+      "y": -1.33,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.56,
+      "y": -1.86,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -1.94,
+      "y": 2.28,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.65,
+      "y": -2.57,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.57,
+      "y": -1.76,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -0.16,
+      "y": -1.53,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.55,
+      "y": -1.81,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.51,
+      "y": -1.99,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -1.88,
+      "y": 2.25,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -1.82,
+      "y": 2.12,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 0.8,
+      "y": -4.5,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 2.02,
+      "y": -0.39,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.2,
+      "y": -2.61,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -0.24,
+      "y": -1.84,
+      "relation": "REPORTS"
+    },
+    {
+      "x": 1.18,
+      "y": -2.66,
+      "relation": "REPORTS"
+    },
+    {
+      "x": -0.58,
+      "y": -3.29,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.12,
+      "y": -1.9,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.95,
+      "y": -0.86,
+      "relation": "no_edge"
+    },
+    {
+      "x": 3.15,
+      "y": 0.62,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.34,
+      "y": 0.34,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.46,
+      "y": -0.03,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.42,
+      "y": -0.09,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.34,
+      "y": -0.57,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.73,
+      "y": -0.55,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.35,
+      "y": -2.04,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.95,
+      "y": -1.11,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.42,
+      "y": 0.11,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.37,
+      "y": 0.25,
+      "relation": "no_edge"
+    },
+    {
+      "x": -0.34,
+      "y": 0.15,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.67,
+      "y": 0.69,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.35,
+      "y": 0.3,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.36,
+      "y": 0.27,
+      "relation": "no_edge"
+    },
+    {
+      "x": -0.54,
+      "y": -2.65,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.55,
+      "y": -0.6,
+      "relation": "no_edge"
+    },
+    {
+      "x": 2.09,
+      "y": 1.2,
+      "relation": "no_edge"
+    },
+    {
+      "x": 3.08,
+      "y": 1.24,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.77,
+      "y": -1.76,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.39,
+      "y": -1.48,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.22,
+      "y": 1.36,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.79,
+      "y": -1.82,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.32,
+      "y": -1.24,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.54,
+      "y": -1.83,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.51,
+      "y": -0.34,
+      "relation": "no_edge"
+    },
+    {
+      "x": 3.21,
+      "y": 0.09,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.95,
+      "y": -0.55,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.16,
+      "y": 0.21,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.56,
+      "y": -1.2,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.75,
+      "y": -1.7,
+      "relation": "no_edge"
+    },
+    {
+      "x": -0.37,
+      "y": -3.37,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.27,
+      "y": -0.3,
+      "relation": "no_edge"
+    },
+    {
+      "x": 1.28,
+      "y": -3.09,
+      "relation": "no_edge"
+    },
+    {
+      "x": -0.52,
+      "y": -2.56,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.41,
+      "y": 0.12,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.54,
+      "y": -0.4,
+      "relation": "no_edge"
+    },
+    {
+      "x": -2.39,
+      "y": 0.19,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.51,
+      "y": -1.99,
+      "relation": "no_edge"
+    },
+    {
+      "x": 3.11,
+      "y": 0.63,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.21,
+      "y": 1.4,
+      "relation": "no_edge"
+    },
+    {
+      "x": 0.48,
+      "y": -4.21,
+      "relation": "no_edge"
+    },
+    {
+      "x": -1.33,
+      "y": 1.02,
+      "relation": "no_edge"
+    },
+    {
+      "x": -0.08,
+      "y": -1.31,
+      "relation": "no_edge"
+    },
+    {
+      "x": -0.58,
+      "y": -3.77,
+      "relation": "no_edge"
+    },
+    {
+      "x": 2.87,
+      "y": 0.36,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.49,
+      "y": 0.62,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 2.09,
+      "y": 0.2,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 1.97,
+      "y": 0.85,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.52,
+      "y": 0.04,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.51,
+      "y": 0.23,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.76,
+      "y": -1.09,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.51,
+      "y": 0.04,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -0.18,
+      "y": 0.02,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 0.37,
+      "y": -1.05,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.37,
+      "y": 0.23,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -0.11,
+      "y": 1.95,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 2.07,
+      "y": 0.15,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.35,
+      "y": 0.3,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.62,
+      "y": -0.93,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 1.89,
+      "y": -1.73,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.77,
+      "y": -0.3,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.48,
+      "y": 0.36,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 2.06,
+      "y": 1.05,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.83,
+      "y": 2.17,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.34,
+      "y": 0.33,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.71,
+      "y": -0.95,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.5,
+      "y": -0.22,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.77,
+      "y": -0.17,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.26,
+      "y": 0.82,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.53,
+      "y": 0.11,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.47,
+      "y": -0.08,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 0.47,
+      "y": -0.35,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.47,
+      "y": -0.07,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 2.08,
+      "y": 0.17,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 3.52,
+      "y": 1.17,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 2.65,
+      "y": 1.24,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.45,
+      "y": -0.01,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.9,
+      "y": 1.57,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.51,
+      "y": 3.02,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 0.58,
+      "y": -0.05,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.49,
+      "y": 0.18,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.71,
+      "y": -0.96,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.33,
+      "y": -0.09,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.75,
+      "y": -0.09,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.26,
+      "y": 2.33,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.27,
+      "y": 0.77,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.89,
+      "y": 0.85,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.89,
+      "y": 2.38,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.58,
+      "y": -0.85,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.78,
+      "y": 0.5,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.48,
+      "y": 0.26,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.17,
+      "y": 2.5,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": 0.48,
+      "y": -0.31,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -1.72,
+      "y": -1.01,
+      "relation": "HAS_TAG"
+    },
+    {
+      "x": -2.42,
+      "y": 0.05,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.05,
+      "y": -2.77,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.65,
+      "y": -1.58,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.34,
+      "y": 0.33,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.08,
+      "y": 0.17,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.41,
+      "y": -2.07,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.32,
+      "y": 0.37,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.39,
+      "y": 0.18,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.48,
+      "y": 0.46,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.49,
+      "y": 0.6,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.98,
+      "y": -2.23,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.53,
+      "y": -0.01,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.49,
+      "y": 0.32,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.52,
+      "y": -2.49,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.79,
+      "y": 0.67,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.51,
+      "y": 0.38,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.51,
+      "y": -2.57,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.39,
+      "y": -2.04,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.54,
+      "y": -2.61,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.5,
+      "y": 0.23,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.42,
+      "y": -2.1,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.36,
+      "y": 0.28,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.84,
+      "y": -0.49,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.37,
+      "y": -1.96,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.78,
+      "y": 0.79,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.23,
+      "y": -0.44,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.48,
+      "y": 0.31,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.42,
+      "y": 0.09,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.07,
+      "y": -1.73,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.48,
+      "y": 0.45,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": 0.51,
+      "y": -1.64,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.51,
+      "y": 0.21,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.87,
+      "y": -0.76,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.39,
+      "y": 0.17,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.49,
+      "y": 0.51,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.75,
+      "y": -1.44,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.35,
+      "y": 0.3,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.41,
+      "y": -0.16,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.41,
+      "y": 0.12,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.55,
+      "y": -2.69,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.52,
+      "y": 0.81,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.51,
+      "y": -2.44,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.53,
+      "y": -0.52,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.39,
+      "y": 0.2,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -0.54,
+      "y": -2.65,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -2.39,
+      "y": 0.19,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": -1.57,
+      "y": -2.92,
+      "relation": "CLASSIFIED_AS"
+    },
+    {
+      "x": 1.39,
+      "y": -1.26,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 1.66,
+      "y": 0.82,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -1.08,
+      "y": 1.08,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.42,
+      "y": -0.0,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.54,
+      "y": -0.59,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -1.09,
+      "y": 0.16,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 1.36,
+      "y": -1.36,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.04,
+      "y": -2.25,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.58,
+      "y": -1.41,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.55,
+      "y": -1.33,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.74,
+      "y": -1.31,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.49,
+      "y": -0.28,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.49,
+      "y": -0.29,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.26,
+      "y": -0.65,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.54,
+      "y": -0.61,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -1.1,
+      "y": 0.13,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.89,
+      "y": 0.85,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.46,
+      "y": -0.08,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.49,
+      "y": -0.27,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.5,
+      "y": -0.93,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.52,
+      "y": -0.65,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.61,
+      "y": -1.28,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.01,
+      "y": 1.55,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.72,
+      "y": -1.23,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.39,
+      "y": -0.87,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.52,
+      "y": -0.51,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.59,
+      "y": -1.35,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.49,
+      "y": -0.91,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.45,
+      "y": -0.07,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.64,
+      "y": -1.2,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.09,
+      "y": 1.99,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.57,
+      "y": -1.38,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -1.08,
+      "y": 1.1,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.43,
+      "y": -0.01,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": 0.6,
+      "y": -1.31,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.54,
+      "y": -0.58,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.56,
+      "y": -1.36,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.51,
+      "y": -0.32,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.76,
+      "y": -1.37,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.53,
+      "y": -0.54,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -2.53,
+      "y": -0.53,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.23,
+      "y": -0.57,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.83,
+      "y": -1.34,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.27,
+      "y": -0.7,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -1.09,
+      "y": 1.06,
+      "relation": "HAS_IOC_TYPE"
+    },
+    {
+      "x": -0.61,
+      "y": -3.84,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.62,
+      "y": -3.89,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.58,
+      "y": -3.77,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": 0.34,
+      "y": -4.26,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -1.02,
+      "y": -2.09,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.2,
+      "y": -1.29,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -1.04,
+      "y": -2.14,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.55,
+      "y": -2.86,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.2,
+      "y": -2.72,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.49,
+      "y": -2.42,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.58,
+      "y": -3.29,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": 0.44,
+      "y": -3.35,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.18,
+      "y": -1.63,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.55,
+      "y": -3.21,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": 0.37,
+      "y": -1.41,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.44,
+      "y": -2.28,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": 0.29,
+      "y": -4.41,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": 0.33,
+      "y": -4.31,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.87,
+      "y": -1.64,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -1.15,
+      "y": -1.94,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.89,
+      "y": -1.7,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.42,
+      "y": -2.2,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": -0.49,
+      "y": -2.41,
+      "relation": "HAS_FILE_TYPE"
+    },
+    {
+      "x": 2.73,
+      "y": 0.13,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.63,
+      "y": -1.3,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.6,
+      "y": -1.48,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 1.73,
+      "y": -0.2,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 2.71,
+      "y": 0.07,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.62,
+      "y": -1.43,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 1.38,
+      "y": -1.46,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 2.73,
+      "y": 0.1,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 2.75,
+      "y": 0.16,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.59,
+      "y": -1.49,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 2.72,
+      "y": 0.08,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": -0.13,
+      "y": -1.12,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.64,
+      "y": -1.04,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": -0.77,
+      "y": -1.46,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.6,
+      "y": -1.38,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 1.38,
+      "y": -1.48,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": -1.54,
+      "y": -1.32,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.66,
+      "y": -1.32,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 1.45,
+      "y": -0.94,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.63,
+      "y": -1.4,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.6,
+      "y": -1.46,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 1.36,
+      "y": -1.53,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 1.7,
+      "y": -0.28,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": -1.54,
+      "y": -1.3,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": -1.54,
+      "y": -1.33,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": -0.06,
+      "y": -0.7,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 2.83,
+      "y": -0.47,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.59,
+      "y": -1.51,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.61,
+      "y": -1.45,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 0.66,
+      "y": -1.22,
+      "relation": "HAS_THREAT"
+    },
+    {
+      "x": 3.18,
+      "y": 1.51,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.05,
+      "y": 0.34,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 2.5,
+      "y": 0.99,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.15,
+      "y": 0.61,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.15,
+      "y": 0.62,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.06,
+      "y": 1.16,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.13,
+      "y": 0.57,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.18,
+      "y": 0.01,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.13,
+      "y": 1.35,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.09,
+      "y": 1.25,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.02,
+      "y": 1.06,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.03,
+      "y": 1.08,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.16,
+      "y": 0.63,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.03,
+      "y": 1.1,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.03,
+      "y": 1.09,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.18,
+      "y": 0.7,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.04,
+      "y": 1.12,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.05,
+      "y": 1.14,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.07,
+      "y": 0.39,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.07,
+      "y": 0.38,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.22,
+      "y": 0.8,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.16,
+      "y": 1.45,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.2,
+      "y": 0.75,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 2.97,
+      "y": 0.92,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.02,
+      "y": 1.05,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.1,
+      "y": 1.29,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 2.99,
+      "y": 0.99,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.22,
+      "y": 0.82,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.08,
+      "y": 0.43,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.02,
+      "y": 1.07,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.04,
+      "y": 0.29,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.11,
+      "y": 0.49,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 2.96,
+      "y": 0.88,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 2.97,
+      "y": 0.93,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 2.96,
+      "y": 0.9,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.17,
+      "y": -0.01,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.12,
+      "y": 0.66,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.21,
+      "y": 0.79,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.11,
+      "y": 0.52,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.1,
+      "y": 0.48,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.15,
+      "y": 1.42,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 3.16,
+      "y": 0.64,
+      "relation": "DELIVERS"
+    },
+    {
+      "x": 4.23,
+      "y": 2.46,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.14,
+      "y": 2.74,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.43,
+      "y": 2.36,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.35,
+      "y": 2.8,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 3.57,
+      "y": 2.82,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.34,
+      "y": 2.75,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.4,
+      "y": 2.28,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 3.54,
+      "y": 2.81,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.41,
+      "y": 2.31,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.2,
+      "y": 2.38,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.28,
+      "y": 2.58,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.21,
+      "y": 2.41,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.35,
+      "y": 2.14,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 3.57,
+      "y": 2.8,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.18,
+      "y": 2.65,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.27,
+      "y": 2.56,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.14,
+      "y": 2.19,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.24,
+      "y": 2.48,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.15,
+      "y": 2.22,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.17,
+      "y": 2.28,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.25,
+      "y": 2.5,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.32,
+      "y": 2.72,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.37,
+      "y": 2.19,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.25,
+      "y": 2.52,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.2,
+      "y": 2.37,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.17,
+      "y": 2.29,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.3,
+      "y": 2.65,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.2,
+      "y": 2.48,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.26,
+      "y": 2.53,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.41,
+      "y": 2.3,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.1,
+      "y": 2.09,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 3.48,
+      "y": 2.65,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.29,
+      "y": 1.75,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.15,
+      "y": 2.68,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.31,
+      "y": 2.67,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.13,
+      "y": 2.73,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.45,
+      "y": 2.41,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.38,
+      "y": 2.23,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.22,
+      "y": 2.42,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.19,
+      "y": 2.56,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": 4.11,
+      "y": 2.12,
+      "relation": "HOSTED_ON"
+    },
+    {
+      "x": -1.69,
+      "y": 1.23,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.65,
+      "y": 1.15,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.43,
+      "y": 3.82,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.43,
+      "y": 3.41,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.06,
+      "y": 2.2,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.6,
+      "y": 2.74,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.15,
+      "y": 2.02,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -0.88,
+      "y": 0.23,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.83,
+      "y": 3.15,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.49,
+      "y": 3.88,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.21,
+      "y": 2.11,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.89,
+      "y": 2.98,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.77,
+      "y": 1.46,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.89,
+      "y": 4.31,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -4.3,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -4.79,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.76,
+      "y": 1.76,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.24,
+      "y": 0.93,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -4.21,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.21,
+      "y": 2.55,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -0.94,
+      "y": 0.78,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.84,
+      "y": 4.06,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.43,
+      "y": 1.16,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -0.74,
+      "y": 0.68,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -0.89,
+      "y": 0.23,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.01,
+      "y": 1.33,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -0.94,
+      "y": 0.49,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.81,
+      "y": 3.45,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.53,
+      "y": 2.38,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.79,
+      "y": 2.12,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.01,
+      "y": -0.51,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.77,
+      "y": 4.3,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -4.99,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.51,
+      "y": 1.77,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.46,
+      "y": 1.02,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.1,
+      "y": 1.57,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.29,
+      "y": 2.42,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -6.59,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.37,
+      "y": 0.71,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.06,
+      "y": 1.99,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -5.47,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.53,
+      "y": 1.71,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.13,
+      "y": 2.19,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.86,
+      "y": 1.79,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.52,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.65,
+      "y": 1.39,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -2.06,
+      "y": 2.22,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.63,
+      "y": 1.44,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -3.88,
+      "y": 4.5,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.86,
+      "y": 1.57,
+      "relation": "MENTIONS"
+    },
+    {
+      "x": -1.62,
+      "y": 1.43,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.61,
+      "y": 1.46,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.56,
+      "y": 1.63,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.53,
+      "y": 1.7,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.52,
+      "y": 1.73,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.47,
+      "y": 1.88,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.55,
+      "y": 1.64,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.51,
+      "y": 1.76,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.47,
+      "y": 1.86,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.53,
+      "y": 1.71,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.62,
+      "y": 1.45,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.59,
+      "y": 1.54,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.55,
+      "y": 1.65,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.53,
+      "y": 1.69,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.58,
+      "y": 1.57,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.54,
+      "y": 1.67,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.5,
+      "y": 1.8,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.56,
+      "y": 1.61,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.6,
+      "y": 1.49,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.49,
+      "y": 1.81,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.52,
+      "y": 1.74,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.48,
+      "y": 1.85,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.52,
+      "y": 1.72,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.58,
+      "y": 1.58,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.5,
+      "y": 1.78,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.49,
+      "y": 1.82,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.62,
+      "y": 1.46,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.51,
+      "y": 1.75,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.53,
+      "y": 1.72,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.59,
+      "y": 1.52,
+      "relation": "ATTRIBUTED_TO"
+    },
+    {
+      "x": -1.59,
+      "y": 1.51,
+      "relation": "ATTRIBUTED_TO"
+    }
+  ],
+  "pca_variance": [
+    21.1,
+    17.4
+  ],
+  "graph": {
+    "is_sample": false,
+    "source": "gnn_graph_n57433.pt",
+    "counts": {
+      "nodes": 57433,
+      "edges": 358529,
+      "negative_samples": 358529,
+      "total_samples": 717058,
+      "node_features": 23,
+      "node_features_runtime": 25,
+      "runtime_degree_features": 2,
+      "feature_breakdown": [
+        {
+          "name": "type one-hot",
+          "dims": 14
+        },
+        {
+          "name": "source flags",
+          "dims": 4
+        },
+        {
+          "name": "value-pattern",
+          "dims": 5
+        }
+      ],
+      "max_degree": 14157,
+      "avg_degree": 12.4851,
+      "isolated_nodes": 0
+    },
+    "node_types": [
+      {
+        "name": "filehash",
+        "count": 40347
+      },
+      {
+        "name": "url",
+        "count": 6251
+      },
+      {
+        "name": "tag",
+        "count": 2756
+      },
+      {
+        "name": "domain",
+        "count": 2720
+      },
+      {
+        "name": "ipv4",
+        "count": 2223
+      },
+      {
+        "name": "malware",
+        "count": 1256
+      },
+      {
+        "name": "reporter",
+        "count": 1090
+      },
+      {
+        "name": "cve",
+        "count": 405
+      },
+      {
+        "name": "hostname",
+        "count": 237
+      },
+      {
+        "name": "file_type",
+        "count": 61
+      },
+      {
+        "name": "email",
+        "count": 38
+      },
+      {
+        "name": "threat_actor",
+        "count": 27
+      },
+      {
+        "name": "ioc_type",
+        "count": 18
+      },
+      {
+        "name": "threat_type",
+        "count": 4
+      }
+    ],
+    "edge_relations": [
+      {
+        "name": "HAS_TAG",
+        "count": 145237
+      },
+      {
+        "name": "CLASSIFIED_AS",
+        "count": 77846
+      },
+      {
+        "name": "REPORTS",
+        "count": 56209
+      },
+      {
+        "name": "HAS_FILE_TYPE",
+        "count": 32636
+      },
+      {
+        "name": "HAS_IOC_TYPE",
+        "count": 16141
+      },
+      {
+        "name": "DELIVERS",
+        "count": 15045
+      },
+      {
+        "name": "HAS_THREAT",
+        "count": 10891
+      },
+      {
+        "name": "HOSTED_ON",
+        "count": 2853
+      },
+      {
+        "name": "MENTIONS",
+        "count": 1556
+      },
+      {
+        "name": "ATTRIBUTED_TO",
+        "count": 115
+      }
+    ],
+    "node_source_dist": [
+      {
+        "name": "malwarebazaar",
+        "count": 31683
+      },
+      {
+        "name": "urlhaus",
+        "count": 15854
+      },
+      {
+        "name": "alienvault",
+        "count": 14023
+      },
+      {
+        "name": "threatfox",
+        "count": 7270
+      }
+    ],
+    "multi_source_nodes": 10441,
+    "multi_source_pct": 18.2,
+    "cti_sources": 4,
+    "edge_source_dist_by_node_prov": [
+      {
+        "name": "alienvault",
+        "count": 215439
+      },
+      {
+        "name": "urlhaus",
+        "count": 186200
+      },
+      {
+        "name": "malwarebazaar",
+        "count": 161087
+      },
+      {
+        "name": "threatfox",
+        "count": 131564
+      }
+    ],
+    "edge_source_dist": [
+      {
+        "name": "alienvault",
+        "count": 179686
+      },
+      {
+        "name": "malwarebazaar",
+        "count": 91869
+      },
+      {
+        "name": "urlhaus",
+        "count": 44412
+      },
+      {
+        "name": "threatfox",
+        "count": 42562
+      }
+    ],
+    "edge_rel_by_source": [
+      {
+        "relation": "ATTRIBUTED_TO",
+        "alienvault": 115
+      },
+      {
+        "relation": "CLASSIFIED_AS",
+        "malwarebazaar": 30134,
+        "urlhaus": 1226,
+        "alienvault": 45308,
+        "threatfox": 1178
+      },
+      {
+        "relation": "DELIVERS",
+        "urlhaus": 15045
+      },
+      {
+        "relation": "HAS_FILE_TYPE",
+        "malwarebazaar": 30862,
+        "urlhaus": 1774
+      },
+      {
+        "relation": "HAS_IOC_TYPE",
+        "alienvault": 9983,
+        "threatfox": 6158
+      },
+      {
+        "relation": "HAS_TAG",
+        "malwarebazaar": 48,
+        "urlhaus": 14737,
+        "alienvault": 109153,
+        "threatfox": 21299
+      },
+      {
+        "relation": "HAS_THREAT",
+        "urlhaus": 4396,
+        "threatfox": 6495
+      },
+      {
+        "relation": "HOSTED_ON",
+        "urlhaus": 2853
+      },
+      {
+        "relation": "MENTIONS",
+        "alienvault": 1556
+      },
+      {
+        "relation": "REPORTS",
+        "malwarebazaar": 30825,
+        "urlhaus": 4381,
+        "alienvault": 13571,
+        "threatfox": 7432
+      }
+    ],
+    "degree_dist": [
+      {
+        "degree": 3,
+        "count": 29462
+      },
+      {
+        "degree": 5,
+        "count": 3461
+      },
+      {
+        "degree": 4,
+        "count": 3084
+      },
+      {
+        "degree": 15,
+        "count": 2546
+      },
+      {
+        "degree": 6,
+        "count": 1896
+      },
+      {
+        "degree": 7,
+        "count": 1772
+      },
+      {
+        "degree": 16,
+        "count": 1518
+      },
+      {
+        "degree": 17,
+        "count": 1395
+      },
+      {
+        "degree": 9,
+        "count": 1388
+      },
+      {
+        "degree": 8,
+        "count": 1101
+      },
+      {
+        "degree": 11,
+        "count": 870
+      },
+      {
+        "degree": 18,
+        "count": 811
+      },
+      {
+        "degree": 10,
+        "count": 738
+      },
+      {
+        "degree": 19,
+        "count": 641
+      },
+      {
+        "degree": 12,
+        "count": 637
+      },
+      {
+        "degree": 24,
+        "count": 595
+      },
+      {
+        "degree": 13,
+        "count": 540
+      },
+      {
+        "degree": 20,
+        "count": 458
+      },
+      {
+        "degree": 14,
+        "count": 451
+      },
+      {
+        "degree": 21,
+        "count": 364
+      },
+      {
+        "degree": 22,
+        "count": 360
+      },
+      {
+        "degree": 23,
+        "count": 232
+      },
+      {
+        "degree": 28,
+        "count": 208
+      },
+      {
+        "degree": 25,
+        "count": 151
+      },
+      {
+        "degree": 46,
+        "count": 143
+      },
+      {
+        "degree": 26,
+        "count": 138
+      },
+      {
+        "degree": 27,
+        "count": 121
+      },
+      {
+        "degree": 62,
+        "count": 110
+      },
+      {
+        "degree": 29,
+        "count": 99
+      },
+      {
+        "degree": 32,
+        "count": 85
+      }
+    ],
+    "top_edge_paths": [
+      {
+        "src": "filehash",
+        "rel": "HAS_TAG",
+        "dst": "tag",
+        "count": 86258
+      },
+      {
+        "src": "filehash",
+        "rel": "CLASSIFIED_AS",
+        "dst": "malware",
+        "count": 77846
+      },
+      {
+        "src": "reporter",
+        "rel": "REPORTS",
+        "dst": "filehash",
+        "count": 42419
+      },
+      {
+        "src": "filehash",
+        "rel": "HAS_FILE_TYPE",
+        "dst": "file_type",
+        "count": 32636
+      },
+      {
+        "src": "url",
+        "rel": "HAS_TAG",
+        "dst": "tag",
+        "count": 18724
+      },
+      {
+        "src": "url",
+        "rel": "DELIVERS",
+        "dst": "filehash",
+        "count": 15045
+      },
+      {
+        "src": "ipv4",
+        "rel": "HAS_TAG",
+        "dst": "tag",
+        "count": 13957
+      },
+      {
+        "src": "domain",
+        "rel": "HAS_TAG",
+        "dst": "tag",
+        "count": 12506
+      },
+      {
+        "src": "filehash",
+        "rel": "HAS_IOC_TYPE",
+        "dst": "ioc_type",
+        "count": 9714
+      },
+      {
+        "src": "reporter",
+        "rel": "HAS_TAG",
+        "dst": "tag",
+        "count": 5958
+      },
+      {
+        "src": "reporter",
+        "rel": "REPORTS",
+        "dst": "url",
+        "count": 5247
+      },
+      {
+        "src": "url",
+        "rel": "HAS_THREAT",
+        "dst": "threat_type",
+        "count": 4947
+      },
+      {
+        "src": "cve",
+        "rel": "HAS_TAG",
+        "dst": "tag",
+        "count": 4877
+      },
+      {
+        "src": "reporter",
+        "rel": "REPORTS",
+        "dst": "domain",
+        "count": 3420
+      },
+      {
+        "src": "reporter",
+        "rel": "REPORTS",
+        "dst": "ipv4",
+        "count": 3201
+      },
+      {
+        "src": "hostname",
+        "rel": "HAS_TAG",
+        "dst": "tag",
+        "count": 2667
+      },
+      {
+        "src": "domain",
+        "rel": "HAS_IOC_TYPE",
+        "dst": "ioc_type",
+        "count": 2645
+      },
+      {
+        "src": "domain",
+        "rel": "HAS_THREAT",
+        "dst": "threat_type",
+        "count": 2344
+      },
+      {
+        "src": "ipv4",
+        "rel": "HAS_IOC_TYPE",
+        "dst": "ioc_type",
+        "count": 2156
+      },
+      {
+        "src": "ipv4",
+        "rel": "HAS_THREAT",
+        "dst": "threat_type",
+        "count": 2095
+      }
+    ],
+    "splits": {
+      "train": {
+        "pos": 250969,
+        "neg": 241714,
+        "total": 492683
+      },
+      "val": {
+        "pos": 53780,
+        "neg": 51786,
+        "total": 105566
+      },
+      "test": {
+        "pos": 53780,
+        "neg": 51805,
+        "total": 105585
+      },
+      "num_type_pairs": 33,
+      "num_relations": 11,
+      "node_types_on_kept_edges": [
+        "cve",
+        "domain",
+        "email",
+        "file_type",
+        "filehash",
+        "hostname",
+        "ioc_type",
+        "ipv4",
+        "malware",
+        "reporter",
+        "tag",
+        "threat_actor",
+        "threat_type",
+        "url"
+      ],
+      "num_edge_features": 7,
+      "edge_feature_names": [
+        "jaccard_index",
+        "adamic_adar",
+        "shared_sources",
+        "log_degree_product",
+        "common_neighbours",
+        "type_pair_density",
+        "value_substring"
+      ]
+    }
+  },
+  "data_pipeline": {
+    "unified_dir": "/Users/danimo/Documents/GitHub/MS404-1_Thesis/backend/data/unified",
+    "graph_files": [
+      {
+        "name": "edge_sources.csv",
+        "rows": 358565,
+        "total_rows": 7645422,
+        "columns": [
+          "src_id",
+          "relation",
+          "dst_id",
+          "source"
+        ],
+        "exists": true,
+        "size_bytes": 938268711,
+        "subsample_filtered": true
+      },
+      {
+        "name": "edges.csv",
+        "rows": 358565,
+        "total_rows": 7645422,
+        "columns": [
+          "src_id",
+          "relation",
+          "dst_id",
+          "first_seen",
+          "last_seen",
+          "context",
+          "source"
+        ],
+        "exists": true,
+        "size_bytes": 1271904648,
+        "subsample_filtered": true
+      },
+      {
+        "name": "node_kv.csv",
+        "rows": 182604,
+        "total_rows": 6611344,
+        "columns": [
+          "node_id",
+          "key",
+          "value",
+          "source"
+        ],
+        "exists": true,
+        "size_bytes": 665901333,
+        "subsample_filtered": true
+      },
+      {
+        "name": "node_sources.csv",
+        "rows": 68830,
+        "total_rows": 2791721,
+        "columns": [
+          "node_id",
+          "source"
+        ],
+        "exists": true,
+        "size_bytes": 174834265,
+        "subsample_filtered": true
+      },
+      {
+        "name": "nodes.csv",
+        "rows": 57433,
+        "total_rows": 2606518,
+        "columns": [
+          "node_id",
+          "node_type",
+          "value"
+        ],
+        "exists": true,
+        "size_bytes": 287196573,
+        "subsample_filtered": true
+      }
+    ],
+    "flat_file": {
+      "name": "multiclass_link_prediction.csv",
+      "rows": 703834,
+      "columns": [
+        "src_id",
+        "src_type",
+        "src_value",
+        "dst_id",
+        "dst_type",
+        "dst_value",
+        "adamic_adar",
+        "common_neighbours",
+        "dst_degree",
+        "dst_from_alienvault",
+        "dst_from_malwarebazaar",
+        "dst_from_threatfox",
+        "dst_from_urlhaus",
+        "dst_has_colon",
+        "dst_has_dot",
+        "dst_has_slash",
+        "dst_is_hash",
+        "jaccard_index",
+        "log_degree_product",
+        "shared_sources",
+        "src_degree",
+        "src_from_alienvault",
+        "src_from_malwarebazaar",
+        "src_from_threatfox",
+        "src_from_urlhaus",
+        "src_has_colon",
+        "src_has_dot",
+        "src_has_slash",
+        "src_is_hash",
+        "type_pair_density",
+        "value_substring",
+        "type_pair",
+        "relation_type",
+        "split"
+      ]
+    },
+    "gnn_pt_file": {
+      "name": "gnn_graph_n57433.pt",
+      "size_bytes": 27265719,
+      "tensors": [
+        {
+          "name": "x",
+          "kind": "tensor",
+          "shape": [
+            57433,
+            23
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "name": "edge_index",
+          "kind": "tensor",
+          "shape": [
+            2,
+            358529
+          ],
+          "dtype": "torch.int64"
+        },
+        {
+          "name": "edge_type",
+          "kind": "tensor",
+          "shape": [
+            358529
+          ],
+          "dtype": "torch.int64"
+        },
+        {
+          "name": "num_nodes",
+          "kind": "scalar",
+          "value": 57433
+        },
+        {
+          "name": "num_relations",
+          "kind": "scalar",
+          "value": 10
+        },
+        {
+          "name": "relations",
+          "kind": "list",
+          "length": 10
+        },
+        {
+          "name": "rel_to_idx",
+          "kind": "dict",
+          "length": 10
+        },
+        {
+          "name": "idx_to_rel",
+          "kind": "dict",
+          "length": 10
+        },
+        {
+          "name": "node_types",
+          "kind": "list",
+          "length": 14
+        },
+        {
+          "name": "type_to_idx",
+          "kind": "dict",
+          "length": 14
+        },
+        {
+          "name": "idx_to_node_type",
+          "kind": "dict",
+          "length": 14
+        },
+        {
+          "name": "node_to_idx",
+          "kind": "dict",
+          "length": 57433
+        },
+        {
+          "name": "idx_to_node",
+          "kind": "dict",
+          "length": 57433
+        },
+        {
+          "name": "node_type_indices",
+          "kind": "tensor",
+          "shape": [
+            57433
+          ],
+          "dtype": "torch.int64"
+        },
+        {
+          "name": "node_sources",
+          "kind": "dict",
+          "length": 57433
+        },
+        {
+          "name": "edge_source_labels",
+          "kind": "list",
+          "length": 358529
+        },
+        {
+          "name": "value_lookup",
+          "kind": "dict",
+          "length": 54218
+        },
+        {
+          "name": "label_mappings",
+          "kind": "dict",
+          "length": 7
+        }
+      ],
+      "num_nodes": 57433,
+      "num_edges": 358529,
+      "full_num_nodes": 2606518,
+      "is_subsample": true,
+      "subsample_pct": 2.2,
+      "full_num_edges": 7645422
+    }
+  },
+  "model_metrics": [
+    {
+      "name": "Logistic Regression",
+      "key": "baseline_logistic_regression",
+      "accuracy": 66.6,
+      "macro_f1": 72.0,
+      "weighted_f1": 66.4,
+      "cohen_kappa": 50.2,
+      "mcc": 50.8,
+      "precision": 68.3,
+      "recall": 66.6,
+      "auc": 96.2,
+      "tp_accuracy": 67.6,
+      "joint_acc": 64.4,
+      "val_joint_acc": 64.1,
+      "run": "baseline_logistic_regression_20260508",
+      "result_file": "results_20260508_121959.json"
+    },
+    {
+      "name": "Random Forest",
+      "key": "baseline_random_forest",
+      "accuracy": 71.4,
+      "macro_f1": 73.5,
+      "weighted_f1": 71.0,
+      "cohen_kappa": 56.8,
+      "mcc": 57.6,
+      "precision": 72.8,
+      "recall": 71.4,
+      "auc": 97.3,
+      "tp_accuracy": 71.4,
+      "joint_acc": 71.0,
+      "val_joint_acc": 71.0,
+      "run": "baseline_random_forest_20260508",
+      "result_file": "results_20260508_121959.json"
+    },
+    {
+      "name": "XGBoost",
+      "key": "baseline_xgboost",
+      "accuracy": 72.0,
+      "macro_f1": 73.5,
+      "weighted_f1": 71.8,
+      "cohen_kappa": 58.0,
+      "mcc": 58.6,
+      "precision": 73.0,
+      "recall": 72.0,
+      "auc": 97.4,
+      "tp_accuracy": 72.5,
+      "joint_acc": 70.9,
+      "val_joint_acc": 71.0,
+      "run": "baseline_xgboost_20260508",
+      "result_file": "results_20260508_121959.json"
+    },
+    {
+      "name": "CNN",
+      "key": "dl_cnn",
+      "accuracy": 69.4,
+      "macro_f1": 72.4,
+      "weighted_f1": 69.3,
+      "cohen_kappa": 55.8,
+      "mcc": 55.8,
+      "precision": 69.7,
+      "recall": 69.4,
+      "auc": 96.1,
+      "tp_accuracy": 69.4,
+      "joint_acc": 68.8,
+      "val_joint_acc": 68.9,
+      "run": "dl_cnn_20260508",
+      "result_file": "results_20260508_163313.json"
+    },
+    {
+      "name": "LSTM",
+      "key": "dl_lstm",
+      "accuracy": 72.3,
+      "macro_f1": 75.2,
+      "weighted_f1": 72.2,
+      "cohen_kappa": 59.3,
+      "mcc": 59.5,
+      "precision": 72.9,
+      "recall": 72.3,
+      "auc": 96.6,
+      "tp_accuracy": 72.3,
+      "joint_acc": 71.8,
+      "val_joint_acc": 71.7,
+      "run": "dl_lstm_20260508",
+      "result_file": "results_20260508_163313.json"
+    },
+    {
+      "name": "MLP",
+      "key": "dl_mlp",
+      "accuracy": 72.2,
+      "macro_f1": 75.7,
+      "weighted_f1": 72.0,
+      "cohen_kappa": 59.0,
+      "mcc": 59.2,
+      "precision": 72.7,
+      "recall": 72.2,
+      "auc": 96.7,
+      "tp_accuracy": 72.1,
+      "joint_acc": 71.6,
+      "val_joint_acc": 71.7,
+      "run": "dl_mlp_20260508",
+      "result_file": "results_20260508_163313.json"
+    },
+    {
+      "name": "Fed GAT (FedProx)",
+      "key": "federated_gat_FedProx",
+      "accuracy": 71.5,
+      "macro_f1": 70.0,
+      "weighted_f1": 70.4,
+      "cohen_kappa": 58.4,
+      "mcc": 58.6,
+      "precision": 71.9,
+      "recall": 71.5,
+      "auc": 92.2,
+      "tp_accuracy": 98.9,
+      "joint_acc": 71.0,
+      "val_joint_acc": null,
+      "run": "federated_gat_20260509",
+      "result_file": "results_20260509_215818.json"
+    },
+    {
+      "name": "Fed GAT (FedAvg)",
+      "key": "federated_gat_FedAvg",
+      "accuracy": 95.7,
+      "macro_f1": 94.9,
+      "weighted_f1": 95.6,
+      "cohen_kappa": 93.6,
+      "mcc": 93.7,
+      "precision": 95.7,
+      "recall": 95.7,
+      "auc": 99.7,
+      "tp_accuracy": 99.9,
+      "joint_acc": 95.6,
+      "val_joint_acc": null,
+      "run": "federated_gat_20260503",
+      "result_file": "results_20260503_170453.json"
+    },
+    {
+      "name": "Fed GraphSAGE (FedProx)",
+      "key": "federated_graphsage_FedProx",
+      "accuracy": 69.9,
+      "macro_f1": 72.8,
+      "weighted_f1": 68.9,
+      "cohen_kappa": 57.3,
+      "mcc": 57.6,
+      "precision": 70.6,
+      "recall": 69.9,
+      "auc": 95.6,
+      "tp_accuracy": 100.0,
+      "joint_acc": 69.9,
+      "val_joint_acc": null,
+      "run": "federated_graphsage_20260509",
+      "result_file": "results_20260509_221829.json"
+    },
+    {
+      "name": "Fed GraphSAGE (FedAvg)",
+      "key": "federated_graphsage_FedAvg",
+      "accuracy": 97.1,
+      "macro_f1": 91.1,
+      "weighted_f1": 97.1,
+      "cohen_kappa": 95.8,
+      "mcc": 95.8,
+      "precision": 97.2,
+      "recall": 97.1,
+      "auc": 99.9,
+      "tp_accuracy": 99.5,
+      "joint_acc": 96.7,
+      "val_joint_acc": null,
+      "run": "federated_graphsage_20260505",
+      "result_file": "results_20260505_221957.json"
+    },
+    {
+      "name": "Fed R-GCN (FedProx)",
+      "key": "federated_rgcn_FedProx",
+      "accuracy": 97.3,
+      "macro_f1": 95.8,
+      "weighted_f1": 97.3,
+      "cohen_kappa": 96.1,
+      "mcc": 96.1,
+      "precision": 97.3,
+      "recall": 97.3,
+      "auc": 99.8,
+      "tp_accuracy": 100.0,
+      "joint_acc": 97.3,
+      "val_joint_acc": null,
+      "run": "federated_rgcn_20260506",
+      "result_file": "results_20260506_104023.json"
+    },
+    {
+      "name": "Fed R-GCN (FedAvg)",
+      "key": "federated_rgcn_FedAvg",
+      "accuracy": 66.1,
+      "macro_f1": 69.3,
+      "weighted_f1": 64.4,
+      "cohen_kappa": 52.7,
+      "mcc": 53.1,
+      "precision": 66.1,
+      "recall": 66.1,
+      "auc": 95.9,
+      "tp_accuracy": 100.0,
+      "joint_acc": 66.1,
+      "val_joint_acc": null,
+      "run": "federated_rgcn_20260509",
+      "result_file": "results_20260509_190558.json"
+    },
+    {
+      "name": "GAT",
+      "key": "gnn_gat",
+      "accuracy": 70.6,
+      "macro_f1": 69.9,
+      "weighted_f1": 68.3,
+      "cohen_kappa": 55.9,
+      "mcc": 56.4,
+      "precision": 69.3,
+      "recall": 70.6,
+      "auc": 94.4,
+      "tp_accuracy": 99.9,
+      "joint_acc": 70.6,
+      "val_joint_acc": 70.4,
+      "run": "gnn_gat_20260509",
+      "result_file": "results_20260509_204009.json"
+    },
+    {
+      "name": "GraphSAGE",
+      "key": "gnn_graphsage",
+      "accuracy": 63.4,
+      "macro_f1": 66.3,
+      "weighted_f1": 60.4,
+      "cohen_kappa": 50.7,
+      "mcc": 52.0,
+      "precision": 62.7,
+      "recall": 63.4,
+      "auc": 95.2,
+      "tp_accuracy": 99.9,
+      "joint_acc": 63.4,
+      "val_joint_acc": 63.5,
+      "run": "gnn_graphsage_20260509",
+      "result_file": "results_20260509_180558.json"
+    },
+    {
+      "name": "R-GCN",
+      "key": "gnn_rgcn",
+      "accuracy": 69.7,
+      "macro_f1": 67.5,
+      "weighted_f1": 67.2,
+      "cohen_kappa": 57.0,
+      "mcc": 57.4,
+      "precision": 68.1,
+      "recall": 69.7,
+      "auc": 96.3,
+      "tp_accuracy": 99.9,
+      "joint_acc": 69.7,
+      "val_joint_acc": 69.7,
+      "run": "gnn_rgcn_20260509",
+      "result_file": "results_20260509_171628.json"
+    }
+  ],
+  "compute_seconds": 55.95
+}

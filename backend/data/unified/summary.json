@@ -1,0 +1,27 @@
+{
+  "last_updated": "20260315_204308",
+  "sources": [
+    "alienvault",
+    "urlhaus",
+    "threatfox",
+    "malwarebazaar"
+  ],
+  "databases_processed": [
+    "malwareBazaar.sqlite",
+    "threatFox.sqlite",
+    "urlHaus.sqlite",
+    "alienVault.sqlite"
+  ],
+  "databases_skipped": [],
+  "total_input_nodes": 2438486,
+  "canonical_nodes": 2606518,
+  "new_nodes": 390,
+  "total_input_edges": 6627212,
+  "canonical_edges": 1921,
+  "new_edges": 1921,
+  "kv_entries": 2385,
+  "unique_kv_pairs": 2385,
+  "dumps_processed": 4,
+  "api_processed": 0,
+  "database": "/cluster/home/daniel/thesis/backend/data/unified/unified.sqlite"
+}

@@ -1,0 +1,42 @@
+{
+  "model": "graphsage",
+  "num_predictions": 5,
+  "threshold": 0.8,
+  "predictions": [
+    {
+      "src_id": "filehash:4e5485992f13c749625e4703116336dbc2d4b1fb3500d7a8ab0908432532c12e",
+      "dst_id": "url:8060d4734ec9cdb95fa8429ec5db3ab5cdc22257",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8684591054916382
+    },
+    {
+      "src_id": "filehash:83316eb2585b2202d4970e70db42ad13cdb97845",
+      "dst_id": "url:e5745e5ae2a62f277efd3b5d4d3a507a52e9738c",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8637809753417969
+    },
+    {
+      "src_id": "filehash:87d50c68099260e7113894399e76ac467f50775ead12ee88d4b7ab850fcda7bb",
+      "dst_id": "url:f8445ed92d69fc61bb9e62d562559cfe48fd5f94",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8612319231033325
+    },
+    {
+      "src_id": "filehash:855c4ffc208f5db19bf518c0833094b58c9ebc3f88b7cf79d6dc1b6acf8712ca",
+      "dst_id": "url:f5495d9bde018528aff5a3834628f43e8a1bb0d9",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8580057621002197
+    },
+    {
+      "src_id": "filehash:2031b1720f0e9762d2c911c382b6615112b20b9be757a6138d282b11581ab9ae",
+      "dst_id": "url:11d4a1d32321cee3a59ac1551240eabe9de4d646",
+      "type_pair": "filehash\u2192threat_type",
+      "relation": "HAS_THREAT",
+      "confidence": 0.8121350407600403
+    }
+  ]
+}

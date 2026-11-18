@@ -1,0 +1,72 @@
+{
+  "method_note": "ANOVA eta-squared is used here as the feature-ranking effect size. It tests whether feature means differ across target classes. It does not measure performance drops; performance impact should be evaluated separately with model ablation.",
+  "n_samples": 500168,
+  "n_features_total": 25,
+  "n_features_kept": 25,
+  "n_features_zero_var": 0,
+  "zero_var_features": [],
+  "targets": {
+    "type_pair": {
+      "n_classes": 33,
+      "n_significant_bonferroni_005": 25,
+      "top5_by_eta_squared": [
+        {
+          "feature": "value_substring",
+          "eta_squared": 0.7736274317973039,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "type_pair_density",
+          "eta_squared": 0.5645902252413542,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "src_has_slash",
+          "eta_squared": 0.5141116257783424,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "src_has_dot",
+          "eta_squared": 0.5067128386346476,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "src_is_hash",
+          "eta_squared": 0.5026521041980345,
+          "p_bonferroni": 0.0
+        }
+      ]
+    },
+    "relation_type": {
+      "n_classes": 11,
+      "n_significant_bonferroni_005": 25,
+      "top5_by_eta_squared": [
+        {
+          "feature": "value_substring",
+          "eta_squared": 0.658707052988288,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "type_pair_density",
+          "eta_squared": 0.4809827473061517,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_is_hash",
+          "eta_squared": 0.39236818183166355,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "dst_degree",
+          "eta_squared": 0.3555504568093638,
+          "p_bonferroni": 0.0
+        },
+        {
+          "feature": "src_is_hash",
+          "eta_squared": 0.2713422538708802,
+          "p_bonferroni": 0.0
+        }
+      ]
+    }
+  }
+}
