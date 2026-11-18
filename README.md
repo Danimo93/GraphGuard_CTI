@@ -6,7 +6,17 @@ Neo4j is optional. The dashboard can run entirely from local files (website mode
 
 ## Dataset
 
-The data files are stored compressed with xz. Files over GitHub's 100 MB limit
+The repository contains the CTI knowledge graph built for the thesis from four public threat-intelligence feeds: MalwareBazaar, ThreatFox and URLhaus ([abuse.ch](https://abuse.ch)) and [AlienVault OTX](https://otx.alienvault.com), collected in January 2026.
+
+| Path | Contents | Unpacked | Used by |
+|---|---|---|---|
+| `backend/data/processed/<source>/` | One graph per feed: `<source>.sqlite` plus CSV exports (`*_nodes.csv`, `*_edges.csv`, `*_node_kv.csv`, `*_csvflat.csv`) | 3.8 GB | Unification step (reads the `.sqlite`); threat-map scripts (read `*_nodes.csv`) |
+| `backend/data/unified/` | Merged graph, 2,606,518 nodes and 7,645,422 edges: `nodes.csv`, `edges.csv`, `node_kv.csv`, `node_sources.csv`, `edge_sources.csv` and `unified.sqlite` | 11 GB | GNN and flat dataset creation, Neo4j loader (read the CSVs); `unified.sqlite` is only used for incremental unification |
+| `backend/data/ml/multiclass_link_prediction.csv` | Flat link-prediction dataset built from the GNN splits: 703,834 samples, 25 features | 187 MB | Baseline (LR, RF, XGBoost) and deep-learning (MLP, CNN, LSTM) training, EDA |
+
+Already uncompressed, no unpacking needed: the GNN training graph `data/ml/gnn_graph_n57433.pt` (57,433 nodes, 358,529 edges) and `data/ml/gnn_splits.pt`, the dashboard graph `data/site/site_graph.sqlite`, all experiment runs and model checkpoints in `data/experiments/`, and the threat-map data in `data/geolocation/`.
+
+The files in the table are stored compressed with xz. Files over GitHub's 100 MB limit
 are split into parts (`.part-aa`, `.part-ab`, ...). You need `xz`
 (macOS: `brew install xz`; Linux: preinstalled) and about 15 GB of free disk space.
 
@@ -125,7 +135,7 @@ This runs, in order:
 
 Single stages: `--converters`, `--unification`, `--gnn-dataset`, `--dataset`.
 
-To reproduce the thesis results from the existing `data/unified/`, run only the dataset stages:
+To reproduce the thesis results from the existing `data/unified/` (unpack it first, see [Dataset](#dataset)), run only the dataset stages:
 ```bash
 python -m cti_pipeline.run_pipeline --gnn-dataset --dataset
 ```
@@ -135,6 +145,8 @@ Optional, Neo4j only: `python -m cti_pipeline.loaders.neo4j_loader --clear`
 Unification and dataset creation read multi-GB CSVs and need a lot of RAM; the HPC jobs use 128 GB.
 
 ## 6. Training
+
+The baseline and deep-learning models read `data/ml/multiclass_link_prediction.csv`, so unpack the dataset first (see [Dataset](#dataset)). The GNN and federated models use the cached graph files in `data/ml/`, which are already unpacked; they only fall back to the unified CSVs if those files are missing.
 
 ### HPC (recommended)
 Edit `backend/hpc/config.sh` (`HPC_USER`, `HPC_HOST`, `HPC_PROJECT_DIR`, `VENV_PATH`), then:
@@ -161,6 +173,8 @@ Results go to `data/experiments/<model>_<date>/`.
 
 ## 7. Dashboard data
 
+The outputs of these commands are already in the repository. To regenerate them, unpack the dataset first (see [Dataset](#dataset)).
+
 ```bash
 cd backend
 python -m ml.eda.eda_precompute                 # data/eda/eda_summary.json
@@ -185,3 +199,10 @@ python scripts/build_geo_compact.py                  # → data/geolocation/geo_
 ```
 
 `geolocate.py` uses ip-api.com's free batch endpoint (15 requests of 100 IPs per minute), so ~1.4M IPs take about 16 hours. It can be stopped and re-run; finished IPs are skipped. The collector only finds IPs written literally in the data, so a rebuild gives fewer IPs than the original map, which also included IPs resolved from domains.
+
+## License
+
+- Code: MIT, see [LICENSE](LICENSE).
+- Dataset (`backend/data/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, as long as you give appropriate credit.
+
+The dataset is derived from MalwareBazaar, ThreatFox and URLhaus ([abuse.ch](https://abuse.ch)) and [AlienVault OTX](https://otx.alienvault.com).
