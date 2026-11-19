@@ -862,6 +862,9 @@ function GraphExplorer({ apiOnline, siteMode = false }) {
   // cycles across node types so every type (filehash, url, domain, malware,
   // reporter, tag, cve, …) gets coverage each wave rather than high-degree
   // types dominating — ensuring diverse type-pair relation predictions.
+  // Pause between waves: higher = new predicted connections appear more slowly
+  // and the force layout has longer to settle.
+  const AUTO_WAVE_PAUSE_MS = 1200;
   const runAutoWave = async (batchSize = 20) => {
     if (!nodesRef.current.length) return;
     autoWaveRef.current = true;
@@ -949,7 +952,7 @@ function GraphExplorer({ apiOnline, siteMode = false }) {
       }
 
       // Pause between waves for simulation to settle
-      await new Promise(r => setTimeout(r, 600));
+      await new Promise(r => setTimeout(r, AUTO_WAVE_PAUSE_MS));
     }
 
     autoWaveRef.current = false;
@@ -2085,11 +2088,13 @@ function GraphExplorer({ apiOnline, siteMode = false }) {
                         : "No GNN model is active yet (it may still be loading). Predictions are rule-based until then."}
                     </div>
                   );
-                  // Keep only the latest run per model_type within each group
+                  // Keep only the latest run per architecture + strategy within each
+                  // group. The strategy is part of the key so FedAvg and FedProx
+                  // runs of the same architecture both stay selectable.
                   const latestPerArch = (models) => {
                     const best = {};
                     for (const m of models) {
-                      const key = m.model_type;
+                      const key = `${m.model_type}|${m.strategy || ""}`;
                       if (!best[key] || m.run > best[key].run) best[key] = m;
                     }
                     return Object.values(best).sort((a, b) => b.run.localeCompare(a.run));

@@ -48,6 +48,15 @@ All Python commands below are run from `backend/` with the venv active.
 
 ## 2. Run the dashboard
 
+The quickest way, from the repository root:
+
+```bash
+./run.sh          # one server: http://localhost:8000
+./run.sh dev      # live reload while editing the code: http://localhost:5173
+```
+
+`run.sh` installs missing packages on first run (`./run.sh setup` does only that), rebuilds the frontend when its code has changed, and uses website mode unless `GRAPH_BACKEND` is set. Unlike a plain `uvicorn` start, it lets you switch GNN models in the dashboard; use `SITE_ALLOW_MODEL_SWITCH=0 ./run.sh` for a public site. `./run.sh help` lists the settings. The sections below show the same steps by hand.
+
 ### Website mode (no Neo4j)
 Serves the 57,433-node GNN training graph from `backend/data/site/site_graph.sqlite`.
 
